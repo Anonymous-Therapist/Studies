@@ -51,4 +51,40 @@ Discovering the biological or evolutionary origins of our ethical choices often 
 The New Sociology of Morality (Hitlin & Vaisey, 2013)
 While sociology was once the cornerstone of ethical study, Steven Hitlin and Stephen Vaisey argue that the field’s focus on morality declined significantly during the late twentieth century due to a rejection of rigid functionalist theories. The authors call for a new sociology of morality that moves beyond seeking universal consensus, instead adopting a Weberian perspective that examines how moralities vary across different religious, professional, and social groups. By defining morality as a "thick" social construct rather than a set of biological instincts, this emerging discipline investigates how social factors and institutions shape what communities deem worthy or prohibited. Ultimately, the text demonstrates that these internalized moral schemas are powerful motivators that drive long-term strategies of action and define individual and collective identities in the real world.
 
+# Morals in AI 
+
+Can Valence Reflect Morality in Natural Language? A Preliminary Annotation Study (O’Dwyer et al., 2026)
+This research paper investigates how emotional feelings, specifically subjective valence ratings, can be used to evaluate the morality of text. The authors gather human annotations on various social and ethical scenarios to measure both the intrinsic positivity or negativity of a specific action and its resulting consequences. Through statistical analysis and machine learning experiments, the study demonstrates that consequence valence serves as a powerful predictor for distinguishing immoral behavior from acceptable or virtuous conduct. Ultimately, this work offers early evidence that incorporating affective dimensions into artificial intelligence can significantly improve machine ethics and alignment with human values.
+
+Incoherent by Design? On the Moral Self-Consistency of LLMs (Nokhiz et al., 2026)
+The source examines a critical yet underexplored vulnerability in modern artificial intelligence: the internal moral self-consistency of large language models. By testing models like GPT, Llama, and Mistral across controlled scenarios rooted in major philosophical frameworks such as deontology, utilitarianism, and virtue ethics, the authors investigate whether AI systems can reliably apply a single ethical stance without contradicting themselves when questions are rephrased. The findings reveal a startling degree of epistemic instability and high contradiction rates—reaching up to 78%—demonstrating that models frequently fail to maintain logical coherence with their own prior outputs. Ultimately, the text argues that this internal incoherence poses a foundational challenge to trustworthy AI, suggesting that establishing baseline reasoning stability is a necessary precursor to achieving meaningful value alignment.
+
+How do LLMs Evaluate Perceived Moral Agency? Investigating Moral Decision-Making in Human-Artificial Agents Interactions (Mansilla et al., 2026)
+This research paper investigates how humans and large language models evaluate perceived moral agency when autonomous artificial agents interact with people in smart city environments. The study introduces an extended assessment instrument that compares abstract psychological scales with concrete scenario-based dilemmas, evaluating models through a rigorous multi-phase validation protocol that checks for consistency, prompt robustness, and alignment with human responses. Through both quantitative measurements and qualitative thematic analysis of model explanations, the findings reveal that while artificial intelligence models tend to overestimate machine autonomy and shift their judgments based on contextual urgency, their underlying reasoning remains anchored in shared principles like harm prevention rather than arbitrary scores. Ultimately, the work demonstrates that combining numerical metrics with explanatory analysis is essential for understanding how artificial intelligence systems conceptualize ethical responsibility in modern socio-technical spaces.
+
+Human-like moral judgments conceal divergent motive attributions in large language models (Wu & Dreher, 2026)
+This research study investigates whether large language models accurately mimic human psychological processes when evaluating moral scenarios, specifically focusing on whistleblowing behavior. While artificial intelligence systems often successfully reproduce the average moral rankings and duty-based judgments of people, they frequently fail to capture the underlying reasoning and motive attributions that shape those conclusions. For instance, the tested models consistently misjudged human emotional nuance by portraying whistleblowers as overly altruistic while underestimating self-interest and hostility. Furthermore, these models demonstrated poor sensitivity to contextual framing differences that normally alter human perspectives, highlighting the danger of treating AI systems as complete substitutes for human participants based solely on surface-level score agreements.
+
+Does Moral Reasoning Training Help or Hurt? Red-Teaming RL-Trained Ethical Agents with Persona Attacks (Singh, 2026)
+This research paper investigates whether moral reasoning training helps language models resist adversarial persona attacks or if it inadvertently introduces new vulnerabilities. To evaluate this, the author subjects ethically aligned reinforcement learning agents to five distinct persona pressures, ranging from pragmatic framing to named-character role-play. The findings reveal that dense reasoning-level moral rewards significantly enhance adversarial robustness by shifting internal representation geometries and enabling effective activation steering, although named-character role-play remains a persistent residual vulnerability. Ultimately, the study demonstrates that structured moral training successfully builds substantial defense capabilities into language models, yet certain psychological and narrative framings can still bypass these safeguards.
+
+Echoes of Deeds: Moral History Can Shape and Steer LLM Behavioral Choices (La Cava & Tagarelli, 2026)
+This research introduces MoralLedger, a novel evaluation benchmark and analytical framework designed to investigate how an actor's prior moral history systematically alters subsequent decision-making in large language models. The authors demonstrate that an LLM's behavioral choices are not merely shaped by isolated dilemmas, but are significantly influenced by the valence and intensity of narrated past conduct, with positive histories generally yielding stronger consistency effects than negative ones. Furthermore, by probing the models' internal states, the study reveals that these moral histories are linearly recoverable within the residual stream and generalize reliably to held-out examples. Crucially, the authors discover that activation steering along a single moral direction enables powerful, two-sided inference-time control over an unchanged decision prompt—allowing researchers to modulate choices in either direction more effectively than through prompting alone while preserving general model capabilities.
+
+#SEE ALSO - AI Psychology, Emotions, Emotion-Attention, and Residual Streams
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
