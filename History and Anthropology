@@ -20,6 +20,9 @@ In her academic article, Amy Orben describes the Sisyphean cycle of technology p
 Internet Paradox Revisited (Kraut et al., 2002)
 This longitudinal research reevaluates the "Internet Paradox," a previous finding suggesting that online communication actually decreased social and psychological health. By tracking users over several years, the authors discovered that the initial negative impacts largely disappeared as the online environment matured, eventually leading to improved social involvement and well-being for most participants. However, the study introduces a "rich get richer" model, demonstrating that the benefits of the Internet are not universal; while extraverts and those with existing social support saw gains in mental health, introverts and those with fewer social resources often experienced worse outcomes. Ultimately, the text highlights that while the Internet increasingly fosters interpersonal connection, its personal impact is heavily influenced by a user's personality traits and their ability to integrate digital tools into their physical lives.
 
+Rosenblatt’s First Theorem and Frugality of Deep Learning (Kirdin et al., 2022)
+The source investigates Rosenblatt’s first theorem, which demonstrates that shallow neural networks possess the capability to resolve any classification challenge provided the training data remains discrepancy-free. By applying this principle to a travel maze problem, the authors illustrate how elementary perceptrons successfully map pathways using an exponentially large number of hidden neurons. However, this straightforward shallow design demands immense resources, whereas deep networks utilize polynomial complexity to solve the exact same geometric task much more efficiently. Ultimately, the text highlights the structural advantages of multilayer networks, contrasting the massive scale of shallow solvers with the frugality of deep learning when handling complex, multi-step operations.
+
 A HISTORY OF THE CYBERNETICS MOVEMENT IN THE UNITED STATES (Umpleby, 2005)
 Stuart A. Umpleby provides a chronological overview of the cybernetics movement in the United States, tracing its evolution from post-WWII foundational meetings to modern applications in social systems. The text identifies the Macy Conferences as the field's starting point, where early thinkers established a new science focused on circular causality and feedback mechanisms. Despite influencing diverse sectors like computer science and family therapy, the movement eventually fragmented into specialized disciplines, ranging from engineering-focused control systems to the more philosophical second-order cybernetics, which integrates the observer into the scientific process. Ultimately, the author suggests that while the field has struggled to maintain a unified presence in traditional universities due to differing philosophical assumptions, its principles remain vital for understanding the interconnectedness of our global society
 
@@ -68,6 +71,8 @@ This excerpt from the book "Cyborgs & Citadels" explores the complex relationshi
 The Intertwined Histories of Artificial Intelligence and Education (Doroudi, 2022)
 This text examines the deeply intertwined histories of artificial intelligence and education, revealing how early technology pioneers fundamentally shaped modern learning theories. The author establishes that foundational figures viewed artificial intelligence as a tool for cognitive science, using computational models simultaneously to decode human mental processes and to reform instructional methods. Over time, however, these two disciplines drifted apart as researchers split into opposing methodologies—such as symbolic reasoning versus connectionist approaches—and modern practitioners began treating technology merely as an applied utility rather than a philosophical partner. Ultimately, the paper argues for a revival of interdisciplinary synergy, urging contemporary researchers to reconnect foundational computing concepts with broader questions about how humans think and learn.
 
+Systems Theory According to Niklas Luhmann: Its Environment and Conceptual Strategies (Schwanitz, 1995)
+Dietrich Schwanitz's article explores Niklas Luhmann's systems theory, offering a comprehensive overview of how this intellectual framework reconceptualizes society, communication, and epistemology. The text is structured around several core barriers to understanding, moving from Luhmann's rehabilitation of the term "system" and the post-humanist exclusion of human beings from society, to the operational mechanics of autopoiesis and functionally differentiated subsystems. Furthermore, the author examines how Luhmann replaces traditional causal and subject-based philosophies with a radical constructivist approach rooted in second-order observation and temporalized meaning. Ultimately, the purpose of the essay is to demonstrate how systems theory serves as a universal, avant-garde paradigm that bridges sociology, biology, and cybernetics to explain modern societal evolution without relying on outdated foundational philosophies.
 
 #History of Higher Education 
 
@@ -177,8 +182,6 @@ This research paper investigates the pervasive yet often hidden industry influen
 Supporting and Performing Culture from the Inside (Frermann et al., 2026)
 This text examines how natural language processing research approaches human culture by applying the anthropological distinction between etic (outsider) and emic (insider) perspectives. The authors conduct a comprehensive literature survey to show that current AI development overwhelmingly relies on etic methods, treating culture as generic data points, translation tasks, or trivia for large language models rather than engaging with real communities. To correct this imbalance, the paper outlines alternative paths forward, such as local adaptation, community-led technological control, and relational artificial intelligence. Ultimately, the text serves as a crucial critique of how technology handles cultural diversity, urging the research community to shift toward culturally attuned paradigms that respect local knowledge and social sustainability.
 
-
-
 #Anthropology on experts and higher education 
 
 What’s the Problem with Experts? (Turner, 2001)
@@ -192,7 +195,6 @@ In this influential text, Donna Haraway explores the complex relationship betwee
 
 The persistent sampling bias in developmental psychology: A call to action (Nielsena et al., 2006)
 Developmental psychology suffers from a persistent sampling bias, overwhelmingly relying on participants from WEIRD (Western, educated, industrialized, rich, and democratic) societies while virtually ignoring the vast majority of the global population. The authors reveal through extensive journal reviews that this narrow reliance on convenience sampling has remained unacceptably static over time, creating a discipline where researchers falsely mistake culturally specific behaviors for universal human traits. Ultimately, the text serves as a call to action urging researchers to embrace demographic diversity, acknowledge the limits of homogeneous data, and abandon the harmful practice of treating Western norms as the default standard for human development.
-
 
 
 #Anthropology on Technology/Artificial Intelligence
@@ -253,7 +255,6 @@ The provided text argues that artificial intelligence benchmarks are not neutral
 
 Indigenous peoples and artificial intelligence: A systematic review and future directions (Perera et al., 2025)
 This systematic literature review examines the evolving relationship between Indigenous Knowledge Systems (IKS) and artificial intelligence (AI), highlighting how these distinct worldviews can both conflict and collaborate. The authors categorize current research into four major themes: using AI to preserve cultural heritage and languages, employing automated tools to solve socio-economic challenges like healthcare access, addressing the ethical risks of data exploitation and algorithmic bias, and exploring how Indigenous perspectives can fundamentally improve AI design. A primary concern throughout the text is Indigenous Data Sovereignty, which demands that communities maintain authority over their own information to prevent the digital extraction of cultural resources. Ultimately, the paper advocates for a negotiated space where technology is co-designed with Indigenous leaders to ensure that AI serves as a tool for self-determination rather than a new instrument of colonial dispossession.
-
 
 #Anthropology on mind and consciousness 
 
