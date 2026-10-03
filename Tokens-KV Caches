@@ -40,4 +40,9 @@ The source introduces **Entropy-Lens**, an innovative framework designed to deco
 From Tokens to Lattices: Emergent Lattice Structures in Language Models (Xiong & Staab, 2025)
 This research explores how masked language models (MLMs) like BERT develop an understanding of conceptual hierarchies during their pretraining phase. The authors apply Formal Concept Analysis (FCA), a mathematical framework, to demonstrate that these models implicitly learn a formal context—a structured map of relationships between objects and their defining attributes. By measuring the conditional dependencies between tokens, the researchers can reconstruct an emergent lattice structure that organizes both human-defined and "latent" concepts into a logical hierarchy. Ultimately, the study provides a theoretical and empirical "how" behind AI conceptualization, showing that inductive biases in predicting masked words allow models to identify complex patterns that extend beyond simple dictionary definitions.
 
+Interpreting the Repeated Token Phenomenon in Large Language Models (Yona et al., 2025)
+Large Language Models often fail to accurately repeat simple words, unexpectedly diverging into unrelated text and creating a security vulnerability that exposes training data. This research investigates the root cause of this failure, linking it to attention sinks, which are essential for model fluency because initial tokens naturally attract disproportionately high attention scores. Through a mechanistic interpretability approach, the authors demonstrate that early attention layers mistakenly treat long sequences of identical or clustered tokens just like true initial tokens. Consequently, specific sink neurons improperly amplify the hidden states of these repeated tokens, disrupting standard model processing. To resolve this issue, the study proposes a targeted patch that successfully prevents these unwanted divergences without compromising overall model performance.
+
+
+
 
