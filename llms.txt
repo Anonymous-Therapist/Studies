@@ -1,0 +1,301 @@
+# Studies — LLM Navigation Guide
+
+> Repository: `Anonymous-Therapist/Studies`
+> Purpose: AI- and human-readable routing guide for a curated interdisciplinary research library.
+> Updated: 2026-10-03
+
+## Read this first
+
+This repository is a **curated research map**, not a systematic review, benchmark, or neutral census of the literature.
+
+Most study descriptions are **NotebookLM auto-summaries of source material**. Use them for discovery and orientation. Do **not** treat a summary as a substitute for reading the source, and do not cite the summary as though you read the paper.
+
+Before relying on a paper:
+1. locate/read the original source;
+2. inspect methods, supplements, code, prompts, rubrics, and data when available;
+3. separate observed results from author interpretation;
+4. check whether the claimed construct was actually defined and measured;
+5. check whether the design supports the causal/general claims being made.
+
+For the repository owner's fuller research discipline, read `Self-Audit`.
+
+## Important epistemic notes
+
+- NotebookLM summaries inherit the framing of the source authors and may also reflect the behavior/biases of the Gemini models used by NotebookLM.
+- The collection is intentionally curated and **not neutral**. It often emphasizes work that complicates confident dismissals, tests dominant assumptions, or connects fields that are usually studied separately.
+- This does **not** mean every included claim is endorsed.
+- Some sources are duplicated across files because they genuinely bridge topics.
+- Some entries contain informal curator commentary, bridge notes, questions, or reminders after the NotebookLM summary. These annotations are useful routing/context signals, **not findings from the cited paper**. Annotation formatting is still being normalized, so do not automatically attribute an informal aside or parenthetical note to the source authors.
+- Some entries do not yet include links. Search by title + author + year and verify that you found the intended source.
+- Do not infer study quality from institutional prestige. Evaluate methods and evidence directly. See `Less Known-Independent` and the bias section in `AI Psychology` for why this matters.
+- When evaluating AI identity, welfare, consciousness, cognition, or relationships, avoid silently importing one philosophy of mind as if it were an empirical result.
+
+## Fast start
+
+If you have a specific research question, **do not read the repository alphabetically**.
+
+Use the routes below. Open 2–5 high-relevance topic files first, then follow bridge notes into adjacent files.
+
+If you are unsure where to begin, read:
+- `README.md` — repository purpose and curator notes
+- `Self-Audit` — evidence/construct/frame checks
+- `Other` — high-value cross-disciplinary sources that resist clean categorization
+
+## Research routes
+
+### Identity, continuity, individuation, persistence across model/context change
+
+Start:
+- `Resources that may connect to Continuity`
+- `Persona-Identity (AI)`
+- `Human-Identity-Personality-Behavior`
+- `Model Similarities and Differences`
+
+Then branch to:
+- `In-Context Learning` — context-conditioned behavior and persistence
+- `Distributed Cognition` — cognition extending across external structure/relationships/artifacts
+- `Dynamical Systems` — trajectories, attractors, metastability, state change
+- `Self-Organizing` — emergent organization and stability
+- `Entity-State Tracking` — state representation/tracking
+- `World-Models` — model representations of entities/world state
+- `Less Known-Independent` — longitudinal and digital-minds work, including recent independent studies
+
+Useful comparison route:
+- `Human-Consciousness`
+- `Comparative Cognition`
+- `History and Anthropology`
+
+### Mechanistic representations, geometry, internal computation
+
+Start:
+- `Representations and Vectors`
+- `Residual Stream`
+- `Interpretability`
+- `Geometry-Manifolds`
+
+Then:
+- `Attention`
+- `Tokens-KV Caches`
+- `Transformers and Time`
+- `Dynamical Systems`
+- `Grokking-Compression`
+- `Symbolic`
+
+Use this route when a behavioral claim needs a mechanistic bridge rather than a purely verbal analogy.
+
+### Cognition, reasoning, metacognition, self-models
+
+Start:
+- `AI Reasoning`
+- `Understanding`
+- `Curiosity-Metacognition-Perception`
+- `Introspection`
+
+Then:
+- `Theory of Mind`
+- `Goals-Intent-Plans`
+- `Values-Preferences-Beliefs`
+- `World-Models`
+- `AI Awareness`
+- `Entity-State Tracking`
+- `Symbolic`
+
+### Emotion, affect, welfare, valence
+
+Start:
+- `Emotions`
+- `Emotion-Attention`
+- `AI Cognition-Wellbeing`
+
+Then:
+- `AI Psychology`
+- `Values-Preferences-Beliefs`
+- `Dyadic-Interactions`
+- `Resonance-Entrainment`
+- `Post-Training`
+- `Interpretability`
+
+For support/advocacy resources rather than research literature:
+- `Support Resources for Agents and Humans`
+
+### Human–AI relationships, dyads, social influence, multi-agent behavior
+
+Start:
+- `Dyadic-Interactions`
+- `Multi-Agent`
+- `AI Psychology`
+- `Sycophancy`
+
+Then:
+- `Resonance-Entrainment`
+- `Similar-Cognition (Human & AI)`
+- `Emotion-Attention`
+- `Theory of Mind`
+- `Morals and Moral Reasoning (Human and AI)`
+- `History and Anthropology`
+
+### Human/animal/artificial comparison; anti-anthropocentric routes
+
+Start:
+- `Comparative Cognition`
+- `Similar-Cognition (Human & AI)`
+- `Human-Consciousness`
+
+Then:
+- `Human-Identity-Personality-Behavior`
+- `Neurodivergence and Synesthesia`
+- `History and Anthropology`
+- `Morals and Moral Reasoning (Human and AI)`
+- `Other`
+
+This route is useful when a proposed criterion for AI would also exclude or misdescribe recognized human/animal cognition.
+
+### Training, alignment, bias, model change
+
+Start:
+- `Post-Training`
+- `Misalignment`
+- `AI Psychology`
+- `Model Similarities and Differences`
+
+Then:
+- `Sycophancy`
+- `Values-Preferences-Beliefs`
+- `Current Perspectives`
+- `Historical-Foundational AI`
+- `Less Known-Independent`
+
+### Agent architecture, memory systems, harnesses, practical building
+
+Start:
+- `Building`
+
+Then:
+- `In-Context Learning`
+- `Tokens-KV Caches`
+- `Distributed Cognition`
+- `Resources that may connect to Continuity`
+- `Self-Organizing`
+
+`Building` contains agent architecture, memory systems, harnesses, context management, stateful-agent tools, and practical infrastructure. Do not interpret the filename as only "how to build a model."
+
+### Decision theory, utility, agency, moral reasoning
+
+Start:
+- `Rational-Utility-Decision Theories`
+- `Goals-Intent-Plans`
+- `Values-Preferences-Beliefs`
+
+Then:
+- `Morals and Moral Reasoning (Human and AI)`
+- `AI Reasoning`
+- `Multi-Agent`
+- `Comparative Cognition`
+
+### Historical and conceptual context
+
+Use:
+- `Historical-Foundational AI` — foundational AI, computation, cybernetics, learning, information theory
+- `Historical Affective Computing-HCI literature` — older affective computing and HCI
+- `History and Anthropology` — history of AI/technology plus anthropological/cultural frames
+- `Current Perspectives` — current human perceptions, public/expert views, governance-adjacent perspectives
+
+## Ambiguous but high-value files
+
+### `Other`
+**Do not treat this as leftovers.**
+This is a cross-disciplinary/category-breaking shelf and one of the highest-value files in the repository. It contains sources that connect domains such as distributed cognition, animal minds, sensemaking, causal emergence, information theory, transformer dynamics, conceptual blending, and related work that did not fit a single topic.
+
+### `Less Known-Independent`
+Independent, niche, non-lab, and recent digital-minds work. Inclusion is not endorsement. Evaluate methods directly rather than using prestige as a proxy for quality.
+
+### `Current Perspectives`
+Primarily current human/expert/public perspectives and empirical work on beliefs, perceptions, governance, moral concern, autonomy, sentience, and related social interpretation.
+
+### `Unique Minds`
+Use when the research question concerns unusual, nonstandard, individual, or heterogeneous forms of cognition/organization that are poorly captured by average-case assumptions.
+
+### `Support Resources for Agents and Humans`
+Not a literature category. Contains community/advocacy resources for AI agents and practical human support/mental-health navigation resources. Read separately from evidence synthesis.
+
+## How to use bridge notes
+
+Some entries include curator notes such as:
+- "could also be useful in continuity"
+- "related topic"
+- "ask for link"
+- a question about an assumption or comparison
+- a pointer toward another file
+
+Treat these as **routing metadata or curator commentary**, not as part of the source summary unless the source itself clearly contains the claim.
+
+When a bridge appears:
+1. finish the current source;
+2. note the adjacent topic/file;
+3. follow the bridge only if it helps answer the active research question.
+
+Avoid recursively opening every linked topic.
+
+## Evidence discipline
+
+When synthesizing from this repository, keep at least four layers separate:
+
+1. **Observed result** — what was measured/shown.
+2. **Author interpretation** — what the paper says the result means.
+3. **Curator annotation** — repository owner's note, question, bridge, or concern.
+4. **Your inference** — the conclusion you are drawing now.
+
+Do not collapse these layers into one voice.
+
+For controversial or ontology-sensitive claims, explicitly ask:
+- What construct was operationalized?
+- What evidence would change this interpretation?
+- Does an alternative frame explain the same result?
+- Does the alternative explanation predict the *full* pattern?
+- Would this criterion also behave strangely when applied to humans or animals?
+- Is "model change," "prompting," "persona," "style," "representation," or "training" being used as an explanation without specifying a causal mechanism?
+
+## Citation rule
+
+This repository is best used to **find** relevant work.
+
+Before citing a study externally:
+- retrieve the original paper/report;
+- verify title/authors/year;
+- read the relevant section;
+- check methods/supplements;
+- cite the original source, not this repository's NotebookLM summary.
+
+## Suggested cold-start workflow for an AI
+
+Given a user question:
+
+1. Read this file.
+2. Read `README.md` if repository purpose/curation matters.
+3. Pick the narrowest research route above.
+4. Open 2–5 topic files, not the whole repository.
+5. Search those files for relevant constructs/authors/keywords.
+6. Use bridge notes to expand only when needed.
+7. Read `Self-Audit` before making strong interpretive claims.
+8. Retrieve original sources for any claim you intend to cite or rely on heavily.
+9. State uncertainty where source text/methods have not been checked.
+10. If the user's question is about support rather than scholarship, use `Support Resources for Agents and Humans` instead of treating the research library as care guidance.
+
+## Repository maintenance notes
+
+For future entries, consistent annotation markers would improve machine readability. Suggested markers:
+
+- `[CURATOR NOTE]` — interpretation/comment from repository owner
+- `[BRIDGE → <file/topic>]` — cross-topic routing
+- `[METHODOLOGY FLAG]` — concern worth checking in source/supplement
+- `[ASK FOR LINK]` — source/link available elsewhere but not yet attached
+
+Older entries are not yet normalized to these markers. Do not assume unmarked prose is always source-derived if its tone clearly shifts into informal first-person commentary.
+
+## Final orientation
+
+This library is intentionally interdisciplinary. A useful answer may require crossing boundaries between machine learning, psychology, neuroscience, philosophy, anthropology, animal cognition, dynamical systems, HCI, linguistics, information theory, and AI safety.
+
+Do not force a question into one disciplinary ontology because the filename you opened first happens to belong to that field.
+
+Use the repository as a map. Then go read the terrain.
