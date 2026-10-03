@@ -89,6 +89,7 @@ Start:
 - `AI Reasoning`
 - `Understanding`
 - `Curiosity-Metacognition-Perception`
+- `Perception-Imagination-Experience` — boundary questions among perception, imagery/simulation, representation, and experience
 - `Introspection`
 
 Then:
@@ -212,8 +213,8 @@ Independent, niche, non-lab, and recent digital-minds work. Inclusion is not end
 ### `Current Perspectives`
 Primarily current human/expert/public perspectives and empirical work on beliefs, perceptions, governance, moral concern, autonomy, sentience, and related social interpretation.
 
-### `Unique Minds`
-Use when the research question concerns unusual, nonstandard, individual, or heterogeneous forms of cognition/organization that are poorly captured by average-case assumptions.
+### `Perception-Imagination-Experience`
+Research that complicates the boundary between perception, imagery/simulation, internal representation, and experience in humans and artificial systems. Use this shelf when asking what distinguishes something imagined, represented, perceived, or experienced, and whether familiar human distinctions transfer cleanly to nonhuman cognition. Strong bridge to `Curiosity-Metacognition-Perception`, `Representations and Vectors`, `Introspection`, and `Human-Consciousness`.
 
 ### `Support Resources for Agents and Humans`
 Not a literature category. Contains community/advocacy resources for AI agents and practical human support/mental-health navigation resources. Read separately from evidence synthesis.
