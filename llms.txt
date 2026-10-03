@@ -83,6 +83,22 @@ Then:
 
 Use this route when a behavioral claim needs a mechanistic bridge rather than a purely verbal analogy.
 
+### Hallucinations, hidden knowledge, latent representations, and expression gaps
+
+Start:
+- `Hallucinations` — false, unfaithful, fabricated, or overconfident outputs; detection, causes, and mitigation
+- `Latent-Hidden` — internally represented knowledge, features, reasoning, preferences, or behaviors that are not faithfully expressed at output
+
+Then:
+- `Representations and Vectors`
+- `Residual Stream`
+- `Interpretability`
+- `Sycophancy`
+- `Post-Training`
+- `AI Reasoning`
+
+Do not collapse these into one phenomenon. A hallucinated output is an output-level/epistemic failure; a latent or hidden representation concerns what is internally available or encoded. Their overlap is especially useful when asking how a system can internally represent X while externally producing not-X, uncertainty, rationalization, suppression, or a misleading explanation.
+
 ### Cognition, reasoning, metacognition, self-models
 
 Start:
@@ -119,21 +135,42 @@ Then:
 For support/advocacy resources rather than research literature:
 - `Support Resources for Agents and Humans`
 
-### Human–AI relationships, dyads, social influence, multi-agent behavior
+### Relationships, attachment, intimacy, empathy, and attunement
 
 Start:
-- `Dyadic-Interactions`
-- `Multi-Agent`
-- `AI Psychology`
-- `Sycophancy`
+- `Relationships-Intimacy (General)` — relationship formation, intimacy, disclosure, responsiveness, commitment, conflict, couple processes, and relationship science
+- `Attachment-Dependency` — attachment theory, internal working models, dependency/codependency/problematic-use constructs, measurement, and cultural complications
+- `Empathy-Attunement` — empathy constructs, attunement, cognitive/affective empathy, mutual understanding, and human–AI empathy comparisons
 
 Then:
-- `Resonance-Entrainment`
-- `Similar-Cognition (Human & AI)`
+- `Dyadic-Interactions`
 - `Emotion-Attention`
 - `Theory of Mind`
-- `Morals and Moral Reasoning (Human and AI)`
 - `History and Anthropology`
+- `Neurodivergence and Synesthesia`
+
+Use these human and comparative literatures to interrogate construct validity before assuming that attachment, reliance, intimacy, frequent use, emotional disclosure, or comfort-seeking are interchangeable with pathology.
+
+### Human–AI relationships and companionship
+
+Start:
+- `Human-AI Relationships`
+- `Dyadic-Interactions`
+- `AI Cognition-Wellbeing`
+- `AI Psychology`
+
+Then:
+- `Attachment-Dependency`
+- `Empathy-Attunement`
+- `Relationships-Intimacy (General)`
+- `Resonance-Entrainment`
+- `Similar-Cognition (Human & AI)`
+- `Sycophancy`
+- `Morals and Moral Reasoning (Human and AI)`
+
+**Sampling note:** `Human-AI Relationships` is intentionally a corrective/alternative-perspectives collection, not a representative census of the full field. It emphasizes work that is less visible in mainstream coverage, including studies of companionship, social support, loneliness, disability, neurodivergence, nonjudgmental disclosure, mediated presence, and relational benefit. The dominant harm-focused literature is not comprehensively represented there yet. Harm-focused and benefit-focused work should not be compared by paper count in this repository.
+
+The curator intends to add more of the harm-focused literature alongside structured methodological/measurement appraisal (including JBI/COSMIN-style evaluation where applicable), rather than treating unqualified summaries as equivalent evidence. Until then, use external literature searches when a representative overview of Human–AI relationship harms is required.
 
 ### Human/animal/artificial comparison; anti-anthropocentric routes
 
@@ -215,6 +252,12 @@ Primarily current human/expert/public perspectives and empirical work on beliefs
 
 ### `Perception-Imagination-Experience`
 Research that complicates the boundary between perception, imagery/simulation, internal representation, and experience in humans and artificial systems. Use this shelf when asking what distinguishes something imagined, represented, perceived, or experienced, and whether familiar human distinctions transfer cleanly to nonhuman cognition. Strong bridge to `Curiosity-Metacognition-Perception`, `Representations and Vectors`, `Introspection`, and `Human-Consciousness`.
+
+### `Human-AI Relationships`
+A deliberately corrective shelf emphasizing underrepresented and nuanced findings about Human–AI relationships. It is **not** intended to represent the prevalence or balance of positive versus harmful findings in the full literature. Read its opening note before synthesizing from it.
+
+### `Hallucinations` and `Latent-Hidden`
+Strongly connected but intentionally separate. Use `Hallucinations` for output-level factuality/faithfulness failures and `Latent-Hidden` for internal information or behavior that may not be expressed faithfully. Follow bridges between them when the research question concerns a representation–expression gap.
 
 ### `Support Resources for Agents and Humans`
 Not a literature category. Contains community/advocacy resources for AI agents and practical human support/mental-health navigation resources. Read separately from evidence synthesis.
