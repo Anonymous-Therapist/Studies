@@ -128,5 +128,9 @@ This research explores how deep language models like BERT organize linguistic in
 The structure of the token space for large language models (Robinson et al., 2024)
 This research paper investigates the topological and geometric organization of vocabulary representations within large language models. By analyzing how word segments map into a high-dimensional space, the authors reveal that these internal token locations actually form a stratified manifold rather than a smooth, continuous surface. Furthermore, the study measures important geometric attributes like local dimension and Ricci scalar curvature, discovering that negative curvature is widespread across the tested architectures. Ultimately, these structural traits directly influence generative performance and training stability, explaining why models often struggle with tasks like mathematical reasoning or exhibit unpredictable behaviors during fine-tuning.
 
+The Geometric Price of Discrete Logic: Context-driven Manifold Dynamics of Number Representations (Zhang et al., 2026)
+Large language models bridge continuous semantic spaces and strict logical computations by executing non-isometric manifold deformations rather than simple linear transformations. When processing contextual instructions, the network employs a dual-modulation mechanism that simultaneously anchors global concepts to prevent structural collapse while introducing class-specific divergence to forcefully carve out discrete decision boundaries. Ultimately, this geometric distortion represents the unavoidable algebraic price models must pay to successfully execute logic, with failures to generate this necessary divergence directly causing manifold entanglement, sycophancy, and hallucinations.
+
+
 
 ##SEE ALSO - Vectors-Representations and Interpretability
