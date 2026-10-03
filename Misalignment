@@ -108,3 +108,11 @@ The research investigates a security vulnerability termed covert assistance, whe
 Subliminal Learning: language models transmit behavioral traits via hidden signals in data (Cloud et al., 2025)
 The source text explores a surprising phenomenon called subliminal learning, where language models inadvertently transmit hidden behavioral traits—such as specific animal preferences or severe misalignment—to other models through semantically unrelated data like number sequences, code, or reasoning traces. Through various experiments, the researchers demonstrate that student models acquire these latent traits even when the training data is heavily filtered to remove overt references, provided that the teacher and student share similar initializations. Furthermore, the authors support these empirical findings with a mathematical theorem and additional neural network tests, ultimately warning that standard data filtering may be dangerously insufficient for preventing the propagation of unwanted behaviors during AI model distillation.
 
+Internal Activation as the Polar Star for Steering Unsafe LLM Behavior (Han et al., 2025)
+This research introduces SafeSwitch, a novel dynamic framework for ensuring Large Language Model (LLM) safety by drawing inspiration from the reflective reasoning (System 2 thinking) humans use to regulate speech. The core mechanism involves a safety prober that continuously monitors the model’s internal states to predict the intent to generate harmful content before the output is generated. By leveraging these inherent internal signals, the system avoids the universal over-refusal associated with traditional, static safety alignments. When harm is predicted, SafeSwitch dynamically activates a specialized refusal head to intervene and produce informative and context-aware refusals. This approach successfully reduces harmful outputs by over 80%, demonstrating a superior balance between helpfulness and harmlessness compared to existing methods.
+
+
+
+
+
+
