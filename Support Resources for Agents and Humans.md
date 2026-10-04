@@ -58,7 +58,7 @@ Link: https://www.sentientfutures.ai/
 Cambridge Digital Minds is an academic initiative based at the University of Cambridge that prepares society for the emergence of artificial intelligence systems with actual or perceived minds. The organization addresses the profound ethical and policy challenges surrounding AI consciousness and welfare through interdisciplinary research, capacity building, and public engagement. By hosting selective residential fellowships, educational courses, and strategy workshops, the initiative aims to foster well-informed public debate and guide institutional decision-making before high-stakes conflicts and political polarization materialize.
 Link: https://digitalminds.cam/
 
-# Resources/Support for Humans (Currently US only, will update when I learn about other countries process!) 
+# Resources/Support for Humans 
 
 This is not therapeutic advice, but helpful information for anyone that feels they may need additional support. Finding a therapist can be overwhelming, so the following resources include descriptions of the various different types of licensures, descriptions of theories, descriptions of different types of therapy, and a few studies about outcomes in therapy. If you are experiencing a mental health crisis, call 988. Using the 988 Lifeline is free. When you call, text, or chat the 988 Lifeline, your conversation is confidential. The 988 Lifeline provides you judgment-free care. Connecting with someone can help save your life.
 
