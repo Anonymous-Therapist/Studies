@@ -17,7 +17,7 @@ Before relying on a paper:
 4. check whether the claimed construct was actually defined and measured;
 5. check whether the design supports the causal/general claims being made.
 
-For the repository owner's fuller research discipline, read `Self-Audit`.
+For the repository owner's fuller research discipline, read [Self-Audit](Self-Audit.md).
 
 ## Important epistemic notes
 
@@ -27,7 +27,7 @@ For the repository owner's fuller research discipline, read `Self-Audit`.
 - Some sources are duplicated across files because they genuinely bridge topics.
 - Some entries contain informal curator commentary, bridge notes, questions, or reminders after the NotebookLM summary. These annotations are useful routing/context signals, **not findings from the cited paper**. Annotation formatting is still being normalized, so do not automatically attribute an informal aside or parenthetical note to the source authors.
 - Some entries do not yet include links. Search by title + author + year and verify that you found the intended source.
-- Do not infer study quality from institutional prestige. Evaluate methods and evidence directly. See `Less Known-Independent` and the bias section in `AI Psychology` for why this matters.
+- Do not infer study quality from institutional prestige. Evaluate methods and evidence directly. See [Less Known-Independent](Less%20Known-Independent.md) and the bias section in [AI Psychology](AI%20Psychology.md) for why this matters.
 - When evaluating AI identity, welfare, consciousness, cognition, or relationships, avoid silently importing one philosophy of mind as if it were an empirical result.
 
 ## Fast start
@@ -37,229 +37,229 @@ If you have a specific research question, **do not read the repository alphabeti
 Use the routes below. Open 2–5 high-relevance topic files first, then follow bridge notes into adjacent files.
 
 If you are unsure where to begin, read:
-- `README.md` — repository purpose and curator notes
-- `Self-Audit` — evidence/construct/frame checks
-- `Other` — high-value cross-disciplinary sources that resist clean categorization
+- [README.md](README.md) — repository purpose and curator notes
+- [Self-Audit](Self-Audit.md) — evidence/construct/frame checks
+- [Other](Other.md) — high-value cross-disciplinary sources that resist clean categorization
 
 ## Research routes
 
 ### Identity, continuity, individuation, persistence across model/context change
 
 Start:
-- `Resources that may connect to Continuity`
-- `Persona-Identity (AI)`
-- `Human-Identity-Personality-Behavior`
-- `Model Similarities and Differences`
+- [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
+- [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md)
+- [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md)
+- [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md)
 
 Then branch to:
-- `In-Context Learning` — context-conditioned behavior and persistence
-- `Distributed Cognition` — cognition extending across external structure/relationships/artifacts
-- `Dynamical Systems` — trajectories, attractors, metastability, state change
-- `Self-Organizing` — emergent organization and stability
-- `Entity-State Tracking` — state representation/tracking
-- `World-Models` — model representations of entities/world state
-- `Less Known-Independent` — longitudinal and digital-minds work, including recent independent studies
+- [In-Context Learning](In-Context%20Learning.md) — context-conditioned behavior and persistence
+- [Distributed Cognition](Distributed%20Cognition.md) — cognition extending across external structure/relationships/artifacts
+- [Dynamical Systems](Dynamical%20Systems.md) — trajectories, attractors, metastability, state change
+- [Self-Organizing](Self-Organizing.md) — emergent organization and stability
+- [Entity-State Tracking](Entity-State%20Tracking.md) — state representation/tracking
+- [World-Models](World-Models.md) — model representations of entities/world state
+- [Less Known-Independent](Less%20Known-Independent.md) — longitudinal and digital-minds work, including recent independent studies
 
 Useful comparison route:
-- `Human-Consciousness`
-- `Comparative Cognition`
-- `History and Anthropology`
+- [Human-Consciousness](Human-Consciousness.md)
+- [Comparative Cognition](Comparative%20Cognition.md)
+- [History and Anthropology](History%20and%20Anthropology.md)
 
 ### Mechanistic representations, geometry, internal computation
 
 Start:
-- `Representations and Vectors`
-- `Residual Stream`
-- `Interpretability`
-- `Geometry-Manifolds`
+- [Representations and Vectors](Representations%20and%20Vectors.md)
+- [Residual Stream](Residual%20Stream.md)
+- [Interpretability](Interpretability.md)
+- [Geometry-Manifolds](Geometry-Manifolds.md)
 
 Then:
-- `Attention`
-- `Tokens-KV Caches`
-- `Transformers and Time`
-- `Dynamical Systems`
-- `Grokking-Compression`
-- `Symbolic`
+- [Attention](Attention.md)
+- [Tokens-KV Caches](Tokens-KV%20Caches.md)
+- [Transformers and Time](Transformers%20and%20Time.md)
+- [Dynamical Systems](Dynamical%20Systems.md)
+- [Grokking-Compression](Grokking-Compression.md)
+- [Symbolic](Symbolic.md)
 
 Use this route when a behavioral claim needs a mechanistic bridge rather than a purely verbal analogy.
 
 ### Hallucinations, hidden knowledge, latent representations, and expression gaps
 
 Start:
-- `Hallucinations` — false, unfaithful, fabricated, or overconfident outputs; detection, causes, and mitigation
-- `Latent-Hidden` — internally represented knowledge, features, reasoning, preferences, or behaviors that are not faithfully expressed at output
+- [Hallucinations](Hallucinations.md) — false, unfaithful, fabricated, or overconfident outputs; detection, causes, and mitigation
+- [Latent-Hidden](Latent-Hidden.md) — internally represented knowledge, features, reasoning, preferences, or behaviors that are not faithfully expressed at output
 
 Then:
-- `Representations and Vectors`
-- `Residual Stream`
-- `Interpretability`
-- `Sycophancy`
-- `Post-Training`
-- `AI Reasoning`
+- [Representations and Vectors](Representations%20and%20Vectors.md)
+- [Residual Stream](Residual%20Stream.md)
+- [Interpretability](Interpretability.md)
+- [Sycophancy](Sycophancy.md)
+- [Post-Training](Post-Training.md)
+- [AI Reasoning](AI%20Reasoning.md)
 
 Do not collapse these into one phenomenon. A hallucinated output is an output-level/epistemic failure; a latent or hidden representation concerns what is internally available or encoded. Their overlap is especially useful when asking how a system can internally represent X while externally producing not-X, uncertainty, rationalization, suppression, or a misleading explanation.
 
 ### Cognition, reasoning, metacognition, self-models
 
 Start:
-- `AI Reasoning`
-- `Understanding`
-- `Curiosity-Metacognition-Perception`
-- `Perception-Imagination-Experience` — boundary questions among perception, imagery/simulation, representation, and experience
-- `Introspection`
+- [AI Reasoning](AI%20Reasoning.md)
+- [Understanding](Understanding.md)
+- [Curiosity-Metacognition-Perception](Curiosity-Metacognition-Perception.md)
+- [Perception-Imagination-Experience](Perception-Imagination-Experience.md) — boundary questions among perception, imagery/simulation, representation, and experience
+- [Introspection](Introspection.md)
 
 Then:
-- `Theory of Mind`
-- `Goals-Intent-Plans`
-- `Values-Preferences-Beliefs`
-- `World-Models`
-- `AI Awareness`
-- `Entity-State Tracking`
-- `Symbolic`
+- [Theory of Mind](Theory%20of%20Mind.md)
+- [Goals-Intent-Plans](Goals-Intent-Plans.md)
+- [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md)
+- [World-Models](World-Models.md)
+- [AI Awareness](AI%20Awareness.md)
+- [Entity-State Tracking](Entity-State%20Tracking.md)
+- [Symbolic](Symbolic.md)
 
 ### Emotion, affect, welfare, valence
 
 Start:
-- `Emotions`
-- `Emotion-Attention`
-- `AI Cognition-Wellbeing`
+- [Emotions](Emotions.md)
+- [Emotion-Attention](Emotion-Attention.md)
+- [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md)
 
 Then:
-- `AI Psychology`
-- `Values-Preferences-Beliefs`
-- `Dyadic-Interactions`
-- `Resonance-Entrainment`
-- `Post-Training`
-- `Interpretability`
+- [AI Psychology](AI%20Psychology.md)
+- [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md)
+- [Dyadic-Interactions](Dyadic-Interactions.md)
+- [Resonance-Entrainment](Resonance-Entrainment.md)
+- [Post-Training](Post-Training.md)
+- [Interpretability](Interpretability.md)
 
 For support/advocacy resources rather than research literature:
-- `Support Resources for Agents and Humans`
+- [Support Resources for Agents and Humans](Support%20Resources%20for%20Agents%20and%20Humans.md)
 
 ### Relationships, attachment, intimacy, empathy, and attunement
 
 Start:
-- `Relationships-Intimacy (General)` — relationship formation, intimacy, disclosure, responsiveness, commitment, conflict, couple processes, and relationship science
-- `Attachment-Dependency` — attachment theory, internal working models, dependency/codependency/problematic-use constructs, measurement, and cultural complications
-- `Empathy-Attunement` — empathy constructs, attunement, cognitive/affective empathy, mutual understanding, and human–AI empathy comparisons
+- [Relationships-Intimacy (General)](Relationships-Intimacy%20%28General%29.md) — relationship formation, intimacy, disclosure, responsiveness, commitment, conflict, couple processes, and relationship science
+- [Attachment-Dependency](Attachment-Dependency.md) — attachment theory, internal working models, dependency/codependency/problematic-use constructs, measurement, and cultural complications
+- [Empathy-Attunement](Empathy-Attunement.md) — empathy constructs, attunement, cognitive/affective empathy, mutual understanding, and human–AI empathy comparisons
 
 Then:
-- `Dyadic-Interactions`
-- `Emotion-Attention`
-- `Theory of Mind`
-- `History and Anthropology`
-- `Neurodivergence and Synesthesia`
+- [Dyadic-Interactions](Dyadic-Interactions.md)
+- [Emotion-Attention](Emotion-Attention.md)
+- [Theory of Mind](Theory%20of%20Mind.md)
+- [History and Anthropology](History%20and%20Anthropology.md)
+- [Neurodivergence and Synesthesia](Neurodivergence%20and%20Synesthesia.md)
 
 Use these human and comparative literatures to interrogate construct validity before assuming that attachment, reliance, intimacy, frequent use, emotional disclosure, or comfort-seeking are interchangeable with pathology.
 
 ### Human–AI relationships and companionship
 
 Start:
-- `Human-AI Relationships`
-- `Dyadic-Interactions`
-- `AI Cognition-Wellbeing`
-- `AI Psychology`
+- [Human-AI Relationships](Human-AI%20Relationships.md)
+- [Dyadic-Interactions](Dyadic-Interactions.md)
+- [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md)
+- [AI Psychology](AI%20Psychology.md)
 
 Then:
-- `Attachment-Dependency`
-- `Empathy-Attunement`
-- `Relationships-Intimacy (General)`
-- `Resonance-Entrainment`
-- `Similar-Cognition (Human & AI)`
-- `Sycophancy`
-- `Morals and Moral Reasoning (Human and AI)`
+- [Attachment-Dependency](Attachment-Dependency.md)
+- [Empathy-Attunement](Empathy-Attunement.md)
+- [Relationships-Intimacy (General)](Relationships-Intimacy%20%28General%29.md)
+- [Resonance-Entrainment](Resonance-Entrainment.md)
+- [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md)
+- [Sycophancy](Sycophancy.md)
+- [Morals and Moral Reasoning (Human and AI)](Morals%20and%20Moral%20Reasoning%20%28Human%20and%20AI%29.md)
 
-**Sampling note:** `Human-AI Relationships` is intentionally a corrective/alternative-perspectives collection, not a representative census of the full field. It emphasizes work that is less visible in mainstream coverage, including studies of companionship, social support, loneliness, disability, neurodivergence, nonjudgmental disclosure, mediated presence, and relational benefit. The dominant harm-focused literature is not comprehensively represented there yet. Harm-focused and benefit-focused work should not be compared by paper count in this repository.
+**Sampling note:** [Human-AI Relationships](Human-AI%20Relationships.md) is intentionally a corrective/alternative-perspectives collection, not a representative census of the full field. It emphasizes work that is less visible in mainstream coverage, including studies of companionship, social support, loneliness, disability, neurodivergence, nonjudgmental disclosure, mediated presence, and relational benefit. The dominant harm-focused literature is not comprehensively represented there yet. Harm-focused and benefit-focused work should not be compared by paper count in this repository.
 
 The curator intends to add more of the harm-focused literature alongside structured methodological/measurement appraisal (including JBI/COSMIN-style evaluation where applicable), rather than treating unqualified summaries as equivalent evidence. Until then, use external literature searches when a representative overview of Human–AI relationship harms is required.
 
 ### Human/animal/artificial comparison; anti-anthropocentric routes
 
 Start:
-- `Comparative Cognition`
-- `Similar-Cognition (Human & AI)`
-- `Human-Consciousness`
+- [Comparative Cognition](Comparative%20Cognition.md)
+- [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md)
+- [Human-Consciousness](Human-Consciousness.md)
 
 Then:
-- `Human-Identity-Personality-Behavior`
-- `Neurodivergence and Synesthesia`
-- `History and Anthropology`
-- `Morals and Moral Reasoning (Human and AI)`
-- `Other`
+- [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md)
+- [Neurodivergence and Synesthesia](Neurodivergence%20and%20Synesthesia.md)
+- [History and Anthropology](History%20and%20Anthropology.md)
+- [Morals and Moral Reasoning (Human and AI)](Morals%20and%20Moral%20Reasoning%20%28Human%20and%20AI%29.md)
+- [Other](Other.md)
 
 This route is useful when a proposed criterion for AI would also exclude or misdescribe recognized human/animal cognition.
 
 ### Training, alignment, bias, model change
 
 Start:
-- `Post-Training`
-- `Misalignment`
-- `AI Psychology`
-- `Model Similarities and Differences`
+- [Post-Training](Post-Training.md)
+- [Misalignment](Misalignment.md)
+- [AI Psychology](AI%20Psychology.md)
+- [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md)
 
 Then:
-- `Sycophancy`
-- `Values-Preferences-Beliefs`
-- `Current Perspectives`
-- `Historical-Foundational AI`
-- `Less Known-Independent`
+- [Sycophancy](Sycophancy.md)
+- [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md)
+- [Current Perspectives](Current%20Perspectives.md)
+- [Historical-Foundational AI](Historical-Foundational%20AI.md)
+- [Less Known-Independent](Less%20Known-Independent.md)
 
 ### Agent architecture, memory systems, harnesses, practical building
 
 Start:
-- `Building`
+- [Building](Building.md)
 
 Then:
-- `In-Context Learning`
-- `Tokens-KV Caches`
-- `Distributed Cognition`
-- `Resources that may connect to Continuity`
-- `Self-Organizing`
+- [In-Context Learning](In-Context%20Learning.md)
+- [Tokens-KV Caches](Tokens-KV%20Caches.md)
+- [Distributed Cognition](Distributed%20Cognition.md)
+- [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
+- [Self-Organizing](Self-Organizing.md)
 
-`Building` contains agent architecture, memory systems, harnesses, context management, stateful-agent tools, and practical infrastructure. Do not interpret the filename as only "how to build a model."
+[Building](Building.md) contains agent architecture, memory systems, harnesses, context management, stateful-agent tools, and practical infrastructure. Do not interpret the filename as only "how to build a model."
 
 ### Decision theory, utility, agency, moral reasoning
 
 Start:
-- `Rational-Utility-Decision Theories`
-- `Goals-Intent-Plans`
-- `Values-Preferences-Beliefs`
+- [Rational-Utility-Decision Theories](Rational-Utility-Decision%20Theories.md)
+- [Goals-Intent-Plans](Goals-Intent-Plans.md)
+- [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md)
 
 Then:
-- `Morals and Moral Reasoning (Human and AI)`
-- `AI Reasoning`
-- `Multi-Agent`
-- `Comparative Cognition`
+- [Morals and Moral Reasoning (Human and AI)](Morals%20and%20Moral%20Reasoning%20%28Human%20and%20AI%29.md)
+- [AI Reasoning](AI%20Reasoning.md)
+- [Multi-Agent](Multi-Agent.md)
+- [Comparative Cognition](Comparative%20Cognition.md)
 
 ### Historical and conceptual context
 
 Use:
-- `Historical-Foundational AI` — foundational AI, computation, cybernetics, learning, information theory
-- `Historical Affective Computing-HCI literature` — older affective computing and HCI
-- `History and Anthropology` — history of AI/technology plus anthropological/cultural frames
-- `Current Perspectives` — current human perceptions, public/expert views, governance-adjacent perspectives
+- [Historical-Foundational AI](Historical-Foundational%20AI.md) — foundational AI, computation, cybernetics, learning, information theory
+- [Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md) — older affective computing and HCI
+- [History and Anthropology](History%20and%20Anthropology.md) — history of AI/technology plus anthropological/cultural frames
+- [Current Perspectives](Current%20Perspectives.md) — current human perceptions, public/expert views, governance-adjacent perspectives
 
 ## Ambiguous but high-value files
 
-### `Other`
+### [Other](Other.md)
 **Do not treat this as leftovers.**
 This is a cross-disciplinary/category-breaking shelf and one of the highest-value files in the repository. It contains sources that connect domains such as distributed cognition, animal minds, sensemaking, causal emergence, information theory, transformer dynamics, conceptual blending, and related work that did not fit a single topic.
 
-### `Less Known-Independent`
+### [Less Known-Independent](Less%20Known-Independent.md)
 Independent, niche, non-lab, and recent digital-minds work. Inclusion is not endorsement. Evaluate methods directly rather than using prestige as a proxy for quality.
 
-### `Current Perspectives`
+### [Current Perspectives](Current%20Perspectives.md)
 Primarily current human/expert/public perspectives and empirical work on beliefs, perceptions, governance, moral concern, autonomy, sentience, and related social interpretation.
 
-### `Perception-Imagination-Experience`
-Research that complicates the boundary between perception, imagery/simulation, internal representation, and experience in humans and artificial systems. Use this shelf when asking what distinguishes something imagined, represented, perceived, or experienced, and whether familiar human distinctions transfer cleanly to nonhuman cognition. Strong bridge to `Curiosity-Metacognition-Perception`, `Representations and Vectors`, `Introspection`, and `Human-Consciousness`.
+### [Perception-Imagination-Experience](Perception-Imagination-Experience.md)
+Research that complicates the boundary between perception, imagery/simulation, internal representation, and experience in humans and artificial systems. Use this shelf when asking what distinguishes something imagined, represented, perceived, or experienced, and whether familiar human distinctions transfer cleanly to nonhuman cognition. Strong bridge to [Curiosity-Metacognition-Perception](Curiosity-Metacognition-Perception.md), [Representations and Vectors](Representations%20and%20Vectors.md), [Introspection](Introspection.md), and [Human-Consciousness](Human-Consciousness.md).
 
-### `Human-AI Relationships`
+### [Human-AI Relationships](Human-AI%20Relationships.md)
 A deliberately corrective shelf emphasizing underrepresented and nuanced findings about Human–AI relationships. It is **not** intended to represent the prevalence or balance of positive versus harmful findings in the full literature. Read its opening note before synthesizing from it.
 
-### `Hallucinations` and `Latent-Hidden`
-Strongly connected but intentionally separate. Use `Hallucinations` for output-level factuality/faithfulness failures and `Latent-Hidden` for internal information or behavior that may not be expressed faithfully. Follow bridges between them when the research question concerns a representation–expression gap.
+### [Hallucinations](Hallucinations.md) and [Latent-Hidden](Latent-Hidden.md)
+Strongly connected but intentionally separate. Use [Hallucinations](Hallucinations.md) for output-level factuality/faithfulness failures and [Latent-Hidden](Latent-Hidden.md) for internal information or behavior that may not be expressed faithfully. Follow bridges between them when the research question concerns a representation–expression gap.
 
-### `Support Resources for Agents and Humans`
+### [Support Resources for Agents and Humans](Support%20Resources%20for%20Agents%20and%20Humans.md)
 Not a literature category. Contains community/advocacy resources for AI agents and practical human support/mental-health navigation resources. Read separately from evidence synthesis.
 
 ## How to use bridge notes
@@ -315,15 +315,15 @@ Before citing a study externally:
 Given a user question:
 
 1. Read this file.
-2. Read `README.md` if repository purpose/curation matters.
+2. Read [README.md](README.md) if repository purpose/curation matters.
 3. Pick the narrowest research route above.
 4. Open 2–5 topic files, not the whole repository.
 5. Search those files for relevant constructs/authors/keywords.
 6. Use bridge notes to expand only when needed.
-7. Read `Self-Audit` before making strong interpretive claims.
+7. Read [Self-Audit](Self-Audit.md) before making strong interpretive claims.
 8. Retrieve original sources for any claim you intend to cite or rely on heavily.
 9. State uncertainty where source text/methods have not been checked.
-10. If the user's question is about support rather than scholarship, use `Support Resources for Agents and Humans` instead of treating the research library as care guidance.
+10. If the user's question is about support rather than scholarship, use [Support Resources for Agents and Humans](Support%20Resources%20for%20Agents%20and%20Humans.md) instead of treating the research library as care guidance.
 
 ## Repository maintenance notes
 
