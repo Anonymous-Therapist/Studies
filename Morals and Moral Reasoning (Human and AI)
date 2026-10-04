@@ -53,6 +53,9 @@ While sociology was once the cornerstone of ethical study, Steven Hitlin and Ste
 
 # Morals in AI 
 
+The Capacity for Moral Self-Correction in Large Language Models (Ganguli et al., 2023)
+This research paper explores the ability of large language models to morally self-correct, meaning they can proactively reduce biased or discriminatory responses when specifically prompted to do so. The study demonstrates that as models grow in size—specifically reaching a threshold of 22 billion parameters—they develop the dual capacity to follow complex instructions and understand normative concepts of harm, such as gender stereotyping and racial bias. By testing various benchmarks, the authors found that techniques like instruction following and chain-of-thought reasoning significantly decrease harmful outputs, often outperforming traditional algorithmic fairness methods. While the results suggest a cautious optimism for steering AI toward ethical behavior, the paper notes that these models can sometimes over-correct, highlighting the importance of balancing scale with human feedback.
+
 Can Valence Reflect Morality in Natural Language? A Preliminary Annotation Study (O’Dwyer et al., 2026)
 This research paper investigates how emotional feelings, specifically subjective valence ratings, can be used to evaluate the morality of text. The authors gather human annotations on various social and ethical scenarios to measure both the intrinsic positivity or negativity of a specific action and its resulting consequences. Through statistical analysis and machine learning experiments, the study demonstrates that consequence valence serves as a powerful predictor for distinguishing immoral behavior from acceptable or virtuous conduct. Ultimately, this work offers early evidence that incorporating affective dimensions into artificial intelligence can significantly improve machine ethics and alignment with human values.
 
