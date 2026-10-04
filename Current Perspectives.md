@@ -64,4 +64,4 @@ Causes and Consequences of Mind Perception (Waytz et al., 2010)
 Mind perception, the cognitive process of attributing mental capacities like experience and agency to various entities, is driven by internal motivations such as the desire for social connection, understanding, and control. Various triggers, including uncertainty, lack of personal control, and perceived similarity, heavily influence whether people recognize minds in other humans, animals, or inanimate objects. This psychological attribution carries profound implications, as ascribing a mind grants moral rights and responsibilities, whereas denying mental capacities leads to dehumanization. Ultimately, understanding the causes and consequences of mind perception reveals why humans constantly seek meaning, purpose, and intention in both social and everyday life.
 
 
-##SEE ALSO – Morality
+See also: [Morality](Morality.md)
