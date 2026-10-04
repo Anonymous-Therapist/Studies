@@ -131,5 +131,5 @@ Inspired by developmental psychology principles regarding innate cognitive prior
 
 
 ### Related topic: Massive Activations
-See [Dynamical Systems](Dynamical Systems.md) for the Massive Activations studies. These are closely related to attention sinks, but their primary home is under dynamical systems because the phenomenon concerns persistent hidden-state activations across layers.
+See [Dynamical Systems](Dynamical%20Systems.md) for the Massive Activations studies. These are closely related to attention sinks, but their primary home is under dynamical systems because the phenomenon concerns persistent hidden-state activations across layers.
 
