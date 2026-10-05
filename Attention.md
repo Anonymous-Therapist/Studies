@@ -1,4 +1,4 @@
-Attention Mechanisms/Self-Attention
+# Attention Mechanisms/Self-Attention
 
 Approximation of relation functions and attention mechanisms (Altabaa & Lafferty, 2026)
 
