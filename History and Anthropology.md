@@ -1,6 +1,6 @@
 Historical and Anthropological Sources 
 
-#History of AI sources 
+# History of AI sources 
 
 Warren McCulloch and the British Cyberneticians (Husbands & Holland, 2012)
 
