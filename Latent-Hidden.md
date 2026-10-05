@@ -1,4 +1,4 @@
-Studies on latent and/or hidden representations and behaviors. Connects strongly to 'Representations,' 'Hallucinations,' 'Sycophancy' 
+## Studies on latent and/or hidden representations and behaviors. Connects strongly to 'Representations,' 'Hallucinations,' 'Sycophancy' 
 
 Faithfulness Metrics Don't Measure Faithfulness: A Meta-Evaluation with Ground Truth (Gur-Arieh et al., 2026)
 
