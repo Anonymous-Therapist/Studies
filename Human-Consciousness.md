@@ -1,4 +1,4 @@
-# Theories of Consciousness Meta Studies/Studies on Human Consciousness – these are studies that are not discussed in the mainstream discourse. 
+# Theories of Consciousness Meta Studies/Studies on Human Consciousness – Not inclusive of every theory
 
 
 The temporal signature of self: Temporal measures of resting state EEG predict self-consciousness (Wolff et al., 2018)
