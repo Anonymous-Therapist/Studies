@@ -152,8 +152,7 @@ Shared subcortical arousal systems across sensory modalities during transient mo
 
 This comprehensive neuroimaging study utilizes a massive dataset of over 1,500 participants to identify a universal subcortical arousal network that activates regardless of how a person is stimulated. By analyzing brain activity across four sensory modalities—vision, hearing, touch, and taste—researchers discovered a consistent, early transient pulse of activity centered in the midbrain reticular formation and central thalamus. These specific regions act as a foundational "ignition" system, providing a rapid surge of energy that facilitates conscious perception and attention modulation across diverse tasks. Beyond these core subcortical hubs, the study also mapped a shared cortical network involving salience and executive control areas, suggesting that these ancient deep-brain structures work in tandem with the cortex to prioritize incoming information. Ultimately, the authors propose that identifying these shared arousal circuits is vital for developing targeted medical therapies to help restore awareness in patients suffering from disorders of consciousness.
 
-## SEE ALSO - Human Consciousness, 
-
+## SEE ALSO - [Human Consciousness](Human%20Consciousness.md) and [Perception-Imagination-Experience](Perception-Imagination-Experience.md) 
 
 # Motivation
 
