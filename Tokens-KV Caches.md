@@ -1,10 +1,10 @@
 # Tokens & KV Caches
 
-## Characterizing the Behavior and Impact of KV Caching on Transformer Inferences under Concurrency (Ye et al., 2025)
+### Characterizing the Behavior and Impact of KV Caching on Transformer Inferences under Concurrency (Ye et al., 2025)
 
 This research paper investigates the performance of Transformer inferences under concurrent usage, specifically focusing on how KV caching manages memory to speed up token generation. While the industry often focuses on the pre-training phase, the authors highlight that inference throughput and latency are equally critical because they consume a significant portion of the energy in large language model (LLM) deployments. The study introduces a novel instrumentation tool designed to capture fine-grained metrics, such as GPU memory access patterns and load balancing, across different inference stages. By analyzing various batching strategies and cache eviction policies, the researchers identify critical trade-offs between recomputation versus swapping data to host memory when GPU resources are scarce. Their findings provide actionable insights for improving inference frameworks, demonstrating that current batching benefits peak well before the context window is full and that chunking strategies can sometimes inadvertently hinder performance.
 
-## Transformer Feed-Forward Layers Are Key-Value Memories (Geva et al., 2025)
+### Transformer Feed-Forward Layers Are Key-Value Memories (Geva et al., 2025)
 
 This research demonstrates that the feed-forward layers of Transformer models, which contain the majority of the system's parameters, function as key-value memories that store and retrieve information. The authors discover that the keys in these layers act as pattern detectors for specific textual triggers, transitioning from identifying simple surface-level n-grams in lower layers to more complex semantic concepts in higher layers. Meanwhile, the values represent distributions over the vocabulary that predict the most likely next token, effectively mapping recognized input patterns to specific output probabilities. Ultimately, the study reveals that a Transformer produces its final prediction by composing hundreds of individual memories across layers and using residual connections to refine the result in a bottom-up fashion.
 
