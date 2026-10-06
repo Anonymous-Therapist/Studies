@@ -66,5 +66,11 @@ A phase transition between positional and semantic learning in a solvable model 
 
 This paper investigates the theoretical mechanisms of **dot-product attention** in neural networks by analyzing how they learn from both positional and semantic information. The authors introduce a tractable, solvable model of **tied low-rank attention** to study the asymptotic high-dimensional limit of empirical loss minimization. Their central finding reveals a **sharp phase transition in sample complexity**, demonstrating that models inherently prefer simple positional mechanisms when training data is scarce, but abruptly shift to learning complex semantic patterns as the amount of available data increases. By providing a tight closed-form characterization of generalization errors and comparing the attention architecture against a purely positional baseline, the research highlights the precise data conditions required for attention layers to effectively leverage word meanings and achieve qualitative improvements in performance.
 
+When Agent Context Goes Stale: Incoherence in Volatile Agent Context (Liu & Fang, 2026)
+
+AI agents frequently struggle with stale context because the workspace data they previously gathered can be modified behind their backs by users, external tools, or other systems. To solve this problem, the authors introduce Concord, a comprehensive framework that tracks source-linked context blocks and bridges the gap between static model observations and dynamic external resources. By utilizing adaptable runtime and resource adapters alongside customizable repair policies, Concord detects source modifications and automatically updates or suppresses outdated information before the language model reuses it. Consequently, this approach ensures that agent reasoning remains accurate and tightly aligned with the true state of the environment while consuming fewer tokens than conventional prompt-level solutions.
+
+
+
 
 
