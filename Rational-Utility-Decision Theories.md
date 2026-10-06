@@ -96,7 +96,7 @@ Rationality, Parapsychology, and Artificial Intelligence in Military and Intelli
 
 This academic thesis by Guy LoMeo investigates the complex relationship between rationality, state-sponsored research, and unorthodox sciences during the Cold War. The text primarily examines why the United States government chose to financially support controversial disciplines like parapsychology and artificial intelligence, despite mainstream scientific skepticism and a lack of clear reproducibility. By analyzing historical origins and cultural frameworks, the study highlights how Cold War rationality acted as an amorphous, subjective concept that justified unconventional decision-making under unprecedented global threats. Ultimately, the work aims to uncover the key players and institutional motivations behind these scientific pursuits, revealing how deeply ingrained beliefs and political paranoia shaped the boundaries between fact and fiction.
 
-## SEE ALSO - Historical-Anthropology, Historical-AI
+## SEE ALSO - [History and Anthropology](History%20and%20Anthropology.md) and [Historical-Foundational AI](Historical-Foundational%20AI.md) 
 
 What do some studies say about whether current AI follow the “rational/utility” decision-making process?
 
