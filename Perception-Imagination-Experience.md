@@ -1,5 +1,5 @@
 # A Collection of Studies on how unique minds are, and how they do weird stuff! 
-**NOTE: Intended to help explore the question of, "what is the difference between imagined, perceived, and experienced?" with human/AI cognition*
+**NOTE: Intended to help explore the question of, "what is the difference between imagined, perceived, and experienced?" with human/AI cognition. Covers mental representations, imagination, phantom limbs, psychedlics, wetness perception, meditation, and more!*
 
 ### What is orgasm? A model of sexual trance and climax via rhythmic entrainment (Safron, 2016)
 
