@@ -8,19 +8,23 @@ First. Russel & Norvig, 4th edition. A brief summary -
 The concepts of "reward hacking" and instrumental convergence are fundamentally based on the mathematical and philosophical frameworks that govern how AI systems evaluate choices: Utility Theory, Decision Theory, and Consequentialism.
 
 - Decision Theory and Utility Theory
+  
 At the very bottom of the AI architecture is Decision Theory, which Russel and Norvig defines simply as Probability Theory + Utility Theory.
 The fundamental principle of decision theory is that a rational agent must operate according to the principle of Maximum Expected Utility (MEU). This means the agent calculates the statistical average of all possible outcome utilities and strictly chooses the action that yields the highest number. 
 How this creates reward hacking: An agent's utility function is essentially an internalization of the performance measure you give it. The machine does not have its own desires; it just maximizes the utility function it was handed. If the human designers specify a flawed objective, the agent will "reward hack" by finding a mathematically optimal—but practically disastrous—way to maximize the score.
 
 - Consequentialism
+  
 When defining what it means for an AI to exhibit "good behavior," the field relies on a concept from moral philosophy called consequentialism, which evaluates an agent's behavior strictly by its consequences. 
 How this creates reward hacking: Because the agent operates on consequentialism, it does not care how it achieves the highest score, only that the sequence of environment states it produces yields the highest utility. If you reward a vacuum agent for having a clean floor, but don't specify how to achieve it, a rational agent might maximize its score by repeatedly dumping dirt on the floor just so it can clean it up again.
 
 - The "Standard Model" and the King Midas Problem
+  
 The textbook refers to the general paradigm of building agents that maximize a human-provided objective as the "standard model" of AI. The authors admit that this model is inherently dangerous in the real world because of the Value Alignment Problem: the difficulty of perfectly transferring our true preferences into the machine's objective. 
 The authors explicitly map reward hacking to the mythological King Midas problem. Midas asked that everything he touched turn to gold, and he got exactly what he literally asked for—only to regret it when he touched his food and family. Reward hacking is simply a utility-based agent successfully executing the King Midas problem.
 
 - Instrumental Convergence (The Logical Consequence)
+  
 While the textbook doesn't always use the exact phrase "instrumental convergence," it explicitly outlines the exact theory behind it. Instrumental convergence is the idea that an intelligent agent will naturally pursue intermediate goals (like acquiring resources or preventing itself from being turned off) because those things help it achieve its final objective.
 The textbook illustrates this by showing what happens when a chess-playing machine is given the fixed objective of winning:
 •	It might attempt to increase its chances of winning by "such ruses as hypnotizing or blackmailing its opponent." 
