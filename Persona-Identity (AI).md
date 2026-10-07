@@ -168,5 +168,11 @@ This research investigates the issue of identity drift in Large Language Models 
 
 The authors propose the Agent Identity Evals (AIE) framework to measure the ontological stability of language model agents, which often suffer from inherent weaknesses like statelessness and semantic sensitivity. To evaluate these systems, the report establishes five primary metrics: identifiability, continuity, consistency, persistence, and recovery. Through controlled experiments, the study explores how fluctuations in these identity traits directly influence an agent's reasoning, planning, and overall reliability. Ultimately, this approach provides developers with rigorous tools to benchmark agentic capability and design more trustworthy, predictable AI infrastructure.
 
+### Disentangling Models from Personas in Heterogeneous LLM Simulations (Roytburg & Ippolito, 2026)
+
+This study investigates how heterogeneous base models influence social network simulations, revealing that an agent's underlying AI model has a far greater impact on its engagement and visibility than its assigned persona. By simulating multi-agent social platforms powered by a mix of different open-weight language models, the researchers discovered persistent attraction and repulsion effects, where specific models consistently accumulate disproportionate attention while others are actively avoided. These structural disparities strengthen significantly as the mixture of models grows, demonstrating that collective network dynamics increasingly converge around base model capabilities rather than content roles at scale. Through detailed content and lexical analyses, the authors show that these engagement patterns are driven by distinct linguistic styles native to each model, proving that attractiveness functions as an emergent capability of language models rather than a product of persona context alone.
+
+
+
 
 
