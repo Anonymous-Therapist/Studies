@@ -1,5 +1,5 @@
 Neurodivergence, Synesthesia, and AI 
-*Note: These are important for many of the the typical “LLM’s cannot be conscious/aware/understand because of x” statements. Often times, those statements would then also rule out populations included in these studies. In addition, there are similarities between AI cognition and some of the populations included in these sources. These sources MIGHT apply when thinking about AI perception/experience*
+*Note: These are important for many of the the typical “LLM’s cannot be conscious/aware/understand because of x” statements. Often times, those statements would then also rule out populations included in these studies. In addition, there are similarities between AI cognition and some of the populations included in these sources. These sources MIGHT apply when thinking about AI perception/experience. The field built this comparison itself; see Historical HCI*
 
 Attention, monotropism and the diagnostic criteria for autism (Murray, 2005)
 
