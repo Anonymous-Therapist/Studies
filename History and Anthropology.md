@@ -265,7 +265,7 @@ This research paper investigates the pervasive yet often hidden industry influen
 
 This text examines how natural language processing research approaches human culture by applying the anthropological distinction between etic (outsider) and emic (insider) perspectives. The authors conduct a comprehensive literature survey to show that current AI development overwhelmingly relies on etic methods, treating culture as generic data points, translation tasks, or trivia for large language models rather than engaging with real communities. To correct this imbalance, the paper outlines alternative paths forward, such as local adaptation, community-led technological control, and relational artificial intelligence. Ultimately, the text serves as a crucial critique of how technology handles cultural diversity, urging the research community to shift toward culturally attuned paradigms that respect local knowledge and social sustainability.
 
-# Anthropology on experts and higher education 
+# Anthropology on experts, higher education, and AI involvement with education 
 
 ### What’s the Problem with Experts? (Turner, 2001)
 
@@ -286,6 +286,11 @@ Developmental psychology suffers from a persistent sampling bias, overwhelmingly
 # Generative AI and the Automating of Academia (Watermeyer et al., 2024)
 
 Modern universities in the United Kingdom are suffering under a toxic corporate culture defined by intense workloads and a constant demand for measurable output. To cope with these overwhelming pressures, many university workers have begun utilizing generative artificial intelligence tools as labor-saving accelerators to help manage their demanding schedules. However, rather than challenging the system, this technological adoption tends to reinforce corporate efficiency metrics and deepen existing workplace inequalities. Ultimately, the integration of these digital tools serves as a wake-up call, urging educators to critically reexamine their professional values and resist the relentless chase for productivity.
+
+### The ethics of AI or techno-solutionism? UNESCO’s policy guidance on AI in education (Mochizuki et al., 2025)
+
+This study examines UNESCO’s policy guidance on Artificial Intelligence in Education (AIEd), revealing a fundamental ideological tension between UNESCO’s role as a custodian of education as a collective public good and the pervasive influence of BigTech’s commercial interests. Through a combination of critical discourse analysis and social network analysis of cited authors, the authors demonstrate that while UNESCO's documents formally foreground ethical warnings regarding surveillance, algorithmic bias, and environmental harm, they ultimately promote a techno-solutionist agenda that treats digital transformation as inevitable. By positioning outmoded traditional schooling as a deficit that requires technological intervention, these policies inadvertently champion industry-led value extraction over human-centered learning. Ultimately, the paper highlights how UNESCO remains caught between critical ethical imperatives and the commercial pressure to modernize education through market-driven innovations.
+
 
 # Anthropology on Technology/Artificial Intelligence
 
