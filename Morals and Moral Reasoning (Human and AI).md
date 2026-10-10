@@ -76,6 +76,11 @@ This research investigates the neurocomputational mechanisms driving human moral
 
 The academic article investigates the deep socio-cultural political divide in contemporary America, arguing that partisan friction extends far beyond standard policy disagreements into the realm of identity and values. By utilizing cultural and narrative theories, the authors explore how political leaders, digital media platforms, and even cultural institutions like sports and language function as battlegrounds that continuously reinforce in-group and out-group hostility. The overarching purpose of the paper is to demonstrate that modern polarization has transformed political affiliation into a core social identity where opponents are viewed with moral contempt. Ultimately, the text calls for a paradigm shift in U.S. politics, advocating for multilingualism, intercultural dialogue, and conflict mitigation strategies that honor individual narratives and foster a more inclusive society.
 
+### Deconstructing the moral circle: Obligations as the driver of moral expansion (Crimston et al., 2026)
+
+The provided research article investigates the psychological distinction between recognizing moral rights and endorsing moral obligations, demonstrating that while people are generally more willing to grant moral rights to various entities, it is personal moral obligations that reliably drive prosocial action. Across multiple studies utilizing the Moral Expansiveness Scale, the authors reveal that although rights expand the moral circle symbolically, they often fail to translate into meaningful assistance. Conversely, positive obligations supply the crucial motivational force necessary to encourage helping behaviors, particularly toward non-human entities. Ultimately, this work deconstructs traditional notions of moral inclusion by showing that the duty to act is a much stronger predictor of prosociality than the mere acknowledgment of moral standing.
+
+
 # Morals in AI 
 
 ### The Capacity for Moral Self-Correction in Large Language Models (Ganguli et al., 2023)
@@ -117,6 +122,10 @@ This academic research paper investigates how effectively large language models 
 ### Mapping Moral Reasoning in LLMs: A Multi-Dimensional Analysis of Safety Principle Conflicts (Mahajan, 2025)
 
 This research article investigates how large language models navigate complex ethical dilemmas when safety principles directly contradict one another. The author introduces a multi-dimensional profiling framework that combines dictionary metrics, semantic similarities, and reasoning structures to analyze the internal ethical behaviors of various AI models. The study uncovers distinct ethical reasoning styles—such as rigid rule-adherence, situational pragmatism, and balanced integration—demonstrating that models possess underlying decision-making patterns shaped during training. Ultimately, the paper provides a robust methodology for auditing AI morality, highlighting the urgent need for transparent evaluations as artificial intelligence becomes more deeply integrated into sensitive, high-stakes human environments.
+
+### Decoding moral responses in AI: A quantitative analysis of large language models (Hui et al., 2025)
+
+This study investigates how large language models (LLMs) process moral dilemmas by evaluating their outputs across different scenarios and ethical frameworks. The authors assess multiple models using both personal and impersonal dilemmas paired with neutral, utilitarian, or deontological preambles to observe whether artificial intelligence mimics human decision-making biases. The findings reveal that while LLMs naturally lean toward utilitarian outcomes in impersonal situations, they also show a high degree of sensitivity to prompt framing. Ultimately, this research highlights the importance of artificial intelligence psychology in understanding how AI systems generate ethical responses, thereby supporting their responsible societal advancement.
 
 
 # SEE ALSO - AI Psychology, Emotions, Emotion-Attention, and Residual Streams
