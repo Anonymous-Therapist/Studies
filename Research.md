@@ -25,8 +25,6 @@ This research paper investigates methodological factors that contribute to study
 
 
 
-# Industry Funded Research
-
 ### Industry funding of university research and scientific productivity (Hottenrott & Thorwarth, 2010)
 The provided document explores the complex relationship between corporate financial support for higher education and the resulting academic outcomes of university professors in Germany. The authors investigate whether accepting industry funding for academic research detracts from traditional scientific productivity or instead enhances commercial applications like patenting. Through empirical analysis of nearly seven hundred professors across various technical and scientific fields, the study evaluates how private sector sponsorship influences both the quantity and quality of journal publications versus patent citations. Ultimately, the research aims to inform policymakers about the long-term implications of shifting funding models, highlighting a potential trade-off between reduced academic publishing and improved applied research impact.
 
@@ -103,6 +101,7 @@ This bibliometric study analyzes nearly 17,000 research papers to map the rapidl
 This research explores the increasing reliance of academic natural language processing (NLP) research on private technology companies, specifically investigating whether this trend represents a beneficial partnership or a concerning form of corporate capture. The authors conducted a comprehensive survey of one hundred academic papers published at EMNLP 2022, analyzing their authors' affiliations, types of contributions, and crucial bibliometric citations such as datasets and pre-trained models. Their investigation revealed that researchers cite industry-produced artifacts at a rate three times higher than expected, demonstrating a profound structural dependency that is further amplified by significant disparities in computational resources. Ultimately, the text highlights how this heavy reliance on commercial infrastructure threatens academic independence and offers concrete policy suggestions, such as mandatory funding disclosures and dedicated publication tracks, to safeguard institutional diversity and research transparency in the field.
 
 # Industry Funded Research
+
 ### The Influence of Industry Sponsorship on the Research Agenda: A Scoping Review (Fabbri et al., 2018)
 Commercial entities frequently shape scientific priorities by funding research that directly serves their economic interests rather than broader societal needs. By directing financial resources toward profitable products and legal defenses, corporate sponsors subtly distort academic inquiries across diverse fields like medicine, nutrition, and manufacturing. This foundational bias restricts the availability of objective evidence, ultimately skewing public policy decisions and undermining public health outcomes. To mitigate these pervasive conflicts of interest, researchers emphasize the urgent necessity of enhancing financial transparency and strengthening institutional oversight.
 
