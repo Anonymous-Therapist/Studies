@@ -669,6 +669,9 @@ This article explores how positive psychology and brain culture are increasingly
 
 This systematic review explores the scientific challenges and criticisms surrounding positive psychology as it enters its third wave of research. The authors analyze thirty-two peer-reviewed papers to categorize various objections into six overarching themes, ranging from inadequate theoretical frameworks and flawed methodologies to allegations of pseudoscience, cultural bias, and serving as a decontextualized neoliberalist ideology. Ultimately, the study does not attempt to refute these arguments, but rather provides a descriptive overview of contemporary critiques to serve as a foundational touchpoint that guides future scholarly debate and drives the evolution of the field.
 
+### The Assenting Echo: Anglo-American Values in Contemporary Psychoanalytic Developmental Psychology (KIRSCHNER, 1990)
+The excerpt investigates how formal psychological theories are deeply intertwined with the cultural settings in which they take root and evolve. The author demonstrates this by examining the cultural borrowing of psychoanalysis, showing how Anglo-American and British theorists shifted Sigmund Freud’s original focus toward the development of the ego and self. This evolution heavily emphasizes self-reliance, self-direction, and verbal expression, core traits that trace their lineage back to radical Protestant traditions and their secular counterparts. Ultimately, the text illustrates that these psychological models achieved prominence because they resonate with deeply rooted cultural values concerning autonomy and individuality, effectively transforming therapeutic concepts into sanctioned societal ideals.
+
 
 
 
