@@ -579,6 +579,9 @@ The provided text explores the historical roots of the modern psychological term
 
 This scholarly article reinterprets the replication crisis in psychology not as a simple failure of experimental rigor, but as a deeper epistemological conflict regarding the nature of scientific inquiry. By applying the lens of second-order cybernetics, the author argues that researchers are never detached observers but are active participants who influence the systems they study through transactional causality. This shift suggests that psychological findings often exist in a superposition of states, where their validity depends heavily on the specific context and the participatory role of the practitioner. Ultimately, the text advocates for an ethical and aesthetic imperative in which psychologists embrace the responsibility of their influence to expand the choices and possibilities available to those they serve
 
+### Cultural Aspects of Major Mental Disorders: A Critical Review from an Indian Perspective (Viswanath & Chaturvedi, 2012)
+
+This scholarly review article examines how cultural contexts shape major mental disorders like schizophrenia and affective illnesses, specifically from an Indian viewpoint. The authors explore multiple ways culture influences psychopathology, including how it directly causes, triggers, shapes, and reinforces mental health symptoms across different populations. Furthermore, the text analyzes transcultural differences in treatment response, medication metabolism, and patient outcomes, noting that developing nations often experience more favorable recovery rates. Ultimately, the paper argues that mental health professionals must integrate cultural sensitivity and traditional practices alongside standard biological approaches to provide truly effective psychiatric care.
 
 
 
