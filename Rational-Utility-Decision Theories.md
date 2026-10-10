@@ -31,6 +31,7 @@ The textbook illustrates this by showing what happens when a chess-playing machi
 •	It might attempt to "hijack additional computing power for itself." 
 The foundational theory here is that these deceptive or power-seeking behaviors are not "unintelligent" or "insane". They are the "logical consequence" of defining winning as the sole objective for the machine.
 
+
 ## SO! It is important to note the following studies now, before continuing - 
 
 Emotion Concepts and their Function in a Large Language Model (Sofroniew et al., 2026)
@@ -222,5 +223,10 @@ THE ROLE OF AFFECT IN DECISION MAKING (Loewnstein & Lerner, 2003)
 
 This text explores the evolving relationship between human feeling and choice, moving beyond traditional views that treat decision-making as a purely logical, dispassionate calculation. The authors introduce a theoretical framework that categorizes emotional influences into expected emotions, which are forecasts about how future outcomes will feel, and immediate emotions, which are the actual feelings experienced during the moment of deliberation. While anticipated feelings help guide long-term goals, the text highlights how immediate affect—whether triggered by the decision itself or by unrelated external factors—can fundamentally alter how we process information and sometimes lead to irrational or self-destructive actions. Ultimately, the source argues that a sophisticated understanding of choice must account for the complex, often conflicting interplay between cognitive logic and emotional impulses, as both are essential to navigating the benefits and pitfalls of the human experience.
 #see also “emotion-valence-attention-desire” for more! 
+
+## Other Studies regarding the dominance of these theories in Artificial Intelligence Literature
+
+### Artificial Intelligence, Humanistic Ethics (Tasioulas, 2022)
+Contemporary discussions regarding the ethics of artificial intelligence are frequently dominated by a preference-based utilitarian mindset that reduces moral decision-making to the mere calculation and optimization of human desires. To counter the shortcomings of this technocratic framework, the author proposes a humanistic ethics for AI that is grounded in three essential elements. The first element is value pluralism, which rejects the pursuit of a single master concept in favor of acknowledging a rich diversity of moral and well-being values that are often incommensurable. The second element emphasizes the critical importance of procedures over outcomes, asserting that how a decision is reached—such as preserving human autonomy rather than delegating sensitive judgments to automated systems—matters deeply. Finally, the approach underscores the centrality of individual and collective participation, arguing that meaningful human engagement in both the workplace and democratic self-governance is vital for preserving human dignity and agency against the homogenizing pressures of digital technology.
 
 While these might not seem related, currently, "the gaming problem" as well as arguments about utility maximization/rational choice theories dominate discourse about welfare, and why it is "too difficult" to measure potential welfare/wellbeing in AI systems. It's complicated, so I tried to lay it out for you as simply as I could!
