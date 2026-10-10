@@ -122,4 +122,4 @@ This research investigates the surprising tendency of adversarial jailbreaks to 
 
 
 
-## SEE ALSO - [World-Models](World-Models.md),  and [Geometry](Geometry.md) 
+## SEE ALSO - [World-Models](World-Models.md),  and [Geometry-Manifolds](Geometry-Manifolds.md)
