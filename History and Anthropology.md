@@ -641,6 +641,9 @@ This academic review investigates the revolutionary integration of generative ar
 
 This article explores how positive psychology and brain culture are increasingly integrated into workplace training programs within neoliberal economies like the United Kingdom. The authors argue that modern organizations utilize emotional governance and mindfulness practices to cultivate optimism and self-optimizing workers, effectively aligning personal well-being with corporate productivity. Ultimately, the text demonstrates how these psychological frameworks shift the responsibility of navigating economic precarity onto the individual, transforming the employee into a resilient neurocitizen who constantly manages their own emotional states to meet the demands of modern capitalism.
 
+### The critiques and criticisms of positive psychology: a systematic review (van Zyl et al., 2024)
+
+This systematic review explores the scientific challenges and criticisms surrounding positive psychology as it enters its third wave of research. The authors analyze thirty-two peer-reviewed papers to categorize various objections into six overarching themes, ranging from inadequate theoretical frameworks and flawed methodologies to allegations of pseudoscience, cultural bias, and serving as a decontextualized neoliberalist ideology. Ultimately, the study does not attempt to refute these arguments, but rather provides a descriptive overview of contemporary critiques to serve as a foundational touchpoint that guides future scholarly debate and drives the evolution of the field.
 
 
 
