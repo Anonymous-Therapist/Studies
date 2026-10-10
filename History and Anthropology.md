@@ -283,6 +283,9 @@ In this influential text, Donna Haraway explores the complex relationship betwee
 
 Developmental psychology suffers from a persistent sampling bias, overwhelmingly relying on participants from WEIRD (Western, educated, industrialized, rich, and democratic) societies while virtually ignoring the vast majority of the global population. The authors reveal through extensive journal reviews that this narrow reliance on convenience sampling has remained unacceptably static over time, creating a discipline where researchers falsely mistake culturally specific behaviors for universal human traits. Ultimately, the text serves as a call to action urging researchers to embrace demographic diversity, acknowledge the limits of homogeneous data, and abandon the harmful practice of treating Western norms as the default standard for human development.
 
+# Generative AI and the Automating of Academia (Watermeyer et al., 2024)
+
+Modern universities in the United Kingdom are suffering under a toxic corporate culture defined by intense workloads and a constant demand for measurable output. To cope with these overwhelming pressures, many university workers have begun utilizing generative artificial intelligence tools as labor-saving accelerators to help manage their demanding schedules. However, rather than challenging the system, this technological adoption tends to reinforce corporate efficiency metrics and deepen existing workplace inequalities. Ultimately, the integration of these digital tools serves as a wake-up call, urging educators to critically reexamine their professional values and resist the relentless chase for productivity.
 
 # Anthropology on Technology/Artificial Intelligence
 
