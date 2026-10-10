@@ -122,6 +122,9 @@ This research report examines the historical evolution and current challenges of
 
 This research paper investigates how the terminology and specific models associated with "Language Models" (LMs) have continuously evolved over time within natural language processing literature. By analyzing thousands of scientific publications from major computational linguistics conferences between 2020 and 2023, the authors examine the "Ship of Language Models" paradox, which occurs when an overarching term remains standard while its underlying technical referents are entirely replaced. Their findings reveal a super-linear surge in general LM discussions alongside a dramatic shortening of a model's cultural lifespan, demonstrating that older models like BERT dominate peripheral applications while newer architectures rapidly capture central research discourse.
 
+### Historical threads, missing links, and future directions in AI in education (Williamson & Eynon, 2020)
+
+This editorial article explores the complex integration of artificial intelligence into educational settings, tracing its roots from early cybernetics to modern data-driven systems. The authors examine how AI enters schools through academic research, commercial edtech products, technological infrastructures, and government policy frameworks. Furthermore, the text highlights significant concerns regarding algorithmic bias, corporate control, and data surveillance, while advocating for a more critical, multidisciplinary approach to studying educational technology. Ultimately, the piece aims to problematize contemporary optimism surrounding digital learning tools and emphasizes the need for human rights protection and participatory research methods in shaping future educational policies.
 
 # History of Higher Education 
 
@@ -278,6 +281,14 @@ This scholarly article investigates the unsettling relationship between academic
 ### Situated Knowledges: The Science Question in Feminism and the Privilege of Partial Perspective (Haraway, 1988)
 
 In this influential text, Donna Haraway explores the complex relationship between feminist theory and the concept of scientific objectivity, ultimately proposing a framework of situated knowledges. She critiques the traditional "god trick" of science—the illusion of a disembodied, universal gaze that claims to see everything from nowhere—by arguing that all vision is actually partial, embodied, and localized. Rather than descending into total relativism, Haraway suggests that true objectivity is achieved through accountable positioning, where researchers acknowledge their specific historical and social locations. By treating the subjects of study as active agents and actors rather than passive resources to be mapped, she envisions a successor science built on a web of interconnected, critical perspectives.
+
+### The business of development: The institutional rationales of technology corporations in educational development (Patil, 2022)
+
+This research paper investigates the institutional rationales of major U.S. technology corporations as they increasingly engage in international educational development. The author utilizes qualitative methods, including interviews and document analysis, to establish a framework that categorizes corporate involvement across three distinct layers: industry logic, core business models, and internal organizational divisions. Ultimately, the study reveals that while traditional aid organizations focus on foreign policy or specific conditions, technology transnational corporations participate in global education primarily for financial gain and strategic market expansion.
+
+### From ‘the conscience of humanity’ to the conscious human brain: UNESCO’s embrace of social-emotional learning as a flag of convenience (Bryan, 2022)
+
+UNESCO is shifting its educational focus toward social-emotional learning and brain-based psychology, using the slogan "SEL for SDGs" to champion sustainable development goals through digital and cognitive training. This institutional pivot serves as a flag of convenience that helps the agency secure vital funding and relevance within a global governance landscape increasingly dominated by private corporations, EdTech companies, and neoliberal interests. By reducing systemic global challenges like inequality and climate change down to neurological adjustments and individual behavioral changes, UNESCO unfortunately distracts from larger economic problems and drifts away from its foundational mission as the moral conscience of humanity.
 
 ### The persistent sampling bias in developmental psychology: A call to action (Nielsena et al., 2006)
 
