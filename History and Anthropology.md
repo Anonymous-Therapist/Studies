@@ -170,6 +170,9 @@ In "Tech-Colonialism: Gentrification, Resistance, and Belonging in San Francisco
 
 The text explores the emergence of the Californian Ideology, a contradictory "heterogeneous orthodoxy" that fused the anti-authoritarian counter-culture of the 1960s with the market-driven neoliberalism of Silicon Valley. Richard Barbrook and Andy Cameron argue that this belief system relies on a heavy dose of technological determinism, imagining that digital tools will naturally create a Jeffersonian democracy or an electronic agora free from state interference. However, the authors critique this vision as a "retro-utopia" that conveniently ignores how the internet and computing actually relied on massive state subsidies and public funding. By promoting a radical individualism while disregarding systemic issues like racism, social polarization, and the digital divide, the ideology serves as a mask for a new "virtual class" to thrive within a fragmented society. Ultimately, the essay calls for a European alternative that embraces a mixed economy and conscious collective action to ensure the information age is inclusive and universal rather than a high-tech reinvention of past inequalities.
 
+
+
+
 # Sillicon Valley, Big Tech, Funding, and Research Sources
 
 ### Research Perspectives on AI Measurement: Will the Real AI Researcher Please Stand Up? (Owen-Smith, 2025)
@@ -187,6 +190,10 @@ In "Regionalism in Stanford’s Contribution to the Rise of Silicon Valley," Ste
 ### SILICON VALLEY AND DIVERSITY (Childs, 2015)
 
 Ted Childs critiques the chronic lack of leadership regarding racial and gender inclusion in the tech industry, arguing that Silicon Valley’s current diversity struggles are a symptom of a broader national failure to cultivate minority STEM talent. By contrasting modern corporate indifference with the visionary heritage of IBM, which established equal opportunity policies decades before they were legally mandated, the author illustrates how intentional executive action can successfully build a robust talent pipeline. He asserts that businesses must move beyond "benign neglect" and actively engage with Historically Black Colleges and Universities to secure the skilled workforce necessary for future global competition. Ultimately, the text serves as a call to action, warning that the survival of American corporations depends on treating diversity and public education as strategic imperatives rather than optional social gestures.
+
+### Cosmos-Politanism: Transhumanist Visions of Global Order from the First World War to the Digital Age (Bell & Taillandier, 2025)
+
+This scholarly essay investigates transhumanism as a major strand of international political thought, tracing its evolution from early twentieth-century socialist projects to contemporary Silicon Valley libertarianism and liberal technocracy. The authors argue that transhumanists across different eras have consistently championed radical human improvement through technoscientific intervention, utilizing biology, space engineering, and artificial intelligence not merely to upgrade individual bodies, but to fundamentally reorder global governance and transcend state-centric systems. By examining key figures from the interwar period to the digital age, the text reveals how these thinkers share a vanguardist reliance on scientific elites and embrace a cosmos-politan vision that projects human evolution beyond earthly borders. Ultimately, the source demonstrates that transhumanist ideologies—despite their vast political differences—converge on the ambitious goal of engineering a future where traditional politics and human limitations are rendered obsolete.
 
 ### Mapping HCI research methods for studying social media interaction: A systematic literature review (Shibuya et al., 2022)
 
