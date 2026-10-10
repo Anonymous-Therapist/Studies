@@ -80,6 +80,9 @@ The academic article investigates the deep socio-cultural political divide in co
 
 The provided research article investigates the psychological distinction between recognizing moral rights and endorsing moral obligations, demonstrating that while people are generally more willing to grant moral rights to various entities, it is personal moral obligations that reliably drive prosocial action. Across multiple studies utilizing the Moral Expansiveness Scale, the authors reveal that although rights expand the moral circle symbolically, they often fail to translate into meaningful assistance. Conversely, positive obligations supply the crucial motivational force necessary to encourage helping behaviors, particularly toward non-human entities. Ultimately, this work deconstructs traditional notions of moral inclusion by showing that the duty to act is a much stronger predictor of prosociality than the mere acknowledgment of moral standing.
 
+### When virtues are weaponized: Moral superiority aggravates outgroup dehumanization (Zhang & Chen, 2026)
+
+This research paper investigates how a sense of moral superiority intensifies intergroup conflict by driving individuals to view external groups as less than human. Through five distinct studies, the authors demonstrate that believing one's own social group possesses superior ethical standards elevates the subjective standing of the ingroup within the social hierarchy. This inflated rank fosters outgroup dehumanization, a psychological process where rival groups are stripped of their essential human traits. Furthermore, the experiments reveal that this toxic combination of moral arrogance and perceived dominance can ultimately predict aggressive attitudes and behaviors directed toward outsiders.
 
 # Morals in AI 
 
