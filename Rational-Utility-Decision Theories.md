@@ -229,9 +229,9 @@ This article introduces the priority heuristic as a robust alternative to tradit
 ### 
 
 
-## What does the research say about how humans and animals and other minds make decisions? Some THOUGHTS from some other disciplines outside of AI! (But see also [Morals and Moral Reasoning](Morals%20and%20Moral%20Reasoning.md) for more! 
+## What does the research say about how humans and animals and other minds make decisions? 
+**Some THOUGHTS from some other disciplines outside of AI! (But see also [Morals and Moral Reasoning](Morals%20and%20Moral%20Reasoning.md) for more!)** 
 
-**Decision-Making**
 
 ### Information Theory of Decisions and Actions (Tishby & Polani)
 
