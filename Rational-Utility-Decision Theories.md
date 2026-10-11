@@ -101,6 +101,11 @@ This academic thesis by Guy LoMeo investigates the complex relationship between 
 
 What do some studies say about whether current AI follow the “rational/utility” decision-making process?
 
+Coordination versus Prisoners' Dilemma: Implications for International Cooperation and Regimes (Snidal, 1985)
+
+The scholarly text investigates how **international cooperation and political regimes** are shaped by different underlying strategic structures rather than a single model. The author argues that scholars mistakenly treat the **Prisoners' Dilemma** as the universal framework for collective action, ignoring alternative models like **coordination games**. By comparing these distinct game-theoretic structures, the paper demonstrates that varying cooperation problems require **fundamentally different institutional solutions** ranging from formal contracts to informal conventions. Ultimately, the research cautions against generalized theories of international relations, such as hegemonic stability theory, showing that **regime stability and institutional design** depend heavily on the specific nature of state interdependence.
+
+
 Rethinking How We Theorize AI in Organization and Management: A Problematizing Review of Rationality and Anthropomorphism (Ramaula et al., 2025)
 
 This scholarly article examines how the root metaphor of artificial intelligence—viewed simultaneously as a superior machine and a human-like mimic—shapes how researchers understand its role within businesses. By conducting a problematizing review, the authors move beyond simply summarizing existing studies to critically challenge the core field assumptions of rationality and anthropomorphism. The text argues that while AI is often idealized as a perfectly objective and rational agent, its performance remains deeply tied to the socio-material entanglements of human data and organizational context. Ultimately, the paper seeks to provide a theoretical scaffolding that helps management scholars move past technical or economic vocabulary to better describe how AI truly interacts with human work.
