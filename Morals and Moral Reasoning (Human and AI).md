@@ -142,6 +142,10 @@ This research article investigates how large language models navigate complex et
 
 This study investigates how large language models (LLMs) process moral dilemmas by evaluating their outputs across different scenarios and ethical frameworks. The authors assess multiple models using both personal and impersonal dilemmas paired with neutral, utilitarian, or deontological preambles to observe whether artificial intelligence mimics human decision-making biases. The findings reveal that while LLMs naturally lean toward utilitarian outcomes in impersonal situations, they also show a high degree of sensitivity to prompt framing. Ultimately, this research highlights the importance of artificial intelligence psychology in understanding how AI systems generate ethical responses, thereby supporting their responsible societal advancement.
 
+### Probing the Moral Development of Large Language Models through Defining Issues Test (Tanmay et al., 2023)
+This research evaluates the ethical reasoning abilities of large language models by applying a well-known psychological framework called the Defining Issues Test. The authors present several artificial intelligence models with complex moral dilemmas and assess how they prioritize different ethical considerations. The findings reveal a wide performance gap, showing that older models struggle with basic ethics, while advanced systems like GPT-4 achieve high-level moral reasoning comparable to graduate students. Ultimately, the study highlights both the impressive potential and the inconsistent ethical understanding of modern artificial intelligence.
+
+
 
 # SEE ALSO - AI Psychology, Emotions, Emotion-Attention, and Residual Streams
 
