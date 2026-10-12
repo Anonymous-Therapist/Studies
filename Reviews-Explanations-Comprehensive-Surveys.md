@@ -11,15 +11,27 @@ The provided source material serves as an introductory textbook for graduate stu
 
 ### Foundations of Statistical Natural Language Processing
 This webpage serves as the **official companion site** for a prominent textbook on computational linguistics authored by Chris Manning and Hinrich Schütze. Its main purpose is to support readers and educators by providing **chapter-by-chapter breakdowns**, supplementary lecture slides, and lists of errata. Additionally, the platform encourages community engagement by welcoming **reader feedback and corrections** while documenting the numerous international universities that utilize the text in their curricula.
-Link: https://nlp.stanford.edu/fsnlp/
+
+#### Link: https://nlp.stanford.edu/fsnlp/
 
 ### The LINGUIST List
 **The LINGUIST List** serves as a **comprehensive global hub** for academic professionals, researchers, and students dedicated to the **study of language**. The platform's homepage organizes a vast array of resources, including **scholarly publications**, professional services, and community directories. Furthermore, it highlights **recent announcements** concerning academic jobs, upcoming conferences, and specialized workshops spanning various subfields of the discipline. Ultimately, its primary purpose is to **foster international collaboration** and keep scholars informed about the **latest developments** in linguistic research and education.
-Link: https://linguistlist.org/
+
+#### Link: https://linguistlist.org/
 
 ### Speech and Language Processing (3rd ed. draft) Open Access Textbook
 This text provides an overview of an **open-access academic textbook** authored by Daniel Jurafsky and James H. Martin, titled **"Speech and Language Processing."** It outlines the contents of its **third edition draft**, which is organized into multiple volumes covering foundational concepts, advanced language models, and linguistic structures. Additionally, the page highlights **recent updates and improvements**, such as newly revised chapters on transformers and large language models, while inviting instructors and students to **utilize and provide feedback** on the material.
 Link: https://web.stanford.edu/~jurafsky/slp3/
+
+### Ecco: An Open Source Library for the Explainability of Transformer Language Models
+**Ecco** is an open-source Python library designed to help developers and researchers **explore and understand pre-trained Natural Language Processing models** directly inside Jupyter notebooks. Built on top of PyTorch and Hugging Face, the tool offers **interactive visualizations** that decode the inner workings of popular Transformer architectures like GPT-2, BERT, and T5 without requiring any model training. Users can easily examine **feature attributions**, monitor candidate token probabilities, and track **neuron activation patterns** across different internal layers. Ultimately, this software bridges the gap in AI interpretability by providing clear, visual insights into **how language models process text and make predictions**.
+
+#### Link: https://github.com/jalammar/ecco
+
+### LM Transparency Tool: Interactive Tool for Analyzing Transformer Language Models (Tufanov et al., 2024)
+The provided source introduces the **LM Transparency Tool**, an innovative open-source web application designed to **demystify the internal decision-making processes** of large Transformer-based language models. By filtering out irrelevant operations, the toolkit maps out the **critical information flow subgraph** that directly contributes to a specific model output, making the analysis significantly faster and more manageable than traditional methods. Furthermore, the platform offers an **interactive graphical user interface** that allows researchers to drill down into fine-grained components like individual attention heads and feed-forward neurons while utilizing **vocabulary projections** to interpret how internal representations evolve. Ultimately, the framework serves as a practical asset for the AI safety and interpretability community, enabling experts to **efficiently validate hypotheses**, check for factual reliability, and uncover hidden biases in complex neural networks.
+
+#### Link: https://github.com/facebookresearch/llm-transparency-tool
 
 ## Surveys
 
