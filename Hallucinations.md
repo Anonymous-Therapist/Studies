@@ -1,5 +1,7 @@
 # Hallucinations 
 
+### DO I KNOW THIS ENTITY? KNOWLEDGE AWARENESS AND HALLUCINATIONS IN LANGUAGE MODELS (Ferrando et al., 2025)
+Large language models frequently struggle with factual errors, but the internal mechanisms driving model hallucinations remain poorly understood. To address this gap, researchers utilize sparse autoencoders as an interpretability tool to uncover specific directions within a model's representation space that govern entity recognition and self-knowledge. These meaningful directions successfully dictate whether a model can accurately recall facts about a given subject or whether it will ultimately refuse to answer due to a lack of information. Furthermore, manipulating these internal representations causally influences downstream attention mechanisms, demonstrating that instruction-tuning successfully repurposes existing neural pathways to control knowledge refusal and mitigate hallucinations.
 
 ### The Detectability Gap: Hidden Heterogeneity in Hallucination Detection Across Language Models (Darshan et al., 2026)
 
