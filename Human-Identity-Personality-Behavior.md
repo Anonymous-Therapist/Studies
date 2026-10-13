@@ -172,7 +172,8 @@ This academic review article explores self-concept clarity, which evaluates how 
 
 This qualitative research study investigates cultural and ethnic identity among Southwestern American Indian youth, parents, and elders to understand how heritage is defined and passed down across generations. By conducting focus groups across different age groups and residential backgrounds, the authors successfully validated existing identity constructs—such as traditions, language, and spirituality—while discovering new dimensions like historical trauma, discrimination, and specific community values. Ultimately, the work demonstrates the importance of qualitative methods in capturing the authentic perspectives of indigenous community members, revealing that core concepts like respect, family support, and cultural legacy remain vital for resilience despite the challenges of urbanization and systemic hardship.
 
-
+### Positioning: The Discursive Production of Selves (Davies & Harre, 1990)
+The text introduces **positioning theory** as a dynamic framework for social psychology that replaces static concepts like formal roles with the fluid realities of **conversational interactions**. The authors argue that human behavior and selfhood are continuously shaped through **discursive practices** and unfolding narratives rather than pre-existing, abstract rules. By examining how speakers assign **subject positions** to themselves and others—often leading to unintended friction and differing interpretations—the paper demonstrates that words carry multiple meanings depending on the underlying story lines and **moral orders** invoked by the participants. Ultimately, the framework reveals how everyday conversations actively construct our social identities and relationships in real time.
 
 # Role-Play and Code Switching in Humans
 
