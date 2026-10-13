@@ -1,5 +1,6 @@
 # Linguistic Studies
 
+
 ## An experimental approach to linguistic representation (Branigan & Pickering, 2017)
 
 In this text, Holly P. Branigan and Martin J. Pickering challenge the traditional division of labor between linguists and psychologists by advocating for structural priming as a superior method for investigating linguistic representations. While linguistic theory has historically relied on acceptability judgments, the authors argue that these explicit intuitions are often confounded by processing difficulty and cannot be used with populations like young children. Instead, they propose that the implicit tendency of speakers to repeat grammatical patterns reveals a single, shallow level of syntax that is distinct from, yet interfaced with, semantic and phonological representations. By synthesizing evidence from diverse languages and developmental studies, the paper seeks to establish a psychologically motivated account of language that replaces static grammatical theories with a dynamic, evidence-based understanding of how the mind structures speech.
