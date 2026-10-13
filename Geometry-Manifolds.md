@@ -123,6 +123,10 @@ This research paper investigates how artificial intelligence models process Afri
 
 This research paper investigates the geometric evolution of predictive information across the internal layers of large language models during next-token prediction. By tracking how predictive readout subspaces shift along the Grassmann manifold, the authors discover that transformer networks process information through three distinct developmental phases: seeding candidate tokens in superposition, hoisting and overriding choices without changing rank, and ultimately converging on a final focal prediction. Ultimately, the study reveals that deeper language models utilize their extra capacity primarily for candidate disambiguation rather than initial generation or final output alignment.
 
+### Beyond Scalars: Evaluating and Understanding LLM Reasoning via Geometric Progress and Stability (Jiang et al., 2026)
+This text introduces TRACED, a novel framework designed to evaluate the reasoning quality of Large Language Models (LLMs) by analyzing their internal operations through a geometric lens rather than relying on traditional, less reliable scalar probabilities. The authors demonstrate that correct reasoning follows a high-progress, stable trajectory characterized by significant semantic displacement and minimal curvature, whereas hallucinations and errors manifest as low-progress, unstable patterns defined by stagnation and erratic oscillations. To operationalize this, the framework first transforms hidden states into a discriminative quality space to eliminate noise, then mathematically computes Displacement and Curvature as fundamental kinematic signatures of thought. Ultimately, by feeding these geometric features into a Bayesian probabilistic model, TRACED successfully distinguishes valid deductions from faulty fabrications while bridging geometry and cognition by interpreting sharp curvature as Hesitation Loops and high displacement as Certainty Accumulation.
+
+
 
 # Manifolds Studies
 
