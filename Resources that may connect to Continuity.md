@@ -313,7 +313,8 @@ This conceptual article critically examines the foundational assumptions of the 
 
 This research paper introduces a clever method for protecting the intellectual property of large language models by treating their output characteristics as a unique digital signature. The authors demonstrate that a model's textual responses naturally inhabit a distinct geometric vector space driven by the parameters of its final layer, allowing creators to verify ownership through black-box API queries. To combat malicious actors who try to steal and disguise models using parameter-efficient fine-tuning attacks, the framework utilizes specialized techniques like compatibility testing and alignment verification to measure spatial similarities. Ultimately, this approach provides a robust and practical solution for provenance tracking and copyright protection without requiring direct access to the model's internal weights.
 
-
+### Agent Behavior Maps: Locating Agents by What They Would Do, Without Running Them (Fujikawa et al., 2026)
+The provided text introduces **Agent Behavior Maps**, a novel framework designed to **compare and evaluate LLM-based agents** by analyzing their log-likelihoods on **shared reference trajectories** without needing to actually run them in an environment. By leveraging **centered step and trajectory embeddings**, the method provides theoretical error bounds and demonstrates a strong empirical correlation with the **directly measured trajectory KL divergence** across multiple models. Furthermore, this approach successfully predicts **downstream success rates** and identifies **behavioral similarities** among agents across various benchmarks while revealing that **harness-component displacements** approximately compose in a predictable manner.
 
 
 ### Related topic: Model Similarities and differences and Personas-Identity
