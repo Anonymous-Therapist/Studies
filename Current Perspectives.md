@@ -69,6 +69,10 @@ Abstract: Responsibility and autonomy are central to effective humanartificial i
 ### From tools to thieves: Measuring and understanding public perceptions of AI through crowdsourced metaphors (Cheng et al., 2026)
 This research report investigates **public perceptions of artificial intelligence** by analyzing more than twelve thousand crowdsourced metaphors collected from a representative American demographic over a twelve-month period. The authors introduce a **scalable computational framework** that evaluates these metaphors to measure implicit human attitudes, specifically focusing on **anthropomorphism, warmth, and competence**. Their findings reveal that while the public increasingly views AI as **warm and human-like**, these evolving mental models—alongside significant demographic variations across age, gender, and race—strongly dictate public **trust and willingness to adopt** emerging technologies.
 
+### Perceptions and Acceptance of Artificial Intelligence: A Multi-Dimensional Study (Gerlich, 2023)
+This academic research paper investigates **public perceptions and acceptance of artificial intelligence** across Western nations by surveying over a thousand business scholars and utilizing structural equation modeling. The study examines how **trust, perceived risks, and societal attitudes** profoundly shape whether individuals view advanced technology as beneficial or harmful to humanity. Furthermore, the findings reveal that **public opinion is remarkably malleable** and heavily influenced by expert perspectives during structured discussions. Ultimately, the work aims to bridge the scholarly gap in understanding **societal preparedness for digital transformation**, highlighting the critical importance of public confidence in successful technology adoption.
+### SEE ALSO [History and Anthropology](History%20and%20Anthropology.md) and [Research](Research.md) 
+
 
 # General Studies on Mind Perception
 
