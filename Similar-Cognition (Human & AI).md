@@ -162,3 +162,18 @@ The provided research paper introduces the Platonic brain bridge hypothesis, pro
 ### Large Language Models Exhibit Human-Like Bayesian Hypocrisy (Vitali & Banaji, 2026)
 
 This research paper investigates whether large language models exhibit human-like Bayesian hypocrisy, a psychological phenomenon where individuals successfully apply statistical base rates themselves yet unfairly condemn others for doing the same. To test this, the authors evaluated advanced AI models like GPT-4o and Claude 3.7 Sonnet on standard probabilistic reasoning tasks and subsequent social judgment scenarios involving gendered professions. The findings reveal that while the models are capable of near-optimal statistical calculations, they paradoxically reproduce and even amplify human hypocrisy by judging a third party's identical mathematical reasoning as morally objectionable and unintelligent. Ultimately, the study highlights a jagged cognitive profile in modern artificial intelligence, cautioning that these systems struggle with internal consistency and fall prone to rigid rule-based condemnation when statistical realities conflict with socially acceptable norms.
+
+### Language Impairment as a Lens onto Large Language Models (He et al., 2025)
+This paper explores how **large language models** mirror biological brains by investigating whether their internal language systems share functional vulnerabilities with human **clinical aphasia**. To bridge neuropsychology and AI interpretability, the researchers introduce a dual-methodology framework combining **classifier-guided lesioning** of specific structural circuits with **continuous activation steering** of representational vectors to systematically induce aphasia-like breakdowns. Their findings reveal that while distinct language functions can be isolated to discrete circuits and vectors, these functions are actually **densely entangled** with significant circuit overlap across different aphasic profiles. Furthermore, the study demonstrates that structural lesions cause broad language damage, whereas representational steering **generalizes robustly** across diverse downstream tasks to reliably shift model behavior into clinically recognized language deficits.
+
+### Can Language Models Get “Aphasia” From Neuronal Ablation? (Worah & Bateman, 2026)
+This research paper investigates **how language models experience cognitive decline** when specific computational units are permanently damaged through **targeted neuronal ablation**. By systematically shutting down parts of both recurrent networks and Transformers and observing the resulting errors, the study uncovers **distinct architectural failure modes** that strikingly parallel clinical disorders like **Wernicke's aphasia, primary progressive aphasia, and Alzheimer's disease**. To rigorously measure these effects beyond simple accuracy drops, the authors introduce **diagnostic tools like vocabulary moment ratios and quantified Cloze tests**, revealing how different neural pathways handle word storage versus context routing. Ultimately, the work demonstrates that an artificial neural network's **underlying structural wiring dictates the exact trajectory of its language erosion**, offering a valuable **computational model for understanding neurodegeneration**.
+
+
+
+
+
+
+
+
+
