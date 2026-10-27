@@ -70,4 +70,12 @@ This paper investigates the fundamental challenges of detecting goal-directed be
 ### Narrative Lookahead in LLMs: Event-Level Decodability, Predictive Advantage, and Steering (Jung et al., 2026)
 This research paper investigates **narrative lookahead in large language models**, exploring whether these systems encode predictive information about forthcoming plot developments before generating them. To measure this foresight systematically across stories with diverse plots, the authors introduce an **event-level framework** that categorizes story milestones into three plot-independent attributes: changes within agents, between agents, and in the story world. Through **activation probing**, they discover that hidden states hold decodable signals about future events several steps ahead, though linear probes outperform text-only representations primarily for the immediate next event. Finally, the study demonstrates that **probe-guided activation steering** can successfully reshape the narrative event composition of generated stories, offering a novel method to understand and control open-ended text generation.
 
+### Intrinsic Goals for Autonomous Agents: Hierarchical Exploration Captures Future Volitional Action in Drosophila (Kutscher et al., 2026)
+To understand the roots of animal autonomy, this research investigates how hierarchical, intrinsically motivated agents—specifically modeled as digital fruit flies—can autonomously generate purposeful behaviors without relying on external rewards or direct task instructions. By testing twenty different computational objectives across curiosity, entropy, and competency, the study demonstrates that unsupervised skill discovery via an algorithm called DIAYN successfully replicates complex biological phenomena, including individual behavioral variability and prospective neural activity. Remarkably, these computational agents develop internal representations that predict future turn direction seconds in advance, closely mirroring the neural dynamics observed in the Inferior Posterior Slope (IPS) of real fruit flies. Ultimately, this work establishes a powerful framework for reverse-engineering animal autonomy, showing that both individual diversity and predictive internal representations can naturally emerge from a shared drive to maximize exploration and state-space coverage.
+
+
+
+
+
+
 
