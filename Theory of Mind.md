@@ -98,4 +98,10 @@ This research article investigates whether recent large language models possess 
 ### Traces of Social Competence in Large Language Models (Kouwenhoven, van der Meer, & Dujin, 2026)
 This research paper investigates theory of mind competencies in large language models by evaluating seventeen different architectures on a standardized inventory of false belief tasks. The authors demonstrate that while scaling model size and applying post-training adjustments generally improve performance, artificial systems rely heavily on surface-level patterns rather than genuine cognitive reasoning. Specifically, the inclusion of explicit mental-state vocabulary creates a crossover interaction effect that dramatically alters response outcomes across true and false belief scenarios. Through a targeted case study on the OLMo 2 model family, the study traces how these behavioral patterns evolve during the pre-training phase. Ultimately, the work successfully employs vector steering to isolate a distinct cognitive direction, proving that specific prompt phrasings act as the primary causal driver of an artificial intelligence's social reasoning performance.
 
+### The Efficacy of Conversational AI in Rectifying the Theory-of-Mind and Autonomy Biases: Comparative Analysis (Rządeczka et al., 2025)
+This study evaluates how effectively different conversational artificial intelligence models recognize emotions and correct cognitive biases, comparing specialized therapeutic chatbots against advanced general-purpose language models. The authors designed simulated user interactions to test how well these digital systems navigate theory-of-mind and autonomy biases without accidentally reinforcing unhealthy psychological distortions. Their findings reveal that general-purpose AI models significantly outperformed dedicated therapeutic chatbots in both cognitive restructuring and affect recognition tasks. Ultimately, the research highlights the limitations of current digital mental health tools and emphasizes the urgent need for developers to integrate stronger emotional intelligence and ethical safeguards before deploying AI in therapeutic settings.
+
+
+
+
 
