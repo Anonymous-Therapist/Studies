@@ -1,5 +1,8 @@
 # Goals, Intention, and Planning 
 
+> **In this file:** Whether and how AI systems have goals, intentions and plans: evaluations of goal-directedness, evidence of planning and look-ahead inside networks, and intention-like representations. AI and robotics.
+
+
 ### Action Selection and Mental Transformation Based on a Chain of Forward Models (Hoffmann et al., 2004)
 This study investigates how **concatenated forward models** can empower an autonomous robot to perform **goal-directed action planning** and **spatial mental transformations** without relying on external teachers or memory. By training a neural network on visual and motor data gathered through random exploration, the system learns to **anticipate sensory changes** resulting from specific movement commands over multiple time steps. The researchers successfully apply this chained architecture to two primary tasks: optimizing motor sequences to reach specific spatial targets and internally simulating rotations to **judge spatial positioning**, such as determining whether the robot rests at the center of a circle. Furthermore, the paper provides theoretical and experimental analyses demonstrating that **prediction errors accumulate linearly** rather than exponentially, a phenomenon aided by the constraints of a low-dimensional sensory manifold.
 
@@ -72,10 +75,5 @@ This research paper investigates **narrative lookahead in large language models*
 
 ### Intrinsic Goals for Autonomous Agents: Hierarchical Exploration Captures Future Volitional Action in Drosophila (Kutscher et al., 2026)
 To understand the roots of animal autonomy, this research investigates how hierarchical, intrinsically motivated agents—specifically modeled as digital fruit flies—can autonomously generate purposeful behaviors without relying on external rewards or direct task instructions. By testing twenty different computational objectives across curiosity, entropy, and competency, the study demonstrates that unsupervised skill discovery via an algorithm called DIAYN successfully replicates complex biological phenomena, including individual behavioral variability and prospective neural activity. Remarkably, these computational agents develop internal representations that predict future turn direction seconds in advance, closely mirroring the neural dynamics observed in the Inferior Posterior Slope (IPS) of real fruit flies. Ultimately, this work establishes a powerful framework for reverse-engineering animal autonomy, showing that both individual diversity and predictive internal representations can naturally emerge from a shared drive to maximize exploration and state-space coverage.
-
-
-
-
-
 
 
