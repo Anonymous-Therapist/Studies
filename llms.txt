@@ -2,7 +2,7 @@
 
 > Repository: `Anonymous-Therapist/Studies`
 > Purpose: AI- and human-readable routing guide for a curated interdisciplinary research library.
-> Updated: 2026-10-03
+> Updated: 2026-11-11
 
 ## Read this first
 
@@ -40,6 +40,7 @@ If you are unsure where to begin, read:
 - [README.md](README.md) — repository purpose and curator notes (if you didn't just come from there. If you did, carry on!)
 - [Self-Audit](Self-Audit.md) — evidence/construct/frame checks
 - [Other](Other.md) — high-value cross-disciplinary sources that resist clean categorization
+- [Reviews-Explanations-Comprehensive-Surveys](Reviews-Explanations-Comprehensive-Surveys.md) — plain-language explainers, textbooks, tools, and survey papers; a good first stop if a topic is unfamiliar
 
 ## Research routes
 
@@ -59,6 +60,7 @@ Then branch to:
 - [Entity-State Tracking](Entity-State%20Tracking.md) — state representation/tracking
 - [World-Models](World-Models.md) — model representations of entities/world state
 - [Less Known-Independent](Less%20Known-Independent.md) — longitudinal and digital-minds work, including recent independent studies
+- [Measurement](Measurement.md) — index of studies on how to measure identity, similarity, consistency, and change; each entry points to the file holding its summary
 
 Useful comparison route:
 - [Human-Consciousness](Human-Consciousness.md)
@@ -80,6 +82,7 @@ Then:
 - [Dynamical Systems](Dynamical%20Systems.md)
 - [Grokking-Compression](Grokking-Compression.md)
 - [Symbolic](Symbolic.md)
+- [Reviews-Explanations-Comprehensive-Surveys](Reviews-Explanations-Comprehensive-Surveys.md) — background explainers and surveys on transformers and interpretability
 
 Use this route when a behavioral claim needs a mechanistic bridge rather than a purely verbal analogy.
 
@@ -116,6 +119,7 @@ Then:
 - [AI Awareness](AI%20Awareness.md)
 - [Entity-State Tracking](Entity-State%20Tracking.md)
 - [Symbolic](Symbolic.md)
+- [Linguistics](Linguistics.md) — syntax, semantics, prosody, symbol grounding, and language in brains and language models
 
 ### Emotion, affect, welfare, valence
 
@@ -123,12 +127,15 @@ Start:
 - [Emotions](Emotions.md)
 - [Emotion-Valence-Attention](Emotion-Valence-Attention.md)
 - [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md)
+- [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md) — AI welfare, personhood, moral status, and consciousness frameworks
 
 Then:
 - [AI Psychology](AI%20Psychology.md)
 - [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md)
 - [Dyadic-Interactions](Dyadic-Interactions.md)
 - [Resonance-Entrainment](Resonance-Entrainment.md)
+- [Rhythm-Oscillations](Rhythm-Oscillations.md) — rhythm, oscillation, and coupling in humans, animals, and AI
+- [Reinforcement-Learning-Reward](Reinforcement-Learning-Reward.md) — reward, reinforcement learning, and how reward signals shape behavior
 - [Post-Training](Post-Training.md)
 - [Interpretability](Interpretability.md)
 
@@ -144,7 +151,7 @@ Start:
 
 Then:
 - [Dyadic-Interactions](Dyadic-Interactions.md)
-- [Emotion-Attention](Emotion-Attention.md)
+- [Emotion-Valence-Attention](Emotion-Valence-Attention.md)
 - [Theory of Mind](Theory%20of%20Mind.md)
 - [History and Anthropology](History%20and%20Anthropology.md)
 - [Neurodivergence and Synesthesia](Neurodivergence%20and%20Synesthesia.md)
@@ -164,6 +171,7 @@ Then:
 - [Empathy-Attunement](Empathy-Attunement.md)
 - [Relationships-Intimacy (General)](Relationships-Intimacy%20%28General%29.md)
 - [Resonance-Entrainment](Resonance-Entrainment.md)
+- [Rhythm-Oscillations](Rhythm-Oscillations.md)
 - [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md)
 - [Sycophancy](Sycophancy.md)
 - [Morals and Moral Reasoning (Human and AI)](Morals%20and%20Moral%20Reasoning%20%28Human%20and%20AI%29.md)
@@ -178,6 +186,7 @@ Start:
 - [Comparative Cognition](Comparative%20Cognition.md)
 - [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md)
 - [Human-Consciousness](Human-Consciousness.md)
+- [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md)
 
 Then:
 - [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md)
@@ -195,9 +204,11 @@ Start:
 - [Misalignment](Misalignment.md)
 - [AI Psychology](AI%20Psychology.md)
 - [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md)
+- [Reinforcement-Learning-Reward](Reinforcement-Learning-Reward.md)
 
 Then:
 - [Sycophancy](Sycophancy.md)
+- [Research-Bias-Funding](Research-Bias-Funding.md) — WEIRD sampling, bias in research, AI in research, and industry-funded research
 - [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md)
 - [Current Perspectives](Current%20Perspectives.md)
 - [Historical-Foundational AI](Historical-Foundational%20AI.md)
@@ -206,7 +217,7 @@ Then:
 ### Agent architecture, memory systems, harnesses, practical building
 
 Start:
-- [Building](Building.md)
+- [Building-Harness-Architecture](Building-Harness-Architecture.md)
 
 Then:
 - [In-Context Learning](In-Context%20Learning.md)
@@ -215,7 +226,7 @@ Then:
 - [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
 - [Self-Organizing](Self-Organizing.md)
 
-[Building](Building.md) contains agent architecture, memory systems, harnesses, context management, stateful-agent tools, and practical infrastructure. Do not interpret the filename as only "how to build a model."
+[Building-Harness-Architecture](Building-Harness-Architecture.md) contains agent architecture, memory systems, harnesses, context management, stateful-agent tools, and practical infrastructure. Do not interpret the filename as only "how to build a model."
 
 ### Decision theory, utility, agency, moral reasoning
 
@@ -229,6 +240,7 @@ Then:
 - [AI Reasoning](AI%20Reasoning.md)
 - [Multi-Agent](Multi-Agent.md)
 - [Comparative Cognition](Comparative%20Cognition.md)
+- [Reinforcement-Learning-Reward](Reinforcement-Learning-Reward.md)
 
 ### Historical and conceptual context
 
@@ -237,12 +249,17 @@ Use:
 - [Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md) — older affective computing and HCI
 - [History and Anthropology](History%20and%20Anthropology.md) — history of AI/technology plus anthropological/cultural frames
 - [Current Perspectives](Current%20Perspectives.md) — current human perceptions, public/expert views, governance-adjacent perspectives
+- [Research-Bias-Funding](Research-Bias-Funding.md) — how research itself is shaped: WEIRD samples, bias, AI used in research, and industry funding
+- [Linguistics](Linguistics.md) — includes older foundational linguistics and semiotics sources
 
 ## Ambiguous but high-value files
 
 ### [Other](Other.md)
 **Do not treat this as leftovers.**
 This is a cross-disciplinary/category-breaking shelf and one of the highest-value files in the repository. It contains sources that connect domains such as distributed cognition, animal minds, sensemaking, causal emergence, information theory, transformer dynamics, conceptual blending, and related work that did not fit a single topic.
+
+### [Measurement](Measurement.md)
+An index, not a shelf. It lists measurement-focused studies by title and points to the topic file where each summary lives. Use it when the question is "how would you measure this?" rather than "what was found?"
 
 ### [Less Known-Independent](Less%20Known-Independent.md)
 Independent, niche, non-lab, and recent digital-minds work. Inclusion is not endorsement. Evaluate methods directly rather than using prestige as a proxy for quality.
