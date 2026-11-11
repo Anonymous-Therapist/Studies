@@ -1,6 +1,10 @@
+
 # General Cognition and Well-being Studies about AI
 
-### A Brain-like Synergistic Core in LLMs Drives Behaviour and Learning – Urbina-Rodriguez et al., 2026) 
+> **In this file:** A general shelf on how AI models think and what might bear on their wellbeing: concept representations, agency, pain and pleasure trade-offs, self-recognition, and the structure of reasoning. AI only. It is broad on purpose, so many entries also appear in more specific files. For welfare and moral-status arguments see [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md); for personality testing and bias see [AI Psychology](AI%20Psychology.md).
+
+
+### A Brain-like Synergistic Core in LLMs Drives Behaviour and Learning (Urbina-Rodriguez et al., 2026) 
 
 Researchers have discovered that Large Language Models (LLMs) spontaneously develop a synergistic core in their middle layers, an architectural feature where information is integrated into a whole that exceeds the sum of its parts. This organization remarkably mirrors the biological brain, where sensory and motor areas remain redundant while higher-order association cortices drive complex cognition. The study demonstrates that this structure is not a byproduct of design but emerges through learning, as it is absent in untrained models and strengthens as performance improves. Functionally, these synergistic components are critical for generalization; perturbing them causes catastrophic performance loss, while targeting them during reinforcement learning yields the most significant intelligence gains. Ultimately, this work suggests that synergistic information processing is a fundamental, convergent principle of both artificial and biological intelligence.
 
