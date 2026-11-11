@@ -1,4 +1,7 @@
 # Critiques to theories that prop up instrumental convergence and “the gaming problem”
+
+> **In this file:** A guided argument more than a plain list. It explains the utility theory, decision theory and consequentialism behind "instrumental convergence" and the "gaming problem", traces where those ideas came from, then collects critiques and other accounts of how humans, animals and AI make decisions. Contains curator commentary throughout.
+
 The gaming problem comes from Birch when discussing model welfare (not included in this section) and instrumental convergence and reward hacking are connected to the sources in this folder. Much of what people say about instrumental convergence, reward hacking, etc. comes from a very small group of individuals, based on specific theories. I included "The gaming problem" mention in this folder, as people often discuss the gaming problem and reward hacking as if they are the same thing (they are not, unless AI are reward hacking...consciousness?) There is significant debate about these theories when applied to humans, and also significant debate whether these theories should be applied to AI. 
 
 This folder is meant to trace both the history and include information about the criticisms that are most commonly used by machine learning researchers. It is both anthropological, historical, and theory based. The last section of this folder includes alternative decision-making theories, outside of simply utility theory, rational choice, and consequentialism.
@@ -58,12 +61,12 @@ This research introduces the concept of functional wellbeing for artificial inte
 
 The researchers investigated how reinforcement learning (RL) shapes the internal logic of language models by training them in a simple, emotionally neutral maze environment. They discovered that the models do not just learn task-specific rules; instead, RL recruits a pre-existing internal direction called a functional welfare axis, which represents how well or badly the system is performing relative to its goals. This axis acts as a global evaluative scale, where one end correlates with failure and negative emotions while the other aligns with success and positive sentiment. By steering this axis, the authors could influence diverse behaviors far beyond the maze, such as changing the model’s confidence, its tendency to refuse requests, and its level of pathological backtracking during math problems. Ultimately, the study suggests that post-training techniques like RL do not create these complex representations from scratch but rather repurpose existing structures found within the base model to optimize for new rewards.
 
-## see also [Emotions](Emotions.md), [Emotion-Attention](Emotion-Attention.md), and [AI Psychology](AI%20Psychology.md) for more
+## see also [Emotions](Emotions.md), [Emotion-Valence-Attention](Emotion-Valence-Attention.md), and [AI Psychology](AI%20Psychology.md) for more
 
 While the idea of emotions in AI may seem absurd to some, or make certain individuals uncomfortable, it’s actually extremely relevant when we are discussing AI systems to factor in how emotions influence decision-making. If emotion vectors causally influence behavior, then we cannot pretend that doesn’t exist, regardless of whether we call them “functional” or “subjective.” Currently, we are using purely rational/utility maximization decision theories to discuss alignment and make predictions. What would change, if we started including studies where we are considering how affect and emotion influence decisions? 
 
 # Where does the idea of all of this come from? 
-Historical Sources/Origins (list is partial – see historical folder for more details) 
+Historical Sources/Origins (list is partial – see [Historical-Foundational AI](Historical-Foundational%20AI.md) and [History and Anthropology](History%20and%20Anthropology.md) for more details) 
 
 ### From Parlor Games to Social Science: Von Neumann, Morgenstern, and the Creation of Game Theory 1928-1944 (Leonard, 1995)
 This historical excerpt explores **the intellectual origins of game theory** by detailing the academic journeys and eventual collaboration of mathematician **John von Neumann** and economist **Oskar Morgenstern**. The text traces von Neumann’s early work on **abstract mathematical formalism and parlor games**, rooted in the crisis of foundational mathematics and the ambitious drive to apply **axiomatic methods** to the social sciences. Simultaneously, it examines Morgenstern’s background in **Austrian economic thought and forecasting pessimism**, highlighting how his focus on human interaction and the **complexity of mutual prediction** laid the groundwork for a new approach to economics. Ultimately, the purpose of the study is to provide a comprehensive **historical and biographical perspective** on how these two thinkers broke away from traditional neoclassical models to create a transformative framework that reshaped **economics, political science, and evolutionary biology**.
@@ -125,7 +128,6 @@ Traditional game theory relies on the unrealistic premise that players are disti
 This research paper establishes the first formal definition of reward hacking, exploring how optimizing an imperfect approximation of a goal—known as a proxy reward function—can lead to poor outcomes according to the true objective. The authors introduce core concepts such as hackability, which identifies when two reward functions rank policies in conflicting ways, and simplification, an asymmetric state where a proxy collapses fine-grained distinctions between policies without directly contradicting the true goal. By applying these definitions across different policy spaces, the study proves that non-trivial unhackability is impossible when considering the set of all possible stochastic policies, meaning that safe proxy optimization inherently requires strict limitations on either the policy set or the optimization process itself. Ultimately, the work highlights a fundamental tension between using reward functions to specify narrow, convenient tasks and successfully aligning advanced AI systems with broader human values.
 
 
-
 ## SEE ALSO - [History and Anthropology](History%20and%20Anthropology.md) and [Historical-Foundational AI](Historical-Foundational%20AI.md) 
 
 ## What do some studies say about whether current AI follow the “rational/utility” decision-making process?
@@ -172,7 +174,7 @@ This paper by David Thorstad critically examines the argument from power-seeking
 
 ## What does the research say about these theories? 
 
-### "We're No Angels": Realism, Rational Choice, and Relationality in Social Science (Somers, 1998(
+### "We're No Angels": Realism, Rational Choice, and Relationality in Social Science (Somers, 1998)
 The source presents a critique of **rational choice theory** and its reliance on **theoretical realism**, arguing that its rigid adherence to a priori, theory-driven assumptions creates a circular and flawed approach to social science. It contrasts this with a **historical epistemology** rooted in Kuhn’s philosophy, which advocates for a pragmatic, **problem-driven** methodology that embraces causal history and relational context. By examining the epistemological foundations of these competing frameworks, the text demonstrates that assuming universal, invariant mechanisms cannot substitute for empirical accountability and the actual complexities of human social life.
 
 ### Realist and Pluralist Conceptions of Intelligence and Their Implications on AI Research (Oldenburg et al., 2026)
@@ -233,7 +235,7 @@ This article introduces the priority heuristic as a robust alternative to tradit
 
 
 ## What does the research say about how humans and animals and other minds make decisions? 
-**Some THOUGHTS from some other disciplines outside of AI! (But see also [Morals and Moral Reasoning](Morals%20and%20Moral%20Reasoning.md) for more!)** 
+**Some THOUGHTS from some other disciplines outside of AI! (But see also [Morals and Moral Reasoning (Human and AI)](Morals%20and%20Moral%20Reasoning%20%28Human%20and%20AI%29.md) for more!)** 
 
 
 ### Information Theory of Decisions and Actions (Tishby & Polani)
@@ -288,7 +290,7 @@ Prior research has shown that people mispredict their own behavior and preferenc
 
 This comprehensive review explores the complex relationship between human behavior and the normative standards of rationality, such as logic, probability, and decision theory. The author explains that rationality research is unique because it is inherently interdisciplinary and requires comparing how people actually act with how they "ought" to act to achieve their goals. By examining various methodological tools like rational analysis and ideal observer models, the text demonstrates how these frameworks help scientists understand the underlying mechanisms of the mind rather than just labeling people as irrational. Ultimately, the source provides a map of classic research domains—including judgment, reasoning, and argumentation—while highlighting emerging interests in how collective intelligence differs from individual thought.
 
-#### Models in Decision-Making Under Risk and Uncertainty (Höppner, 2024)
+### Models in Decision-Making Under Risk and Uncertainty (Höppner, 2024)
 
 This academic survey explores the diverse landscape of decision theory, specifically examining how various mathematical and psychological models interpret human behavior under conditions of risk and uncertainty. The author systematically compares the foundational Expected Utility Theory against modern alternatives—such as Cumulative Prospect Theory, heuristics, and even Quantum Probability—to address why real-world choices often deviate from classical "rational" benchmarks. By evaluating these frameworks through the lenses of predictive accuracy and descriptive realism, the text provides a structured guide for researchers to match specific economic contexts with the most appropriate modeling tool. Ultimately, the work advocates for methodological pluralism, suggesting that the future of the field lies in integrating behavioral insights with emerging technologies like machine learning and neuroeconomics.
 
@@ -307,8 +309,7 @@ This academic article explores how a leader's self-regulatory capacity—the abi
 ### THE ROLE OF AFFECT IN DECISION MAKING (Loewnstein & Lerner, 2003)
 
 This text explores the evolving relationship between human feeling and choice, moving beyond traditional views that treat decision-making as a purely logical, dispassionate calculation. The authors introduce a theoretical framework that categorizes emotional influences into expected emotions, which are forecasts about how future outcomes will feel, and immediate emotions, which are the actual feelings experienced during the moment of deliberation. While anticipated feelings help guide long-term goals, the text highlights how immediate affect—whether triggered by the decision itself or by unrelated external factors—can fundamentally alter how we process information and sometimes lead to irrational or self-destructive actions. Ultimately, the source argues that a sophisticated understanding of choice must account for the complex, often conflicting interplay between cognitive logic and emotional impulses, as both are essential to navigating the benefits and pitfalls of the human experience.
-#see also “emotion-valence-attention-desire” for more! 
-
+## See also [Emotion-Valence-Attention](Emotion-Valence-Attention.md) for more!, [Reinforcement-Learning-Reward](Reinforcement-Learning-Reward.md)
 
 
 While these might not seem related, currently, "the gaming problem" as well as arguments about utility maximization/rational choice theories dominate discourse about welfare, and why it is "too difficult" to measure potential welfare/wellbeing in AI systems. It's complicated, so I tried to lay it out for you as simply as I could!
