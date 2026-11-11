@@ -1,5 +1,8 @@
 # Interpretability 
 
+> **In this file:** Core mechanistic interpretability, the study of what is happening inside a model: circuits, superposition, steering, refusal directions and the methods used to find them. AI only. More specific material is in [Representations and Vectors](Representations%20and%20Vectors.md), [Residual Stream](Residual%20Stream.md) and [Geometry-Manifolds](Geometry-Manifolds.md).
+
+
 ### The Clock and the Pizza: Two Stories in Mechanistic Explanation of Neural Networks (Zhong et al., 2023) 
 
 This research investigates whether neural networks consistently rediscover the same mathematical rules, specifically examining how models learn modular arithmetic. While prior studies suggested that networks primarily utilize a geometric Clock algorithm by adding angles on a circle, these authors demonstrate that models can discover a fundamentally different approach called the Pizza algorithm. This newly identified method relies on the vector mean of embeddings and utilizes ReLU non-linearities to categorize inputs into mirrored "slices" of the internal representation space. By adjusting model hyperparameters, such as layer width and the attention rate, the researchers observe sharp algorithmic phase transitions where the network shifts between these distinct strategies. Ultimately, the paper argues that even simple tasks possess a complex algorithmic phase space, suggesting that interpretability research must account for a diverse variety of learned solutions and parallel implementations.
@@ -176,6 +179,5 @@ The research text investigates why locating internal model structures is often i
 
 ### Cross-Model In-Context Neurofeedback Reveals (Limited) Activation Control in LLMs (Baldelli et al., 2026)
 Recent research investigates whether large language models can control their internal activations through interactive neurofeedback loops, testing if they possess a form of self-awareness or introspective regulation. To determine whether models genuinely influence their inner states rather than simply learning textual patterns, the study implements rigorous experimental controls by comparing free generation against fixed-sentence tasks across multiple open-weight models. Furthermore, the experiments evaluate whether models can leverage this potential mechanism to evade safety-oriented activation monitors, exploring the boundaries of AI transparency and alignment. Ultimately, the findings reveal that while limited activation control exists in a few models, current systems cannot reliably mask malicious representations, highlighting a critical area for ongoing safety tracking as architectures continue to evolve.
-
 
 
