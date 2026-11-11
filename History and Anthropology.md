@@ -1,6 +1,7 @@
-Historical and Anthropological Sources 
-
 # History of AI sources 
+
+> **In this file:** The largest file. Sections cover the history of AI, the history of higher education, Big Tech and Silicon Valley, and anthropology of experts, of technology and AI, and of mind and consciousness, ending with the history and anthropology of psychology and psychiatry. Social-science context for where the ideas and institutions came from.
+
 
 ### Warren McCulloch and the British Cyberneticians (Husbands & Holland, 2012)
 
@@ -627,7 +628,5 @@ This systematic review explores the scientific challenges and criticisms surroun
 
 ### The Assenting Echo: Anglo-American Values in Contemporary Psychoanalytic Developmental Psychology (KIRSCHNER, 1990)
 The excerpt investigates how formal psychological theories are deeply intertwined with the cultural settings in which they take root and evolve. The author demonstrates this by examining the cultural borrowing of psychoanalysis, showing how Anglo-American and British theorists shifted Sigmund Freud’s original focus toward the development of the ego and self. This evolution heavily emphasizes self-reliance, self-direction, and verbal expression, core traits that trace their lineage back to radical Protestant traditions and their secular counterparts. Ultimately, the text illustrates that these psychological models achieved prominence because they resonate with deeply rooted cultural values concerning autonomy and individuality, effectively transforming therapeutic concepts into sanctioned societal ideals.
-
-
 
 
