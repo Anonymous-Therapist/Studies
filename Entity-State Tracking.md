@@ -1,5 +1,8 @@
 # Entity/State Tracking Studies
 
+> **In this file:** A small file on how language models keep track of who and what is in a text and how their states change: entity binding, variable binding and state tracking. AI only, focused on internal mechanisms.
+
+
 ### Entity Tracking in Language Models (Kim & Schuster, 2023)
 
 This research investigates whether large language models possess the ability to perform discourse entity tracking, which involves monitoring how the states and locations of objects evolve throughout a narrative. The authors introduce a rigorous new evaluation task requiring models to identify the contents of various boxes after a long series of natural language operations, such as moving or removing specific items. Their findings reveal that while standard text-based models like GPT-3 and Flan-T5 fail at this task, GPT-3.5 models pretrained on code demonstrate a unique, non-trivial capacity to track these changes. The study also proves that smaller models can be successfully finetuned to acquire this skill, showing some ability to generalize to novel objects and longer instruction sequences. Ultimately, the paper suggests that exposure to programming code during pretraining may be a critical factor in helping artificial intelligence develop internal "world models" for understanding state-changing discourses.
@@ -41,4 +44,4 @@ This research investigates how Transformers with Chain-of-Thought (CoT) develop 
 
 Recent research demonstrates that entity tracking, the essential cognitive ability to monitor and update the locations of objects as a story unfolds, emerge at model scales far smaller than previously thought while also exceeding human performance. By testing both human participants and various language models on naturalistic narratives of varying situational complexity, the study reveals that human accuracy declines as plots become more intricate, whereas contemporary models maintain near-ceiling performance across all difficulty levels. Furthermore, the findings indicate that even sub-billion parameter models possess this capability, relying on the structural framework of the discourse rather than mere lexical associations or surface-level memorization.
 
-
+## SEE ALSO - [Symbolic](Symbolic.md)
