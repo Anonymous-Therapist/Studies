@@ -44,4 +44,6 @@ This research investigates how Transformers with Chain-of-Thought (CoT) develop 
 
 Recent research demonstrates that entity tracking, the essential cognitive ability to monitor and update the locations of objects as a story unfolds, emerge at model scales far smaller than previously thought while also exceeding human performance. By testing both human participants and various language models on naturalistic narratives of varying situational complexity, the study reveals that human accuracy declines as plots become more intricate, whereas contemporary models maintain near-ceiling performance across all difficulty levels. Furthermore, the findings indicate that even sub-billion parameter models possess this capability, relying on the structural framework of the discourse rather than mere lexical associations or surface-level memorization.
 
+## SEE ALSO - [Symbolic](Symbolic.md) 
+
 ## SEE ALSO - [Symbolic](Symbolic.md)
