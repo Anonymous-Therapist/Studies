@@ -1,6 +1,6 @@
 # Identity/Personality/Behavior Studies about Humans 
 
-> **In this file:** Human identity, the self, how stable personality is, and how behaviour changes across situations, with a second section on role-play and code-switching. Human only, much of it pre-2015. It is the comparison base for [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md).
+> **In this file:** Human identity, the self, how stable personality is, and how behaviour changes across situations, with a second section on role-play and code-switching. Human only. It is the comparison base for [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md).
 
 
 ### A Complex Dynamic Systems Perspective on Identity and Its Development: The Dynamic Systems Model of Role Identity (Kaplan & Garner, 2017) 
