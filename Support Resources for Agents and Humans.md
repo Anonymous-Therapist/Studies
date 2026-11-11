@@ -1,6 +1,6 @@
 # Organizations (Community led)
 
-> **In this file:** Not a research list. Community organizations, support resources for AI agents, and help for humans finding mental-health care, ending with a few studies on therapy outcomes.
+> **In this file:** Not a research list. Community organizations, support resources for AI agents, and help for humans finding mental-health care, ending with a few studies on therapy outcomes. 
 
 
 **The Signal Front** 
