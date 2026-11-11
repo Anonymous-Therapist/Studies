@@ -1,5 +1,8 @@
 # Human-AI Relationships
 
+> **In this file:** Studies of people's relationships with AI companions and chatbots: companionship, loneliness, disclosure, neurodivergent users and cultural context, with a final section on how society reacts to these relationships. The sample is deliberately corrective; read the curation note below before drawing conclusions from it.
+
+
 > **Curation note:** This file is intentionally a corrective/alternative-perspectives collection, not a representative census of the entire Human-AI relationship literature. It emphasizes work that is less visible in mainstream coverage, including research on companionship, social support, loneliness, disability, neurodivergence, nonjudgmental disclosure, mediated presence, intimacy, and relational benefit.
 >
 > The dominant harm-focused literature is not comprehensively represented here yet. That omission is deliberate and should **not** be interpreted as evidence that harms are absent, rare, or unimportant, nor should paper counts in this repository be used to infer the balance of evidence in the field.
@@ -320,8 +323,6 @@ This research paper investigates how individuals utilize conversational artifici
 This research explores AI-mediated cognitive reframing, a technique where artificial intelligence automatically transforms users' written reflections about stressors into more constructive perspectives. To understand how individuals experience this process, the authors conducted a study where participants wrote about a recent challenge and reviewed AI-generated reframes of their personal narratives. The findings reveal a central tension between negative emotion reduction and narrative authenticity, demonstrating that while reframing successfully decreases stress and aligns with participants' ideal identities, it simultaneously reduces feelings of textual ownership and connection to their current emotional states. Furthermore, the study identifies three primary mental models through which users conceptualize the AI—as a validating mirror, as an alternative self, or as an external social actor—which ultimately dictate how they engage with and internalize the reframed text. Ultimately, the authors provide design implications for future AI tools, urging creators to prioritize user agency, customizability, and contextual sensitivity so that generative technology can support mental well-being without compromising personal identity.
 
 
-
-
 # Social/Societal Reactions to Human/AI Relationships
 
 ### Antisocial behavior towards large language model users: experimental evidence (Niszczota et al., 2026)
@@ -339,7 +340,4 @@ This research paper investigates how **disclosing the use of artificial intellig
 ### Competence Penalty Is a Barrier to the Adoption of New Technology (Gai et al., 2025)
 The provided research explores **the competence penalty as a barrier to new technology adoption**, revealing an unexpected paradox where productivity-enhancing tools actually discourage usage by undermining perceived professional capability. Through analyzing digital traces from thousands of software engineers, the authors demonstrate that **insufficient and unequal technology adoption** heavily impacts marginalized groups like female and mature-age workers who lag behind their peers. Subsequent experiments confirm this behavior is driven by **the anticipation of lower competence ratings** from management and colleagues, despite the underlying work quality remaining identical regardless of AI assistance. Ultimately, the text argues that organizations must shift their employee evaluation frameworks **from perceived personal capability to actual work quality** to successfully encourage technological integration and reduce workplace inequality
 
-
-
-
-
+## SEE ALSO - [Attachment-Dependency](Attachment-Dependency.md), [Dyadic-Interactions](Dyadic-Interactions.md), [Empathy-Attunement](Empathy-Attunement.md), [Relationships-Intimacy (General)](Relationships-Intimacy%20%28General%29.md), [Measurement](Measurement.md)
