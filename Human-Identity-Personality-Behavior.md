@@ -1,5 +1,8 @@
 # Identity/Personality/Behavior Studies about Humans 
 
+> **In this file:** Human identity, the self, how stable personality is, and how behaviour changes across situations, with a second section on role-play and code-switching. Human only, much of it pre-2015. It is the comparison base for [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md).
+
+
 ### A Complex Dynamic Systems Perspective on Identity and Its Development: The Dynamic Systems Model of Role Identity (Kaplan & Garner, 2017) 
 
 The provided source introduces the Dynamic Systems Model of Role Identity (DSMRI), a framework that conceptualizes human identity as a Complex Dynamic System (CDS) rather than a static trait. By focusing on the contextual social role as the primary unit of analysis, the authors argue that identity is a decentralized network of interdependent elements—specifically ontological beliefs, goals, self-perceptions, and action possibilities—that continuously interact to produce behavior. This perspective moves beyond traditional "either-or" debates by illustrating how identity can be simultaneously stable and malleable, personal and social, and conscious and unconscious through iterative, non-linear development. Ultimately, the text positions identity as an emergent phenomenon anchored in action, providing a robust methodology for researchers to investigate how individuals navigate their roles across different cultural settings and life stages.
@@ -212,3 +215,4 @@ Andrew Molinsky introduces the concept of cross-cultural code-switching, defined
 
 The provided text is an introductory section from the scholarly anthology Digital Culture, Play, and Identity: A World of Warcraft Reader, which examines the social and cultural significance of the world's most popular massively multiplayer online game. Edited by Hilde G. Corneliussen and Jill Walker Rettberg, the book utilizes interdisciplinary academic perspectives—including gender studies, postcolonialism, and economics—to analyze how the game functions as a complex digital culture rather than just a leisure activity. A major theme is the breakdown of the "magic circle," as the authors argue that the boundaries between the virtual world of Azeroth and real-life society are increasingly blurred through professional networking and economic simulations. Ultimately, the text serves as a comprehensive guide for researchers and students to understand how virtual environments reconstruct and reflect human identity, labor, and conflict.
 
+## SEE ALSO - [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md), [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md), [Measurement](Measurement.md)
