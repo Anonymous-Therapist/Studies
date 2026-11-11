@@ -1,3 +1,6 @@
+
+> **In this file:** Whether, and in what sense, language models understand: philosophy of meaning, mechanistic indicators of understanding, and comprehension tests. A mix of philosophy and AI experiments.
+
 ### The unreasonable effectiveness of pattern matching (Lupyan & Agüera y Arcas, 2025)
 Recent research highlights the unreasonable effectiveness of pattern matching by demonstrating that large language models can decipher "Jabberwocky" texts where content words are replaced by nonsense strings. By analyzing structural fingerprints and relational context, these models reconstruct original meanings from apparent gibberish, suggesting they are not mere mimics but powerful engines of compression and deblurring. This ability challenges the idea that LLMs are just "stochastic parrots" or simple databases, instead framing their intelligence as a highly sophisticated form of constraint satisfaction. Ultimately, the authors argue that this messy, probabilistic process closely mirrors actual human cognition, which relies more on deeply integrated linguistic patterns than on rigid logical algorithms.
 
