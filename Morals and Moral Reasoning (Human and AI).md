@@ -1,5 +1,8 @@
 # Morals (moral reasoning, moral philosophy, moral psychology, moral development theories, infrahumanization, dehumanization, prosocial behavior, etc.) 
-*Note: There are studies about both AI and humans in this folder. Other folders that connect include: AI Psychology, Emotions, Multi-Agent, Emotion-Attention, Rational-Utility-Decision Theories, Distributed Cognition, Relationships, Empathy-Attunement, and Human-Identity-Personality-Behavior.** 
+
+> **In this file:** A large file in two parts. The first covers human morality: moral psychology, development, culture, family obligation, dehumanization and prosocial behaviour. The second, "Morals in AI", covers moral reasoning and judgment in language models.
+
+*Note: There are studies about both AI and humans in this folder. Other folders that connect include: [AI Psychology](AI%20Psychology.md), [Emotions](Emotions.md), [Multi-Agent](Multi-Agent.md), [Emotion-Valence-Attention](Emotion-Valence-Attention.md), [Rational-Utility-Decision Theories](Rational-Utility-Decision%20Theories.md), [Distributed Cognition](Distributed%20Cognition.md), [Relationships-Intimacy (General)](Relationships-Intimacy%20%28General%29.md), [Empathy-Attunement](Empathy-Attunement.md), and [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md).** 
 
 ### A Longitudinal Study of Adolescents' Socialization and Identification as Predictors of Adult Moral Judgment Development (Hart, 1988)
 
@@ -258,7 +261,6 @@ People naturally reserve the human essence for their own group while viewing out
 The excerpted psychology research investigates infra-humanization, a psychological phenomenon where people subtly deny full human qualities to outsiders by reserving complex secondary emotions exclusively for their own circles. The authors hypothesized that merely placing individuals into arbitrary divisions is insufficient to trigger this bias; instead, the categorization criteria must be meaningful and deeply tied to in-group identification. Through an experiment comparing random group assignments against preference-based selections, the study demonstrated that infra-humanization exclusively emerges when participants feel a genuine connection to their group. Furthermore, the findings establish that while basic in-group favouritism arises from simple awareness of group membership, the more severe tendency to subtly dehumanize outsiders requires meaningful categorization mediated by personal alignment with the collective.
 
 
-
 # Morals in AI 
 
 ### Revising and Expanding Cushman's Learning-Based Model of Moral Cognition (Haas, 2022)
@@ -352,23 +354,4 @@ The provided text outlines the Machiavelli benchmark, a novel evaluation suite d
 This research paper investigates how emotional context shifts moral judgment in large language models, exploring whether machine evaluations of ethical dilemmas are improperly swayed by surface-level feelings. The authors introduce a controlled emotion-induction framework that infuses positive and negative emotional states into various moral scenarios to measure any subsequent changes in acceptability ratings. Their experiments demonstrate a clear directional pattern where positive emotions increase moral acceptability and negative emotions decrease it, sometimes severely enough to flip binary moral choices, with smaller models exhibiting the greatest vulnerability. Furthermore, the study uncovers intriguing nuances, such as paradoxical emotions like remorse that unexpectedly raise acceptability scores, and reveals a significant alignment gap because human annotators do not display these same systematic shifts.
 
 
-
-
-
-# SEE ALSO - AI Psychology, Emotions, Emotion-Attention, and Residual Streams
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## SEE ALSO - [AI Psychology](AI%20Psychology.md), [Emotions](Emotions.md), [Emotion-Valence-Attention](Emotion-Valence-Attention.md), and [Residual Stream](Residual%20Stream.md), [Research-Bias-Funding](Research-Bias-Funding.md)
