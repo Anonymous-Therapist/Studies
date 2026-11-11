@@ -1,4 +1,8 @@
+
 # Tokens & KV Caches
+
+> **In this file:** Tokens and the KV cache (stored intermediate results a model reuses so it does not have to reprocess earlier text): how tokens are processed, how the cache behaves and what it holds. AI only, technical.
+
 
 ### Better & Faster Large Language Models via Multi-token Prediction (Gloeckle et al., 2024)
 This research explores multi-token prediction as an alternative to traditional next-token prediction for training large language models to significantly enhance their sample efficiency, reasoning abilities, and inference speed. Instead of forecasting only the immediate next word, the proposed architecture utilizes a shared model trunk alongside independent output heads to forecast several future tokens simultaneously in parallel. Experimental results demonstrate that while smaller models show little benefit, large-scale models trained with this method achieve substantial performance gains on complex generative benchmarks like coding and summarization. Furthermore, the auxiliary heads enable self-speculative decoding, accelerating text generation up to three times without requiring external draft models. Ultimately, this approach bridges the distribution gap between training-time teacher forcing and autoregressive generation, offering a robust framework to build more capable and efficient transformer models.
@@ -60,6 +64,4 @@ This research explores how masked language models (MLMs) like BERT develop an un
 
 Large Language Models often fail to accurately repeat simple words, unexpectedly diverging into unrelated text and creating a security vulnerability that exposes training data. This research investigates the root cause of this failure, linking it to attention sinks, which are essential for model fluency because initial tokens naturally attract disproportionately high attention scores. Through a mechanistic interpretability approach, the authors demonstrate that early attention layers mistakenly treat long sequences of identical or clustered tokens just like true initial tokens. Consequently, specific sink neurons improperly amplify the hidden states of these repeated tokens, disrupting standard model processing. To resolve this issue, the study proposes a targeted patch that successfully prevents these unwanted divergences without compromising overall model performance.
 
-
-
-
+## SEE ALSO - [Residual Stream](Residual%20Stream.md), [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
