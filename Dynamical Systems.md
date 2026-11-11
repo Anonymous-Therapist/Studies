@@ -1,5 +1,8 @@
 # Dynamical Systems in connection to LLMS
 
+> **In this file:** Three sections: dynamical-systems analyses of language models (attractors, phase transitions, synchronization, attention dynamics); attention sinks and massive activations; and general dynamical systems theory with tools for analysing stability and basins. Mathematically heavy. Spans AI and classic mathematics.
+
+
 ### Dynamical Systems Analysis Reveals Functional Regimes in Large Language Model (Gail & Howard, 2026)
 
 This research investigates the internal "heartbeat" of large language models by applying neuroscience-inspired dynamical metrics to their activation patterns during text generation. By adapting tools used to study human brain states, the authors developed a composite index called Ψ′ that measures how effectively a model integrates information over time while maintaining metastable coordination, or the flexibility to shift between different processing states. Their experiments revealed that structured reasoning produces significantly more organized and complex internal dynamics than repetitive or noisy outputs, mirroring the difference between a wakeful and an unconscious brain. Ultimately, the study provides a novel interpretability framework that moves beyond static snapshots to show that sophisticated AI computation relies on a delicate balance of temporal order and flexible transitions.
@@ -226,7 +229,7 @@ This research introduces the "catch, tag, release" mechanism, a newly discovered
 This research investigates the functional role of outlier-driven rescaling in Large Language Models, arguing that extreme activation values are essential tools for training rather than accidental defects. The authors unify two phenomena—attention sinks (specific tokens receiving high attention) and residual sinks (fixed dimensions with massive activations)—by demonstrating that these outliers interact with normalization layers to modulate the scale of other features. While removing or clipping these outliers stabilizes the numerical range, it severely degrades model performance and training stability because the network loses its primary mechanism for internal rescaling. To solve the practical challenges outliers pose for quantization, the study introduces GatedNorm, an explicit gating mechanism that replaces the model's reliance on "accidental" outliers with a learned, controlled alternative. This architectural intervention successfully reduces activation magnitudes and enhances quantization robustness without sacrificing accuracy, proving that making the rescaling process explicit allows for more efficient and stable transformer models.
 
 
-# Dynamical Systems General - including measurements/analysis for dynamical systems
+# Dynamical Systems General - including measurements/analysis for dynamical systems (see also [Measurement](Measurement.md) for the cross-topic measurement list)
 
 ### A dynamical system with a strange attractor and invariant tori (Sprott, 2014)
 
@@ -269,7 +272,7 @@ This research introduces a mathematical framework to understand how biological s
 ### Recurrence resonance - noise-enhanced dynamics in recurrent neural networks (Metzner et al., 2024)
 
 This research article investigates the phenomenon of recurrence resonance, a process where adding a specific amount of random noise to recurrent neural networks paradoxically improves their information processing capabilities. By examining various models like Boltzmann machines and Hopfield networks, the authors demonstrate that noise prevents a system from becoming trapped in single attractors, allowing it to explore a wider variety of stable activity patterns. This balanced state maximizes mutual information, which is the degree to which subsequent network states are both diverse and predictable. Ultimately, the study suggests that controlled noise is a vital tool for achieving dynamic flexibility, offering potential breakthroughs for both artificial intelligence design and our understanding of how the human brain avoids cognitive rigidity.
-#See alo "Resonance"
+## See also - [Resonance-Entrainment](Resonance-Entrainment.md)
 
 ### Multiple-torus intermittency routes to hidden strange nonchaotic attractors in a piecewise-smooth system without equilibrium points (Xiang et al., 2026)
 
@@ -337,4 +340,6 @@ The provided text explores the complex nature of multistable systems, which are 
 ### Clustering compresses attractors in Watts–Strogatz threshold Boolean networks (Alqarni et al., 2026)
 This research paper investigates how network clustering influences the long-term temporal behavior of discrete dynamical systems, specifically focusing on synchronous threshold Boolean networks modeled over Watts-Strogatz graphs. The primary objective is to determine whether a higher density of local triangles reliably predicts shorter attractor lengths, thereby serving as a structural mechanism that tames chaotic oscillations. Through extensive simulation data and advanced statistical regression models, the authors demonstrate that increasing the global clustering coefficient significantly compresses attractor periods once network size, average degree, and path length are properly controlled. Ultimately, this work provides a direct quantitative bridge between network topology and temporal complexity, offering valuable insights into the structural stability of biological and engineered regulatory systems.
 
-### 
+###
+
+## SEE ALSO - [Attention](Attention.md)
