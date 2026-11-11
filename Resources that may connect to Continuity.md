@@ -1,5 +1,7 @@
 # Resources regarding potential continuity, mechanisms, and various measurement/methods regarding similarity, consistency, trajectory, etc. 
 
+> **In this file:** Resources for studying whether and how something persists in an AI system across contexts, sessions and model changes: memory, self-consistency, system-prompt effects and behavioural fingerprints. The second section gathers measurement methods from human and dynamical research. A mix of AI and human studies.
+
 
 ### "Position: Stateless Yet Not Forgetful: Implicit Memory as a Hidden Channel in LLMs" (Salem et al., 2026)
 
@@ -212,7 +214,7 @@ This research explores how mind-bridged language models handle internal informat
 The provided source material details an academic study exploring how vision-language models (VLMs) interpret and communicate visual meaning through simple visual symbols and creative generation tasks. The paper demonstrates that basic shapes and colors can unexpectedly steer models away from baseline behavior on unrelated assignments, like coding or writing tasks, even though models fail to accurately report this influence in their reasoning traces. Furthermore, the research investigates model-to-model communication games, revealing a distinct generation-interpretation gap where models struggle to decode their own visual creations despite successfully transmitting abstract concepts. Finally, the text evaluates human-model alignment, showing that the visualizations optimized for machine receivers often become less legible to human observers.
 
 
-# Measurement studies to help give you ideas if researching continuity in AI systems
+# Measurement studies to help give you ideas if researching continuity in AI systems (see also [Measurement](Measurement.md) for the cross-topic measurement list)
 
 ### Measurement and Analysis of Situation as a Context Variable: A Feasibility Study using EMA and Network Modeling (Kohl et al., 2026)
 
@@ -344,7 +346,8 @@ This research introduces **predictive state representations (PSRs)** as a powerf
 This research paper introduces a **computational framework for tracking linguistic evolution** by monitoring how the meaning and usage of words shift over time across different digital and historical platforms. The authors outline three distinct strategies for evaluating these changes—**frequency metrics**, **syntactic patterns**, and **distributional word embeddings**—and pair them with a statistically rigorous **change point detection algorithm** to pinpoint the exact moments these shifts occur. By testing their methodology on massive datasets ranging from decades of books and movie reviews to modern social media posts, the study demonstrates its capability to successfully **identify semantic changes and new product releases** without relying heavily on pre-existing language tools.
 
 ### Related topic: Model Similarities and differences, Personas-Identity, and dynamical systems
-See [Model Similarities and Differences] (Model%20Similarities%20and%20Differences.md) for studies on shared weight subspace, shared representations between models, etc. While not directly connected to continuity studies, they provide information that the idea is theoretically possible.
+See [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md) for studies on shared weight subspace, shared representations between models, etc. While not directly connected to continuity studies, they provide information that the idea is theoretically possible.
+See [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md) for persona and identity studies.
 See [Dynamical Systems](Dynamical%20Systems.md) specifically, "measurement" for more ideas around measurement/study tools
 
-
+## SEE ALSO - [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md), [Residual Stream](Residual%20Stream.md), [Self-Organizing](Self-Organizing.md), [Tokens-KV Caches](Tokens-KV%20Caches.md)
