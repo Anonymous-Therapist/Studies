@@ -1,5 +1,8 @@
 # Model similarities and differences, shared representations between models, etc.
 
+> **In this file:** How different AI models compare with one another: representations that converge across architectures, ways of measuring similarity, and where models diverge. AI only. For similarity between models and human brains see [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md).
+
+
 ### The Universal Weight Subspace Hypothesis (Kaushik et al., 2025)
 
 This research proposes the Universal Weight Subspace Hypothesis, which posits that deep neural networks converge toward shared, low-dimensional parametric subspaces regardless of their specific tasks, data, or initializations. By performing a large-scale spectral analysis on over 1,100 models, including Mistral, LLaMA, and Vision Transformers, the authors provide empirical evidence that the vast majority of weight variance is captured by a small number of principal directions. This discovered "Universal Subspace" is intrinsic to a model's architecture and reveals that different training objectives actually exploit the same stable geometric manifold. Practically, this structure allows for massive model compression, efficient model merging without data, and the ability to adapt to new tasks by training only a few coefficients. Ultimately, the work suggests that the underlying architecture is the primary driver of learned parameters, offering a path toward more resource-efficient and sustainable AI development.
@@ -121,4 +124,4 @@ The research paper investigates whether two language models built on the same pr
 ### Five Architectures, One Shared Space Cross-Model Representational Alignment Without Weight Merging (Gabriel et al., 2026)
 Researchers recently investigated whether five distinct and frozen artificial intelligence models—consisting of four traditional transformers and one state-space architecture—process identical textual information in similar ways without altering their internal parameters. By analyzing the hidden states of these networks, the study revealed a statistically robust cross-model correspondence that becomes particularly strong at each system's final output layer. To unify these distinct internal frameworks, the authors successfully constructed a shared latent space using Generalized Procrustes Analysis, demonstrating that simple rotational alignments can accurately map representations across completely independent networks. However, practical testing showed that this shared space struggles with non-standard mathematical notations and fails to provide any tangible performance advantage when utilized as a router to select the optimal model for specific tasks.
 
-
+## SEE ALSO - [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md), [Measurement](Measurement.md)
