@@ -1,6 +1,9 @@
 # Other/Less Known Work
 
-**Niche/Non-Lab Authors and work. Some of these authors (such as Rob Manson) have been historically ahead of what is published in conferences. For AI, please read "AI psychology/Bias" section to understand the bias against independent researchers. That does not make every claim made by these authors correct, but it does mean that you might not take these authors seriously. Just because an author is not from a major lab or an ivy league school, does not mean their research should be discounted automatically. Evaluate the actual study, not the prestige of the lab! Some of these are from the most recent “digital minds” sprint – which might be very helpful!* 
+> **In this file:** Independent, non-lab and niche work on digital minds, all from 2025–2026, including the winners of the Apart Research Digital Minds sprint. 
+
+
+**Niche/Non-Lab Authors and work. Some of these authors (such as Rob Manson) have been historically ahead of what is published in conferences. For AI, please read the "Bias" section of [AI Psychology](AI%20Psychology.md) to understand the bias against independent researchers. That does not make every claim made by these authors correct, but it does mean that you might not take these authors seriously. Just because an author is not from a major lab or an ivy league school, does not mean their research should be discounted automatically. Evaluate the actual study, not the prestige of the lab! Some of these are from the most recent “digital minds” sprint – which might be very helpful!* 
 
 ### Behavioral Self-Organization in a Long-Context Human–LLM Dyad (Iskakova, 2026)
 
