@@ -1,5 +1,8 @@
 # Hallucinations 
 
+> **In this file:** Why language models produce false or unsupported output: internal mechanisms, detection methods and surveys. AI only. This file is about failures at the output; for knowledge a model holds internally but does not express, see [Latent-Hidden](Latent-Hidden.md).
+
+
 ### DO I KNOW THIS ENTITY? KNOWLEDGE AWARENESS AND HALLUCINATIONS IN LANGUAGE MODELS (Ferrando et al., 2025)
 Large language models frequently struggle with factual errors, but the internal mechanisms driving model hallucinations remain poorly understood. To address this gap, researchers utilize sparse autoencoders as an interpretability tool to uncover specific directions within a model's representation space that govern entity recognition and self-knowledge. These meaningful directions successfully dictate whether a model can accurately recall facts about a given subject or whether it will ultimately refuse to answer due to a lack of information. Furthermore, manipulating these internal representations causally influences downstream attention mechanisms, demonstrating that instruction-tuning successfully repurposes existing neural pathways to control knowledge refusal and mitigate hallucinations.
 
@@ -74,5 +77,4 @@ This comprehensive academic survey provides a thorough analysis of hallucination
 
 This academic survey investigates why artificial intelligence chatbots produce incorrect yet convincing fabrications, specifically analyzing whether these errors originate from poorly structured instructions or inherent flaws within the underlying architecture. To solve this puzzle, the authors introduce a novel diagnostic attribution framework that measures prompt sensitivity and model variability to systematically isolate the true root cause of generation mistakes. Through rigorous empirical testing across several popular open-source language systems using standardized evaluation benchmarks, the research demonstrates that while strategic input formatting like step-by-step reasoning can successfully suppress superficial mistakes, deep-seated knowledge gaps require targeted architectural improvements. Ultimately, the paper provides AI developers and engineers with actionable mitigation strategies and a comprehensive roadmap for building significantly more reliable, factually accountable language systems.
 
-
-
+## SEE ALSO - [Latent-Hidden](Latent-Hidden.md)
