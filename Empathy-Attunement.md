@@ -1,6 +1,7 @@
-This folder contains sources about research regarding human empathy, as well as perceptions of empathy when interacting with AI. 
-
 # General Research on Empathy
+
+> **In this file:** Human empathy research first: cognitive versus affective empathy, neuroscience, culture, development and measurement. A second section covers empathy in human-AI interaction and claims about what technology does to empathy. 
+
 
 ### Adaptive Empathy: Empathic Response Selection as a Dynamic, Feedback-Based Learning Process (Arbel et al., 2021)
 
@@ -184,3 +185,5 @@ This systematic review explores the capability of large language models to demon
 
 ### Teleological Empathy: A Comprehensive Journey Through Its Conceptualization, Functional Characteristics, Ethical Challenges and Future Perspectives in the Contemporary Social Sciences (Márquez & Ortiz, 2026)
 The provided text introduces and systematizes the novel sociological construct of Teleological Empathy to address how advanced generative artificial intelligence and structured human protocols successfully express empathy without requiring a biological, subjective emotional experience. The study establishes that this goal-oriented and purposely designed empathic expression moves beyond outdated binaries of "real versus fake" empathy by focusing instead on functional legitimacy and strategic intentionality within contemporary social and technological interactions. By outlining five key defining characteristics—ranging from algorithmic design to contextual coherence—the authors provide a robust analytical framework for evaluating the ethical, regulatory, and organizational challenges of emotional automation in an increasingly digital world. Ultimately, the research aims to bridge the gap between computational affect detection and practical sociological application, offering vital guidelines to ensure that engineered empathy serves human well-being and relational effectiveness rather than leading to manipulation or systemic exclusion.
+
+## SEE ALSO - [Attachment-Dependency](Attachment-Dependency.md), [Dyadic-Interactions](Dyadic-Interactions.md), [Human-AI Relationships](Human-AI%20Relationships.md), [Relationships-Intimacy (General)](Relationships-Intimacy%20%28General%29.md), [Measurement](Measurement.md)
