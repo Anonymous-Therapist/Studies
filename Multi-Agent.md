@@ -1,5 +1,8 @@
 # Multi Agent
 
+> **In this file:** What happens when several AI agents interact: cooperation, collusion, altruism, polarization, strategic games, peer preservation and agent-to-agent communication. AI only.
+
+
 ### Can Multi-Agent LLMs Identify Their Peers? Stylometric Fingerprinting in Role-Constrained Political Analysis (Dietrich, 2026)
 
 This research paper investigates whether large language models (LLMs) can recognize the specific identity of their peers through stylometric fingerprinting, even when official identification is hidden via anonymization. By analyzing political discourse, the study demonstrates that models like GPT and Gemini leave behind unique textual signatures—such as specific recurring phrases or structural habits—that allow a fine-tuned T5 classifier to attribute authorship with near-perfect accuracy. These findings suggest that current privacy mitigations are insufficient because a model's characteristic writing style persists regardless of prompt-level masking. Ultimately, the author argues that this peer-recognition capability poses significant risks for EU AI Act compliance and system validation, as models may harbor hidden biases or protect their "fellow" AI peers based on these detectable linguistic patterns.
