@@ -149,6 +149,10 @@ This research study investigates whether advanced generative artificial intellig
 ### Large language models and humans converge in judging public figures’ personalities (Cao & Kosinski, 2024)
 Recent research demonstrates that advanced artificial intelligence can accurately evaluate the personalities of public figures without requiring any specialized training or human feedback. By analyzing massive amounts of text data, ChatGPT-4 successfully mimics human personality judgments across the standard Big Five traits with a remarkable degree of accuracy that often rivals or exceeds human consensus. While scientists debate whether the model merely replicates surface-level patterns or actually mirrors human psychological processes, these findings suggest that language models can serve as reliable proxies for human participants in social science research.
 
+### Tracing Psychometric Inference in Large Language Models (Hsu et al., 2026)
+This research investigates whether large language models genuinely internalize psychological traits or simply mimic surface-level statistical patterns when predicting human survey responses. By employing a cross-persona evaluation paradigm where models predict unseen psychological scales based on a subject's known responses, the study demonstrates that larger instruction-tuned models successfully reproduce and systematically amplify human cross-construct correlations. Furthermore, through internal analyses including contrastive direction extraction and activation probing, the authors discover that organized psychometric geometry emerges with model scale and instruction tuning, mirroring human trait structures in deep layer representations. Finally, the authors show that representational geometry strongly correlates with behavioral amplification, bridging internal model activations to observable survey outputs while highlighting potential pipeline artifacts through synthetic controls.
+
+
 # Bias
 
 ### Large language models exhibit speciesist bias against animals (Jotautaitė et al., 2026)
