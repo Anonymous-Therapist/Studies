@@ -1,5 +1,8 @@
 # “The Geometry or Shape of” Papers
 
+> **In this file:** The "geometry of…" papers: the shapes that concepts, beliefs, refusal, prompts and languages take in a model's internal space, followed by a section on manifolds (the curved surfaces those representations lie on). Mostly AI, with a little neuroscience.
+
+
 ### The Geometry of Categorical and Hierarchical Concepts in Large Language Models (Park et al., 2025)
 
 This research extends the linear representation hypothesis in large language models, the idea that semantic concepts exist as geometric structures within the models' high-dimensional representation spaces. While prior work focused on binary concepts with clear contrasts as linear directions, this paper shows how to represent categorical features, like "is_animal," as specific vectors with magnitude, allowing complex categorical concepts to be formalized as polytopes. Crucially, the authors prove a theoretical relationship where hierarchical structure between concepts, such as "animal" and "mammal," is encoded as orthogonality in the vector space, and they validate these geometric predictions empirically using concepts derived from WordNet and tested on the Gemma and LLaMA-3 models. This work provides a simple and foundational geometric understanding of how complex semantic meaning is organized within LLMs.
@@ -127,7 +130,6 @@ This research paper investigates the geometric evolution of predictive informati
 
 ### Beyond Scalars: Evaluating and Understanding LLM Reasoning via Geometric Progress and Stability (Jiang et al., 2026)
 This text introduces TRACED, a novel framework designed to evaluate the reasoning quality of Large Language Models (LLMs) by analyzing their internal operations through a geometric lens rather than relying on traditional, less reliable scalar probabilities. The authors demonstrate that correct reasoning follows a high-progress, stable trajectory characterized by significant semantic displacement and minimal curvature, whereas hallucinations and errors manifest as low-progress, unstable patterns defined by stagnation and erratic oscillations. To operationalize this, the framework first transforms hidden states into a discriminative quality space to eliminate noise, then mathematically computes Displacement and Curvature as fundamental kinematic signatures of thought. Ultimately, by feeding these geometric features into a Bayesian probabilistic model, TRACED successfully distinguishes valid deductions from faulty fabrications while bridging geometry and cognition by interpreting sharp curvature as Hesitation Loops and high displacement as Certainty Accumulation.
-
 
 
 # Manifolds Studies
