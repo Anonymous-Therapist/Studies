@@ -1,3 +1,5 @@
+> **In this file:** Cross-disciplinary sources that did not fit one topic: basal and collective cognition, predictive processing and active inference, presence, sensemaking, and some interpretability papers. Some entries now also appear in topic files.
+
 Other Helpful/Recent Studies - This folder originally was created because I did not know where the studies fit best. Some of them may now be duplicates. 
 
 ### Deep Learning Models Also Recall Features (Beckmann, 2026)
@@ -180,4 +182,4 @@ This research paper introduces a novel reinforcement learning method that teache
 ### Concept Representations in Vector Space: Quantifying Sharedness and Idiosyncrasy of Meaning 
 This study introduces a novel measurement framework to analyze how human concept representations vary among individuals by translating short personal definitions into transformer-based sentence embeddings. By mapping these textual descriptions into a shared geometric vector space, the methodology successfully bypasses the limitations of traditional qualitative evaluations and naturalistic text analysis. To rigorously quantify this semantic divergence, the author applies a crossed random effects model that separates overall conceptual agreement, termed sharedness, from the stable personal distinctiveness known as idiosyncrasy. Through empirical validation, the research demonstrates that these geometric representations can reliably recover conceptual domains and successfully predict extensional typicality judgments. Ultimately, the work provides a reproducible and scalable instrument that opens up latent mental structures for quantitative comparison across different semantic categories.
 
-
+## SEE ALSO - [Distributed Cognition](Distributed%20Cognition.md)
