@@ -1,5 +1,8 @@
 # Good Overall Explanations for Various Topics regarding Transformers! 
 
+> **In this file:** Explainers, textbooks and tools for understanding transformers and language processing, followed by survey papers on specific topics. A good place to start when a topic is unfamiliar.
+
+
 ### A Primer on the Inner Workings of Transformer-based Language Models (Ferrando et al., 2024)
 This text serves as a technical primer for decoding the inner mechanics of Transformer-based language models, bridging the gap between high-level AI capabilities and low-level architectural interpretation. The source systematically breaks down the anatomy of a decoder-only model by examining its core components—including layer normalization, attention blocks, and feedforward networks—while viewing information flow through the lens of a continuous residual stream. Furthermore, it explores the mathematical decompositions that allow researchers to treat predictions as either a sum of individual component outputs or an ensemble of shallow network pathways. Ultimately, the passage lays the foundation for advanced behavior localization and interpretability research, providing the essential framework needed to understand how neural networks process text and generate predictions.
 
