@@ -1,3 +1,6 @@
+
+> **In this file:** Reinforcement learning and reward: foundational papers, reward modelling, learning from human feedback, metacognitive approaches, and the question of whether reinforcement-learning agents matter morally. A mix of older and recent work.
+
 ### Reinforcenment Learning in Markovian and Non-Markovian Environments (Schmidhuber, 1990)
 This research paper introduces an innovative reinforcement learning framework that utilizes two interacting fully recurrent neural networks to operate effectively in complex, non-Markovian environments without relying on traditional episode boundaries. The primary goal of the system is to minimize cumulative negative outcomes while a model network anticipates environmental responses and a controller network adjusts its actions based on these predictions. By integrating vector-valued adaptive critics and temporal difference techniques, the approach allows an agent to evaluate combined states and actions over time. Ultimately, the framework successfully solves challenging tasks like pole balancing and sequence learning, demonstrating that self-supervised internal modeling enables reinforcement learning systems to navigate dynamic real-world scenarios autonomously.
 
@@ -78,3 +81,5 @@ This research introduces a novel training framework called reinforcement learnin
 
 ### Playing social deduction games with reinforcement fine-tuned large language models (Zhang et al., 2026)
 This research article investigates how reinforcement fine-tuning shapes the social capabilities of large language models by analyzing their performance in social deduction games like Avalon and Werewolf. The authors demonstrate that optimizing models solely on final win-loss results is ineffective due to sparse feedback, whereas focusing on specific intermediate goals—namely social reading (inferring hidden roles) and social influence (persuading and steering group decisions)—leads to significant behavioral improvements. Furthermore, they show that joint multi-agent training successfully enhances both machine social intelligence and strategic performance, a finding validated by positive human evaluations of competence and coordination. Ultimately, the work establishes a foundational behavioral framework for training and evaluating social-cognitive language agents in interactive multi-agent environments.
+
+## SEE ALSO - [Emotion-Valence-Attention](Emotion-Valence-Attention.md), [Rational-Utility-Decision Theories](Rational-Utility-Decision%20Theories.md)
