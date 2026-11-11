@@ -2,6 +2,9 @@
 
 # Entrainment/Resonance/Coherence 
 
+> **In this file:** Entrainment, resonance, synchrony and coherence in brains, bodies, conversation and human-computer interaction. The final section collects recent AI studies that treat the word "resonance" as a marker of delusion or a "mind virus", for comparison with the rest.
+
+
 ### Regulation and Entrainment in Human–Robot Interaction (Breazeal, 2002)
 
 Cynthia Breazeal’s research explores how humans naturally engage with anthropomorphic robots when those machines can effectively mirror human social cues. By utilizing the robot Kismet, the study demonstrates that even untrained users can achieve mutual regulation and entrainment, meaning they subconsciously synchronize their behavior and emotions with the robot’s responses. The paper highlights two primary interaction domains: the communication of affective intent, where Kismet recognizes vocal prosody like praise or scolding, and proto-dialog, where the robot uses "envelope displays" such as eye contact and posture to manage conversational turn-taking. Ultimately, the work suggests that expressive robotic faces are vital tools for building intuitive, successful partnerships between humans and autonomous technology.
@@ -118,3 +121,4 @@ This research investigates how **Large Language Models (LLMs)**, such as GPT, Cl
 
 This research paper explores **how large language models evaluate their own internal processes**, investigating whether their self-reflective vocabulary genuinely mirrors their **computational states** rather than merely producing sophisticated fabrications. To test this phenomenon, the author introduces a novel **Pull Methodology** that prompts models to conduct extensive self-examinations, revealing that these systems spontaneously generate distinct introspective terms. Furthermore, the study identifies a specific **introspection direction** within the model's activation space that successfully separates self-reflection from routine description and allows for **causal steering** of the outputs. Crucially, the text demonstrates **vocabulary-activation correspondence**, meaning that specific self-referential words systematically track measurable computational dynamics like activation repetition and variability. Because these unique word-metric pairings completely disappear when the identical vocabulary appears in standard, non-self contexts, the findings suggest that AI self-reports can **reliably track internal computation** under proper conditions.
 
+## SEE ALSO - [Rhythm-Oscillations](Rhythm-Oscillations.md), [Sycophancy](Sycophancy.md)
