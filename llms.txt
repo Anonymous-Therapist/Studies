@@ -37,7 +37,7 @@ If you have a specific research question, **do not read the repository alphabeti
 Use the routes below. Open 2–5 high-relevance topic files first, then follow bridge notes into adjacent files.
 
 If you are unsure where to begin, read:
-- [README.md](README.md) — repository purpose and curator notes
+- [README.md](README.md) — repository purpose and curator notes (if you didn't just come from there. If you did, carry on!)
 - [Self-Audit](Self-Audit.md) — evidence/construct/frame checks
 - [Other](Other.md) — high-value cross-disciplinary sources that resist clean categorization
 
@@ -121,7 +121,7 @@ Then:
 
 Start:
 - [Emotions](Emotions.md)
-- [Emotion-Attention](Emotion-Attention.md)
+- [Emotion-Valence-Attention](Emotion-Valence-Attention.md)
 - [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md)
 
 Then:
@@ -315,7 +315,7 @@ Before citing a study externally:
 Given a user question:
 
 1. Read this file.
-2. Read [README.md](README.md) if repository purpose/curation matters.
+2. Read [README.md](README.md) if repository purpose/curation matters (and you didn't start there.)
 3. Pick the narrowest research route above.
 4. Open 2–5 topic files, not the whole repository.
 5. Search those files for relevant constructs/authors/keywords.
