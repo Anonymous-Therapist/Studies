@@ -1,3 +1,6 @@
+
+> **In this file:** Whether language models build internal models of the world, such as space, cause and physical structure, including critiques that argue the evidence shows something weaker. AI only.
+
 ### Emergent world representations: Exploring a sequence model trained on a synthetic task (Li et al., 2024)
 This research investigates whether large-scale sequence models are merely memorizing surface-level patterns or if they develop emergent world models to understand the underlying logic of their training data. By training a GPT-variant, dubbed Othello-GPT, on sequences of game moves without any prior instruction on rules, the authors demonstrate that the model constructs a sophisticated nonlinear internal representation of the game board. To prove this representation is functional rather than coincidental, the researchers performed interventional experiments where they manually altered the model's internal activations, successfully forcing it to predict moves based on a manipulated, counterfactual board state. Finally, the study introduces latent saliency maps, a diagnostic tool that visualizes which parts of the internal "world" the model prioritizes when making decisions, offering a new path for interpreting the hidden reasoning of complex neural networks.
 
