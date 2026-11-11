@@ -1,4 +1,7 @@
-# AI Specific Emotion Studies (see [Emotion-Attention](Emotion-Attention.md) if looking for human/animal studies) 
+# AI Specific Emotion Studies (see [Emotion-Valence-Attention](Emotion-Valence-Attention.md) if looking for human/animal studies) 
+
+> **In this file:** Emotion in AI models only: how emotions are represented inside a model (vectors, circuits, geometry), how induced emotional states change behaviour, and emotional instability. Mostly 2025–2026, and most entries here have links. Human and animal emotion is in [Emotion-Valence-Attention](Emotion-Valence-Attention.md).
+
 
 ### The Role of Emotional Stimuli and Intensity in Shaping Large Language Model Behavior (Patel et al., 2026) 
 
@@ -246,7 +249,7 @@ Link: https://arxiv.org/html/2609.01832v1
 This research paper investigates the surprising conceptual alignment between modern large language models and human brain signals regarding emotional valence. The authors discover that a simple one-dimensional emotional direction, extracted from a handful of LLM story prompts, accurately predicts human electroencephalography responses without requiring direct brain supervision. Furthermore, the study identifies a phenomenon termed the saturation regularity, which explains why traditional auxiliary alignment losses fail to improve brain-decoding networks once they have already optimized their main task features. By recognizing that neural networks form a shared class-mean basin alongside unique trial-level variations, the authors bypass failed supervisory attempts and build a residual-diversity ensemble that achieves a state-of-the-art accuracy on benchmark emotion recognition datasets.
 Link: https://arxiv.org/html/2606.00129v1
 
-#### Language-specific representation of emotion-concept knowledge causally supports emotion inference (Li et al., 2024)
+### Language-specific representation of emotion-concept knowledge causally supports emotion inference (Li et al., 2024)
 This study demonstrates that large language models can learn and apply human emotion concepts purely through exposure to text, without requiring any physical or sensory experiences. By analyzing the artificial neurons within the language model, the researchers discovered that specific mental attributes of emotions are represented across distinct neural populations and actively contribute to the model's ability to deduce emotional situations. Furthermore, the degree to which these text-derived attributes influenced the artificial intelligence closely mirrored their importance within human psychological space. Ultimately, this computational approach provides proof that language alone is sufficient to support emotion inference, offering valuable insights into the ongoing debate over whether verbal communication actively shapes how humans understand emotional concepts.
 Link: https://www.sciencedirect.com/science/article/pii/S2589004224026269
 
@@ -256,7 +259,7 @@ This study investigates how emotional context influences autonomous AI agents, s
 ### How Emotion Shapes the Behavior of LLMs and Agents: A Mechanistic Study (Sun et al., 2026)
 This research introduces **E-STEER**, an innovative framework designed to manipulate the "emotional" states of Large Language Models (LLMs) by intervening directly in their **internal hidden representations**. Moving beyond simple text prompts, the authors use **Sparse Autoencoders (SAEs)** and the **Valence-Arousal-Dominance (VAD) model** to achieve precise, continuous control over how a model processes information. Their findings demonstrate that these artificial emotional signals significantly influence **task performance, reasoning depth, and safety**, often following non-monotonic patterns similar to human psychology. Ultimately, the study reveals that **optimizing emotional variables** can systematically enhance the capabilities and reliability of both standalone models and multi-step autonomous agents.
 
- ### The Effects of Functional Emotions on LLM-Based Paper Review (Bento et al., 2026)
+### The Effects of Functional Emotions on LLM-Based Paper Review (Bento et al., 2026)
 Abstract: Large language models are increasingly used to support manuscript revision, peer review, and editorial assessment, raising concerns that their judgments may be influenced by cues unrelated to scientific quality. We investigate whether functional emotions, operationalized as affect-like directions in activation space, provide a useful internal lens for auditing such sensitivity in AI-assisted paper review. Hold-ing manuscript content fixed, we vary metadata concerning country of origin, institutional visibility, and declared AI use across 60 accepted and rejected papers from ICLR, NeurIPS, and ICML and three open-weight reviewer models. We measure matched changes in paper scores, recommendations, other structured review outcomes, and five modelspecific affect-family readouts. Visible metadata generally makes reviews harsher: 13 of the 14 nonblind conditions reduce pooled recommendation relative to blind review after multiplicity correction, with the explicit no-AI declaration as the only exception. The largest pooled penalties occur for the Nigeria condition, the regional/global 500–1200 institution condition, and selected named-AI polishing declarations. Metadata also produces model-specific shifts in internal affect-family coordinates, while token-level diagnostics localize some of this representational salience to the metadata block. Finally, activation steering in GPT-OSS-20B shows that selected affect-like directions can causally alter review judgments under the tested intervention protocol.
 
 ### The Geometry of Emotion Representations Across Scale, Depth, and Instruction Tuning (Hollowell, 2026)
@@ -275,9 +278,4 @@ This research investigates how large language models internally represent sentim
 This research report investigates how and where large language models process emotional content internally, specifically examining whether the depth of emotion representation remains fixed or shifts based on the input text. By analyzing multiple model families across distinct emotion datasets, the authors discover that the depth of emotional decodability varies systematically depending on the source material, appearing near input-adjacent layers for surface-level social media posts while requiring much deeper processing for complex autobiographical narratives. Furthermore, the study demonstrates that these emotion-sensitive layer bands possess genuine causal relevance, as perturbing them during the forward pass significantly disrupts prediction accuracy while utilizing them correctly can successfully power efficient early-exit classification.
 
 
-
-
-
-
-## See also - [AI Psychology](AI%20Psychology.md) [Emotion-Attention](Emotion-Attention.md) and [Introspection](Introspection.md) and [Geometry-Manifolds](Geometry-Manifolds.md) 
-
+## See also - [AI Psychology](AI%20Psychology.md) [Emotion-Valence-Attention](Emotion-Valence-Attention.md) and [Introspection](Introspection.md) and [Geometry-Manifolds](Geometry-Manifolds.md), [Rational-Utility-Decision Theories](Rational-Utility-Decision%20Theories.md)
