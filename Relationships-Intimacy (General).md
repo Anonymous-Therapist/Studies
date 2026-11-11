@@ -1,5 +1,8 @@
 # Research on Relationships (not human/AI specific)
 
+> **In this file:** Human relationship science that is not about AI: intimacy, self-disclosure, commitment, long-distance relationships and autistic people's relationships, with a section on conflict. A baseline for [Human-AI Relationships](Human-AI%20Relationships.md).
+
+
 ### Who Is Afraid of Romantic Relationships? Relationship Fears and Their Connection with Personal Values and Socio-Demographic Variables (Tartakovsky, 2025)
 This academic study explores why young adults without partners may avoid commitment by identifying ten specific relationship fears categorized into the overarching concerns of ineptitude, subjugation, and abuse. By applying Schwartz's theory of values, the researcher demonstrates that these anxieties are not random but are deeply rooted in a person's general motivational goals, such as a desire for autonomy versus a need for security. The findings reveal that socio-demographic variables like age, gender, and ethnicity significantly influence these fears both directly and through their impact on personal priorities. Ultimately, the text serves as a theoretical and practical guide for youth counseling, offering insights into how shifting societal norms and individual values shape the modern experience of romantic avoidance.
 
@@ -114,7 +117,4 @@ This academic study investigates the Vulnerability-Stress-Adaptation Model by an
 ### Marriage Today: Exploring the Incongruence Between Americans' Beliefs and Practices (Cambell & Wright, 2010)
 This academic article examines the deep divide between societal ideals and actual behaviors regarding modern partnerships in the United States. The authors highlight a fundamental contradiction: although Americans continue to value lifelong monogamy and pursue matrimony in large numbers, changing cultural norms have shifted the primary motivation for these unions from traditional social obligations toward individual emotional fulfillment. Consequently, this intense focus on personal happiness, combined with greater financial independence for women and relaxed legal standards, has contributed to significantly higher rates of divorce and infidelity. Ultimately, the text explores these underlying personal and environmental predictors while suggesting that reconciling this disconnect requires either adopting more flexible definitions of commitment or engaging in more thoughtful, deliberate preparation before entering into relationships.
 
-
-
-
-
+## SEE ALSO - [Attachment-Dependency](Attachment-Dependency.md), [Dyadic-Interactions](Dyadic-Interactions.md), [Empathy-Attunement](Empathy-Attunement.md), [Human-AI Relationships](Human-AI%20Relationships.md), [Neurodivergence and Synesthesia](Neurodivergence%20and%20Synesthesia.md)
