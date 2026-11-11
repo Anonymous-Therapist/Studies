@@ -1,5 +1,8 @@
 # Rhythms and Oscillations and Coupling, Oh my! (Humans, AI, animals, all the stuff)
 
+> **In this file:** Rhythm, neural oscillations, synchronization and coupled oscillators, including music and beat perception. Mostly human neuroscience and mathematics, about half pre-2015. Closely tied to [Resonance-Entrainment](Resonance-Entrainment.md).
+
+
 ### A Rhythmic Theory of Attention (Fiebelkorn & Kastner) 
 
 The "rhythmic theory of attention" posits that our ability to focus is not a continuous stream but a fundamentally periodic process governed by neural oscillations. By studying brain activity in primates and humans, the authors demonstrate that the theta rhythm (3–8 Hz) acts as a temporal organizer, alternating between states of sensory sampling and potential shifting. This rhythmic mechanism prevents the brain from becoming permanently locked onto one stimulus, instead providing regular windows of opportunity to re-evaluate the environment or move the eyes toward new information. Ultimately, this theory suggests that the brain resolves functional conflicts between staying focused and exploring elsewhere by isolating these sensory and motor processes into distinct, alternating phases of time.
@@ -38,7 +41,7 @@ This comprehensive review explores how internal physiological rhythms from the h
 
 In this comprehensive review, Diana Deutsch investigates how the human brain organizes sound into meaningful patterns through perceptual grouping principles such as pitch proximity, timing, and instrument timbre. The text demonstrates that these mental processes can produce auditory illusions, where a listener’s subjective experience significantly differs from the actual musical notation, as seen in the scale and glissando illusions. Crucially, Deutsch highlights that these perceptions are not universal; instead, they reveal striking individual differences influenced by biological factors like handedness and environmental factors like one's native language or dialect. Ultimately, the work bridges the gap between laboratory findings and real-world performance, suggesting that innate brain organization and early linguistic exposure fundamentally shape how we hear and interpret music.
 
-The sensation of music (Zatorre & Krumhansl, 2002)
+### The sensation of music (Zatorre & Krumhansl, 2002)
 This excerpt explores how the human brain processes the complex structures of Western music by mapping abstract tonal relationships onto specific neuroanatomical regions. Researchers utilize a toroidal geometric model to visualize how different musical keys relate to one another, a mental map that appears to be mirrored in the brain’s functional activity. Studies using functional magnetic resonance imaging (fMRI) reveal that while music engages a widespread network—including the auditory cortex and the cerebellum—the ventromedial frontal cortex is particularly sensitive to the movement of melodies through these tonal spaces. Beyond the neurological, the text highlights that even listeners without formal training possess an implicit knowledge of musical theory, allowing them to intuitively recognize stability and tension within a performance. Ultimately, the source illustrates how cognitive neuroscience can bridge the gap between mathematical music theory and the physical structures of the human mind.
 
 ### How Music Moves (Yeger-Granot, 2006)
@@ -106,3 +109,5 @@ This review explores the predictive coding of music (PCM) model, suggesting that
 ### Oscillations in an artificial neural network convert competing inputs into a temporal code (Duecker et al., 2024)
 
 This research introduces a dynamical artificial neural network that incorporates biological brain rhythms to solve computational bottlenecks when identifying multiple objects. Traditional AI models often struggle with simultaneous inputs, resulting in a garbled or mixed output because they lack the temporal coordination found in the human visual system. By integrating inhibitory alpha oscillations and neuronal refraction into a standard network, the researchers enabled the system to segregate competing stimuli into a sequential "temporal code." This mechanism allows the network to process several items in parallel while reading them out one by one based on their saliency or importance. Ultimately, the study demonstrates that borrowing rhythmic dynamics from neuroscience can enhance the versatility of artificial intelligence and provide new insights into how the human brain manages information.
+
+## SEE ALSO - [Emotion-Valence-Attention](Emotion-Valence-Attention.md), [Human-Consciousness](Human-Consciousness.md), [Resonance-Entrainment](Resonance-Entrainment.md), [Transformers and Time](Transformers%20and%20Time.md)
