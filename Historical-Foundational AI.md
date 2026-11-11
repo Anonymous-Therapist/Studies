@@ -1,5 +1,7 @@
 # Historical/Foundational research regarding deep learning, transformers, and training
 
+> **In this file:** Foundational papers in AI and machine learning: early neural networks, information theory, reinforcement learning and sequence models, through the first transformer language models and early safety writing. Nothing here is from 2025 or later.
+
 
 ### On Formally Undecidable Propositions of Principia Mathematica and Related Systems (Gödel, 1931)
 
@@ -303,7 +305,6 @@ This research paper details a methodology for fine-tuning language models throug
 
 ### Generative Agents: Interactive Simulacra of Human Behavior (Park et al., 2023)
 The source introduces generative agents, a novel computational software framework designed to simulate believable human behavior within interactive environments like virtual towns. To achieve this, the architecture equips agents with a comprehensive memory stream to record experiences, a reflection mechanism to synthesize memories into higher-level abstract thoughts, and a planning process that translates these insights into cohesive short- and long-term actions. By combining large language models with these cognitive components, the agents can dynamically perceive their surroundings, engage in natural language conversations, form relationships, and autonomously coordinate group activities without manual scripting. Through both controlled evaluations and extended multi-day simulations, the research demonstrates that this architecture produces convincing individual and emergent social behaviors, opening up powerful new possibilities for human-AI interaction, social prototyping, and immersive virtual worlds.
-
 
 
 ### Training language models to follow instructions with human feedback (Ouyang et al., 2022)
