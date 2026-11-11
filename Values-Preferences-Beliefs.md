@@ -1,4 +1,8 @@
+
 # Preferences and Values
+
+> **In this file:** Values and preferences in language models: how they are measured, whether they are consistent, and whether stated preferences predict behaviour. AI only, almost all 2025–2026.
+
 
 ### AI Revealed Preferences (Wang et al., 2026)
 
@@ -66,3 +70,5 @@ This academic paper investigates the feasibility of measuring artificial intelli
 ### Do LLMs Have Values? A Quantitative Analysis and Alignment Framework for Values in Large Language Models (Zhang et al., 2026)
 
 This research paper investigates how Large Language Models express and process internal values, tackling the paradox where models swing unpredictably under minor wording changes yet stubbornly resist corrective instructions. To systematically explore this phenomenon, the authors analyze the values of 106 different LLMs using massive datasets and project them into a shared sociological space alongside human survey profiles. Their findings reveal that advanced models do not authentically mirror human cultural diversity, but instead crystallize into a concentrated, idealized value core located at the extreme edge of human values. To mathematically capture these dynamics, the study introduces the Prior-Environment-Cognition framework, which formally models value expression as the combined result of inherent parameter weights, external contextual prompts, and internal reasoning processes. Finally, building on these diagnostic insights, the authors propose an adaptive Alignment Prescription strategy that efficiently steers model values by applying the minimum effective intervention required, ranging from zero-cost prompts to targeted parameter updates, without degrading general capabilities.
+
+## SEE ALSO - [Measurement](Measurement.md)
