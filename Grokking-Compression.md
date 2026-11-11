@@ -1,5 +1,8 @@
 # Grokking and Compression Studies
 
+> **In this file:** Grokking (a network suddenly generalising long after it has memorised its training data) and compression as a principle of learning and intelligence. Covers both neural networks and human cognition.
+
+
 ### Grokked Transformers are Implicit Reasoners: A Mechanistic Journey to the Edge of Generalization (Wang et al., 2024) 
 
 This research explores how transformer models acquire the ability to perform implicit reasoning over internal knowledge through a process called grokking. The authors demonstrate that while these models initially appear to overfit by memorizing data, they eventually develop efficient generalizing circuits only after extended training well beyond the point of perfect training accuracy. A critical finding is that the level of systematic generalization depends on the specific reasoning task; transformers succeed in comparison tasks by developing parallel circuits but struggle with compositional reasoning due to a lack of cross-layer memory sharing. Furthermore, the study highlights the unique power of parametric memory, showing that a fully grokked transformer can solve complex, large-scale reasoning problems that current state-of-the-art models like GPT-4 and Gemini fail to handle using retrieval-based methods. Ultimately, the paper provides a mechanistic journey into the model's internals to explain how data distribution and architectural constraints dictate the boundary between simple memorization and true logical induction.
