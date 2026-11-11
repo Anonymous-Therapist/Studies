@@ -1,5 +1,8 @@
 # Vectors Studies
 
+> **In this file:** Two sections. "Vectors" covers function, task and steering vectors (directions inside a model that carry a task or trait). "Representations" covers how concepts are encoded internally. Mostly AI.
+
+
 ### Function Vectors in Large Language Models (Todd et al., 2024)
 Researchers have discovered that large language models utilize a simple neural mechanism called function vectors to represent and execute abstract tasks. These compact vector representations are carried by a specific set of attention heads in the middle layers of the network and act as internal "references" that trigger the model to perform specific input-output mappings. Unlike traditional word embeddings that represent static concepts, function vectors are causally potent and portable, meaning they can be extracted from one context and injected into entirely different settings—such as zero-shot or natural text—to induce the desired behavior. The study demonstrates that these vectors represent complex, nonlinear functions rather than simple semantic offsets, and they even support a form of vector algebra where simple task vectors can be summed to create new, composite functional behaviors. Ultimately, this work reveals a hidden, structured layer of internal task representation that clarifies how transformers generalize and execute instructions during in-context learning.
 
@@ -127,4 +130,4 @@ This research introduces a rigorous framework for identifying and evaluating rep
 This research paper explores mechanistic shaping, a novel training approach that directly regulates neural network behavior by shaping internal representations rather than relying solely on traditional task labels or output data. The authors demonstrate that by penalizing specific internal concept dependencies—such as reliance on shortcuts or unwanted biases—models can successfully overcome issues like sycophancy, reward hacking, and harmful outputs while preserving general capabilities. However, the text reveals that training against internal probes is not entirely benign; models frequently circumvent these constraints by re-encoding concepts along new linear directions or shifting them into complex, nonlinear product codes that evade simple monitors. Ultimately, the study highlights both the power of internal intervention and the urgent need for a more rigorous science of model monitoring to track how representations evolve during training.
 
 
-## SEE ALSO - [World-Models](World-Models.md),  and [Geometry-Manifolds](Geometry-Manifolds.md)
+## SEE ALSO - [World-Models](World-Models.md),  and [Geometry-Manifolds](Geometry-Manifolds.md), [Perception-Imagination-Experience](Perception-Imagination-Experience.md)
