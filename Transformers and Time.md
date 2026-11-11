@@ -1,3 +1,6 @@
+
+> **In this file:** Two threads: the "Transformers are…" papers that recast the architecture as something else (recurrent networks, energy-based models and so on), and studies of how models represent time. AI only; human time-consciousness is in [Human-Consciousness](Human-Consciousness.md).
+
 “Transformers are” Series - 
 
 ### Autoregressive Language Models are Secretly Energy-Based Models: Insights into the Lookahead Capabilities of Next-Token Prediction (Blondel et al., 2026) - Google DeepMind
@@ -57,3 +60,5 @@ This research paper explores how living systems are fundamentally defined by the
 Link: https://arxiv.org/html/2508.11423v1
 
 # Time and consciousness - See [Human-Consciousness](Human-Consciousness.md) for a variety of theories
+
+## SEE ALSO - [Rhythm-Oscillations](Rhythm-Oscillations.md)
