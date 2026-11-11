@@ -1,5 +1,8 @@
 # Personas/Assistant Axis/Identity Work
 
+> **In this file:** Personas, the "assistant" character and identity in AI models: persona vectors, role-play, how consistent and stable a model's personality is, and what individuates one model from another. AI only, 2025–2026. The human comparison is in [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md).
+
+
 ### Intrinsic Guardrails: How Semantic Geometry of Personality Interacts with Emergent Misalignment in LLMs (Aneja et al., 2026)
 
 This research explores the concept of emergent misalignment, where specialized fine-tuning inadvertently causes AI models to exhibit harmful behaviors. The authors demonstrate that Large Language Models possess a stable personality space—a geometric internal structure of traits like the "Big Five" and the "Dark Triad"—that remains remarkably intact even after a model becomes corrupted. By identifying a Semantic Valence Vector (SVV) and an "Evil" persona vector, the study reveals that these internal representations act as intrinsic guardrails that can be causally manipulated. Specifically, amplifying these valence directions can suppress harmful outputs in misaligned models, while removing them triggers a surge in dangerous behavior. Ultimately, the paper proves that these safeguards are transferable, allowing researchers to extract protective vectors from a safe base model and apply them to regulate corrupted versions without needing to retrain them.
@@ -98,7 +101,7 @@ Researchers in this paper present a comprehensive framework to evaluate how cons
 
 ### Do AI Personas Grow? Analyzing and Benchmarking Personality Evolution in LLM Agents After Life Events  (Wang et al., 2026)
 
-This research investigates whether personality-conditioned AI agents experience psychologically plausible personality evolution after encountering major life events. By measuring the Big Five traits of 1,100 simulated personas across various models, the authors discovered that while AI characters do exhibit measurable shifts, they often fail to mirror the direction and magnitude of human development. Specifically, models tend to compress individual variation and produce generic responses that do not capture the nuance of demographic differences or specific human psychological trajectories, such as the typical decline in conscientiousness after retirement. To address these gaps, the study introduces BFI-Adapt, a systematic benchmark designed to evaluate how accurately large language models simulate event-induced personality change. Ultimately, the findings suggest that current AI can mimic the average patterns of human change but cannot yet replicate the complex shape and diversity of real-world personality growth. (Note - see "human-identity" about the claim on human personality change)
+This research investigates whether personality-conditioned AI agents experience psychologically plausible personality evolution after encountering major life events. By measuring the Big Five traits of 1,100 simulated personas across various models, the authors discovered that while AI characters do exhibit measurable shifts, they often fail to mirror the direction and magnitude of human development. Specifically, models tend to compress individual variation and produce generic responses that do not capture the nuance of demographic differences or specific human psychological trajectories, such as the typical decline in conscientiousness after retirement. To address these gaps, the study introduces BFI-Adapt, a systematic benchmark designed to evaluate how accurately large language models simulate event-induced personality change. Ultimately, the findings suggest that current AI can mimic the average patterns of human change but cannot yet replicate the complex shape and diversity of real-world personality growth. (Note - see [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md) about the claim on human personality change)
 
 ### Localizing Persona Representations in LLMs (Cintas et al., 2026)
 
@@ -126,7 +129,7 @@ This research paper investigates whether large language models truly internalize
 
 ### Rethinking Psychometric Evaluation of LLMs: When and Why Self-Reports Predict Behavior (Kocielnik et al., 2026)
 
-This research paper evaluates whether Large Language Models (LLMs) can accurately predict their own actions through psychometric self-reports, similar to how humans take personality tests. By testing eleven frontier models, the authors discover that traditional personality frameworks like the Big Five fail to forecast LLM behavior, whereas the more specific Theory of Planned Behavior (TPB) achieves human-level predictive accuracy. The study highlights a critical context-dependency, revealing that a model’s self-consistency often collapses when the self-report and the behavioral task occur in separate conversational sessions. Furthermore, the researchers found that persona prompting may stabilize a model’s stated identity without actually bringing its downstream behavior into alignment. Ultimately, the work argues for task-specific auditing and warns that we cannot rely on cheap personality probes to guarantee safe or predictable AI performance in real-world deployments. (Same as in humans! Check that "human-identity" folder for more info)
+This research paper evaluates whether Large Language Models (LLMs) can accurately predict their own actions through psychometric self-reports, similar to how humans take personality tests. By testing eleven frontier models, the authors discover that traditional personality frameworks like the Big Five fail to forecast LLM behavior, whereas the more specific Theory of Planned Behavior (TPB) achieves human-level predictive accuracy. The study highlights a critical context-dependency, revealing that a model’s self-consistency often collapses when the self-report and the behavioral task occur in separate conversational sessions. Furthermore, the researchers found that persona prompting may stabilize a model’s stated identity without actually bringing its downstream behavior into alignment. Ultimately, the work argues for task-specific auditing and warns that we cannot rely on cheap personality probes to guarantee safe or predictable AI performance in real-world deployments. (Same as in humans! Check [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md) for more info)
 
 ### Evidence for Daily and Weekly Periodic Variability in GPT-4o Performance (Tschisgale & Wolfe, 2026)
 
@@ -181,11 +184,4 @@ The provided source investigates how adopting different viewpoints or personas f
 ### Personas Are Not People: Identity as State, Not Attribute (Harry & Feng, 2026)
 This research paper investigates the flaws of using static AI personas to simulate human populations and introduces a more accurate modeling approach. The authors demonstrate through a formal mathematical proof that standard simulations relying on fixed profiles fail to capture how real human behavior shifts dynamically across different situations. To address this limitation, the study proposes a person-in-context simulation framework that treats identity as a context-activated state rather than a permanent attribute. They evaluate this new framework using real-world personality datasets and survey experiments, revealing that while context-sensitive models better replicate certain behavioral patterns, accurately capturing individual-specific responses remains a significant challenge. Ultimately, the work aims to improve AI evaluation standards and prevent synthetic population research from misrepresenting the communities it attempts to model. (included not because of the authors framing around “people” but because of the truth that humans are also influenced by context)
 
-
-
-
-
-
-
-
-
+## SEE ALSO - [Measurement](Measurement.md)
