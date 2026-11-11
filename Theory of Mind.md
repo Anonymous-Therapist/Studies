@@ -1,5 +1,8 @@
 # Theory of Mind 
 
+> **In this file:** Theory of mind in language models, meaning the ability to reason about what others believe and want: benchmarks, performance claims, critiques of the tests, and agent-to-agent studies. AI only.
+
+
 ### Language Models Represent Beliefs of Self and Others (Zhu et al., 2024) 
 
 This research investigates whether Large Language Models (LLMs) possess a Theory of Mind (ToM) by examining their internal neural activations rather than just their text outputs. The authors demonstrate that they can linearly decode belief representations from the model’s intermediate layers, allowing them to distinguish between what the AI "knows" as an omniscient observer and what it "understands" about a character's potentially incorrect perspective. By performing activation interventions to steer these internal signals, the researchers significantly improved the models' performance on social reasoning tasks, proving that these representations are functional and not merely incidental. Furthermore, the study highlights that these internal belief directions are generalizable across diverse social scenarios, suggesting that LLMs develop a structured, latent framework for processing the mental states of others.
@@ -96,8 +99,5 @@ This research paper investigates theory of mind competencies in large language m
 
 ### The Efficacy of Conversational AI in Rectifying the Theory-of-Mind and Autonomy Biases: Comparative Analysis (Rządeczka et al., 2025)
 This study evaluates how effectively different conversational artificial intelligence models recognize emotions and correct cognitive biases, comparing specialized therapeutic chatbots against advanced general-purpose language models. The authors designed simulated user interactions to test how well these digital systems navigate theory-of-mind and autonomy biases without accidentally reinforcing unhealthy psychological distortions. Their findings reveal that general-purpose AI models significantly outperformed dedicated therapeutic chatbots in both cognitive restructuring and affect recognition tasks. Ultimately, the research highlights the limitations of current digital mental health tools and emphasizes the urgent need for developers to integrate stronger emotional intelligence and ethical safeguards before deploying AI in therapeutic settings.
-
-
-
 
 
