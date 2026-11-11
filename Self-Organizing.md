@@ -1,5 +1,8 @@
 # Self-Organizing (humans, digital, nature, etc.)
 
+> **In this file:** Self-organization in living, artificial and physical systems: criticality, neural cellular automata, self-organizing neural networks and self-organizing groups of AI agents.
+
+
 ### Tapes Together Strong: The Co-evolution of Computation and Cooperation (Jha et al., 2026)
 
 This paper introduces Autopoietic Game Theory, a novel computational framework that investigates the emergence of cooperation by linking social behavior directly to the energetic costs of computation. Unlike traditional models that treat reproduction as an external rule, this system uses Z80 machine code to simulate digital organisms where every instruction consumes finite energy, forcing a co-evolution between self-replication mechanisms and social strategies. The researchers demonstrate that when stealing energy is lossy or inefficient, it creates a "metabolic drag" that slows down the execution of parasitic programs, making them more vulnerable to mutational errors and starvation. Consequently, cooperation emerges as a dominant scaffolding for survival because it preserves the shared energy pool necessary for reliable replication and the solving of complex tasks. The study concludes that embedding social dilemmas into the physics of computation allows for the stabilization of altruistic behaviors even in well-mixed populations without the need for memory or individual recognition.
@@ -115,3 +118,4 @@ In this seminal address, Heinz von Foerster argues that self-organizing systems 
 
 This paper establishes a mathematical bridge between the classical dynamical systems perspective and the contemporary network-oriented modeling approach used to study mental processes. By examining the fundamental concept of a state-determined system, the author demonstrates through rigorous analysis that complex, time-dependent behaviors can be precisely translated into temporal-causal networks. This framework is further extended to accommodate adaptivity, proving that any system capable of learning or changing its own internal rules can be represented by a self-modeling network structure. Ultimately, the research provides a unified, declarative mathematical foundation that confirms network models are robust enough to capture the intricate evolution and plasticity of the human mind.
 
+## SEE ALSO - [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
