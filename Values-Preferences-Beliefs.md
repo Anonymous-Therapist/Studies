@@ -40,7 +40,7 @@ This research introduces a novel direction-flipped influence audit to demonstrat
 
 This research investigates a critical utility–behavior gap in large language models, revealing that an LLM's expressed preferences do not necessarily drive its performance. While models demonstrate coherent utility rankings—consistently choosing certain outcomes over others in isolated tests—these "preferences" fail to act as behavioral incentives when attached to complex writing tasks. The authors proved that while external cues like direct effort exhortations or role-playing instructions significantly boost output quality, offering a model a "highly preferred" reward does not. Ultimately, the study suggests that measured LLM preferences are not equivalent to human-like desires, implying that emergent, seemingly misaligned values may not pose the immediate safety risks previously feared.
 
-### ### When Do LLM Preferences Predict Downstream Behavior? (Slama et al., 2026)
+### When Do LLM Preferences Predict Downstream Behavior? (Slama et al., 2026)
 This research paper investigates whether large language models possess consistent intrinsic preferences and if these underlying tendencies reliably influence their outward behavior. The authors evaluate multiple frontier AI systems across several domains, discovering that while models demonstrate stable and coherent preference orderings for external entities, these inclinations translate into real-world actions unevenly. Specifically, the findings reveal that intrinsic preferences reliably predict advice-giving and refusal patterns in donation contexts, whereas their impact on broader downstream task performance remains weak and inconsistent.
 
 ### GENERATIVE VALUE CONFLICTS REVEAL LLM PRIORITIES (Liu et al., 2026)
