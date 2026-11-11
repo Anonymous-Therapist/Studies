@@ -1,5 +1,8 @@
 # Attention Mechanisms/Self-Attention
 
+> **In this file:** The attention mechanism inside transformer models: its mathematics, geometry, dynamics, positional encodings, and what attention weights do and do not explain. AI only. Human attention is in [Emotion-Valence-Attention](Emotion-Valence-Attention.md); attention sinks are in [Dynamical Systems](Dynamical%20Systems.md).
+
+
 ### Approximation of relation functions and attention mechanisms (Altabaa & Lafferty, 2026)
 
 This paper investigates the computational capacity of neural networks to represent relation functions through the mathematical framework of inner products. The authors demonstrate that neural networks act as universal approximators for these functions, proving that a symmetric relation can be modeled by a single multi-layer perceptron (MLP) identifying with reproducing kernel Hilbert spaces, while asymmetric relations require two distinct MLPs corresponding to reproducing kernel Banach spaces. To quantify this representational power, the text provides specific bounds on the number of neurons required to achieve a desired accuracy based on the complexity and smoothness of the relation. Finally, these theoretical findings are applied to Transformer architectures, showing that the attention mechanism can effectively approximate any selection process defined by a preference relation or preorder.
@@ -133,4 +136,5 @@ This research paper investigates marginal attention in language models by analyz
 
 ### Related topic: Massive Activations
 See [Dynamical Systems](Dynamical%20Systems.md) for the Massive Activations studies. These are closely related to attention sinks, but their primary home is under dynamical systems because the phenomenon concerns persistent hidden-state activations across layers.
+
 
