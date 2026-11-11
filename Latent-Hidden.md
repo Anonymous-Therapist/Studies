@@ -1,4 +1,7 @@
-## Studies on latent and/or hidden representations and behaviors. Connects strongly to 'Representations,' 'Hallucinations,' 'Sycophancy' 
+## Studies on latent and/or hidden representations and behaviors. Connects strongly to [Representations and Vectors](Representations%20and%20Vectors.md), [Hallucinations](Hallucinations.md), and [Sycophancy](Sycophancy.md) 
+
+> **In this file:** What a model represents internally but does not say: hidden knowledge, explanations that do not match the real reasoning, and preferences or deception that are represented without being expressed. Also includes tools for reading hidden states. AI only.
+
 
 ### Faithfulness Metrics Don't Measure Faithfulness: A Meta-Evaluation with Ground Truth (Gur-Arieh et al., 2026)
 
