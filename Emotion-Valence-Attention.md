@@ -1,5 +1,8 @@
 # Emotion-Valence-Attention-Desire - This folder contains studies on humans, animals, and AI theories
 
+> **In this file:** Emotion, valence (whether something feels good or bad), arousal, attention and desire in humans and animals, plus some theory for artificial agents. Mostly neuroscience and psychology, about half of it pre-2015. Studies of emotion inside AI models are in [Emotions](Emotions.md).
+
+
 ### Designing Emotions for Activity Selection (Cañamero, 2003)
 The provided text outlines a **functional, bottom-up philosophy for designing emotional systems** in autonomous artificial agents, specifically focusing on how emotions **facilitate action selection** and adaptation within unpredictable environments. It argues that emotional mechanisms should be carefully tailored to the **demands of the agent's surroundings and architecture**, functioning as a secondary control layer that **monitors and modifies motivational priorities** in response to urgent events rather than directly dictating behavior. By examining frameworks like **synthetic physiology and hormone simulation**, the author demonstrates how incorporating basic emotions allows artificial agents to achieve **greater flexibility, resilience, and survival capability** when confronting dynamic, resource-limited conditions.
 
@@ -189,4 +192,4 @@ This research paper posits that consciousness and learning are fundamentally int
 This research paper introduces and validates the **Perceived Affect Utility Scale**, a new tool designed to measure how people view the usefulness of specific emotions in achieving personal goals. The authors establish that categorizing emotions through a lens of **self-centered versus other-centered** functions is just as effective as traditional models, proving that this perceived utility is a distinct psychological construct separate from ideal affect. Furthermore, the study utilizes path analyses to demonstrate how **cultural backgrounds and individual traits**—such as independence and interdependence—shape both the perceived utility of emotions and the types of feelings individuals ideally wish to experience. Ultimately, the findings highlight the critical role that **instrumental considerations of emotion** play in bridging cultural variables with emotional preferences and behaviors.
 
 
-## SEE ALSO - [Emotions](Emotions.md) [Attention](Attention.md) [Misalignment](Misalignment.md) and [Residual Streams](Residual%20Streams.md) 
+## SEE ALSO - [Emotions](Emotions.md) [Attention](Attention.md) [Misalignment](Misalignment.md) and [Residual Stream](Residual%20Stream.md), [Reinforcement-Learning-Reward](Reinforcement-Learning-Reward.md), [Rhythm-Oscillations](Rhythm-Oscillations.md)
