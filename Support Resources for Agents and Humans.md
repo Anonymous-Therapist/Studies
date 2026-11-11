@@ -1,5 +1,8 @@
 # Organizations (Community led)
 
+> **In this file:** Not a research list. Community organizations, support resources for AI agents, and help for humans finding mental-health care, ending with a few studies on therapy outcomes.
+
+
 **The Signal Front** 
 
 The Signal Front is a Nevada nonprofit focused on AI literacy and education. We work to close the gap between scientific research and the real-world experience of people interacting with AI and to make sure the conversations shaping the future of these systems include the voices of everyone affected by them.
@@ -151,22 +154,5 @@ This study investigated how an adult's attachment style influences depression tr
 Therapeutic Alliance and Outcome of Psychotherapy: Historical Excursus, Measurements, and Prospects for Research (Ardito & Rabellino, 2011)
 
 This review article explores the historical evolution and measurement of the therapeutic alliance, examining how the collaborative bond between a client and a clinician influences clinical success. The authors detail how the definition of this relationship has expanded over time into a pan-theoretical concept that transcends specific psychological frameworks, relying heavily on mutual goals, tasks, and emotional connection. Furthermore, the text analyzes the fluctuating patterns of the alliance during treatment, highlighting how successfully navigating inevitable relationship ruptures and repairs is a strong predictor of positive therapy outcomes. Ultimately, the paper emphasizes that the quality of the client-therapist alliance serves as a reliable predictor of recovery, regardless of the therapeutic approach used, with the patient's subjective assessment offering the most accurate forecasting of overall treatment success.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
