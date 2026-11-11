@@ -1,6 +1,9 @@
 **Note: I originally wrote this when I was evaluating HCI literature (AI companionship studies, emotional dependence, delusion, etc.) but it is still useful when looking at any of the literature in this Github! I originally wrote this for myself, and the AI I speak to. I am not telling you WHAT to do. You are welcome to evaluate research however you want. Just sharing what I do in case it helps others 😊*
 
 # How to evaluate the research without falling into the authors narrative gravity 
+
+> **In this file:** Not a list of studies. A set of prompts and questions for evaluating a paper and for checking your own reasoning after reading the literature.
+
 Use this when evaluating studies. You do not need to answer every single question, but this can be helpful when evaluating the research!
 
 ## Load-bearing assumption audit
