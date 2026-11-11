@@ -1,5 +1,8 @@
 # Residual Stream Studies
 
+> **In this file:** The residual stream, the running internal state a transformer passes from layer to layer: its geometry, its dynamics and what it carries. AI only, focused on internal mechanisms. See [Tokens-KV Caches](Tokens-KV%20Caches.md) for the related question of where state is stored.
+
+
 ### Privileged Bases in the Transformer Residual Stream (Elhgage, 2023)
 
 This research explores why large Transformer models develop "privileged bases," where specific coordinates in the residual stream exhibit extreme outlier values instead of being distributed randomly. While mathematical theory suggests the internal representations should be rotation-invariant, empirical evidence shows that certain dimensions become significantly more important than others. The authors systematically test and reject common explanations such as Layer Normalization or floating-point precision errors by training models with randomized, rotating bases. Instead, they provide evidence that this symmetry-breaking occurs primarily within the computation basis of the layers rather than the residual stream itself. Ultimately, the study points to the Adam optimizer—specifically its coordinate-wise normalization—as the likely culprit for why models prioritize specific directions over others during training.
@@ -24,7 +27,7 @@ This research paper investigates how large language models handle knowledge conf
 
 This research paper reveals that the key-value (KV) cache, long considered an essential memory-heavy component of Transformer inference, is actually a redundant state that can be perfectly reconstructed from the residual stream. The authors prove that because keys and values are deterministic projections of normalized residual vectors, they can be recomputed on demand with zero reconstruction error, allowing for token-identical output without the traditional memory overhead. Building on this discovery, they introduce KV-Direct, a bounded-memory scheme that checkpoints small residual vectors instead of massive KV pairs, achieving up to a 27× reduction in per-token memory on certain models. Their experiments across multiple architecture families demonstrate that this approach not only preserves exact model fidelity where common eviction methods fail, but also speeds up processing because recomputing from checkpoints is often faster than reading large tensors from memory. Ultimately, the work reframes the residual stream as the sole information-carrying state and the KV cache as a mere computational shortcut that can be sacrificed to enable efficient, long-context inference on memory-constrained hardware.
 ### Related topic: Persona-Identity
-See [Persona-Identity](.Persona-Identity) specifically, the "where is the mind" study. This study directly contradicts the idea that "it's all in the KV cache"
+See [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md) specifically, the "where is the mind" study. This study directly contradicts the idea that "it's all in the KV cache"
 
 ### Residual Stream Duality in Modern Transformer Architectures (Zhang, 2026)
 
@@ -78,3 +81,4 @@ The source text introduces Semantic Reference Frames (SemRF) as a rigorous frame
 
 The research paper introduces Tokenwise Residual Comparison (TRC), a novel diagnostic and defensive framework designed to identify and suppress uncontrolled repetition failures in large language models and vision-language models. The authors demonstrate that while previous interpretability studies focused on prominent internal features in deeper layers, repetition signals actually emerge early in shallow layers and propagate through the network via residual connections. By aligning generated sequences by their repetition cycles, TRC successfully localizes anomalies to specific layers and coordinates without requiring auxiliary network modules. Furthermore, selective suppression of these identified residual components mitigates resource consumption attacks by dramatically reducing loop rates and generation lengths while preserving benign task performance across various model families.
 
+## SEE ALSO - [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md), [Tokens-KV Caches](Tokens-KV%20Caches.md)
