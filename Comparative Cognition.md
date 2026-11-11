@@ -1,5 +1,8 @@
 # Comparative Cognition/Animal Studies
 
+> **In this file:** Animal minds. Overviews of comparative cognition, animal emotion and sentience come first, then species-specific studies (orcas, octopuses, elephants, sperm whales, wolves and more). No AI studies, but it holds the animal sentience frameworks that AI welfare arguments often borrow from; see [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md).
+
+
 ### Comparative Cognition: Toward a General Understanding of Cognition in Behavior (Wasserman, 1993)
 Edward A. Wasserman explores how human and nonhuman animals adapt to dynamic environments using shared mental processes. The text is structured around two primary cognitive mechanisms: categorization and covariation detection, investigating how both people and creatures like pigeons organize visual information and recognize cause-and-effect relationships. By utilizing parallel experimental designs for both human and animal subjects, the research reveals striking similarities in behavioral patterns that challenge assumptions about human cognitive superiority. Ultimately, the author's purpose is to demonstrate that studying advanced mental functions from a comparative perspective can profoundly broaden and deepen our scientific understanding of animal and human intelligence alike.
 
@@ -149,7 +152,4 @@ This research explores how the social brain hypothesis applies to whales and dol
 
 This scientific research paper investigates the biological and social drivers of **pro-social behavior and helping in mammals**, specifically examining whether rats will rescue unfamiliar individuals from distress. Through a series of controlled experiments involving different housing conditions, strains, and cross-fostering, the authors demonstrate that **strain familiarity, rather than genetic relatedness or innate bias**, is the primary determinant that motivates rats to perform rescue actions. Ultimately, the study reveals that **social experience shapes pro-social motivation**, proving that animals can flexibly extend empathy and helping behaviors to strangers as long as those outsiders share membership in a socially familiar group.
 
-
-
-
-
+## SEE ALSO - [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md)
