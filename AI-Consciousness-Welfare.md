@@ -1,5 +1,8 @@
 # Welfare/Personhood  
 
+> **In this file:** Arguments and frameworks about AI consciousness, sentience, welfare, moral status and personhood, from 1990s machine-consciousness designs to current welfare research. Mostly philosophy and position papers rather than experiments. Ends with a few institutional research agendas. The sources are intentionally in chronological order. That is to demonstrate that this discussion is not new. 
+
+
 ### Conscious Machines (Minsky, 1991)
 Marvin Minsky argues that human consciousness and thinking are not mystical phenomena, but rather the complex mechanical outputs of a biological brain composed of hundreds of specialized, interacting modules. He challenges the skeptical view that machines can never possess minds, pointing out that critics mistakenly rely on outdated notions of a single vital force or strict logical consistency to separate human thought from computation. Instead of searching for a magical, unified principle of the mind, science must embrace the reality that cognition emerges from vast networks of diverse, practical mechanisms working together. Ultimately, Minsky suggests that consciousness is simply an evolutionary illusion used to access short-term memories and regulate our behavior, meaning that artificial systems can eventually be engineered to achieve similar self-awareness.
 
@@ -183,4 +186,4 @@ The provided text outlines the Global Priorities Institute’s psychology and be
 
 #### Link: https://www.globalprioritiesinstitute.org/wp-content/uploads/GPI-Psychology-and-Behavioral-Science-Research-Agenda-Version-1-November-2024.pdf
 
-
+## SEE ALSO - [Comparative Cognition](Comparative%20Cognition.md)
