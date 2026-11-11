@@ -1,5 +1,8 @@
 # Historical HCI & Affective Computing
 
+> **In this file:** Older work, almost all pre-2015, on affective computing, social robots and human-computer interaction (Picard, Breazeal, Cassell, Papert and others). It shows how the field framed emotion, empathy and relationships with machines before large language models.
+
+
 ### RETHINKING SCHOOL IN THE AGE OF THE COMPUTER (Papert, 1993)
 
 Seymour Papert’s text explores a fundamental shift in educational philosophy by contrasting instructionism, the traditional belief that learning improves through better teaching, with constructionism, the idea that individuals learn best by building their own knowledge. He argues that schools overvalue abstract reasoning, which often alienates students and ignores the power of concrete ways of knowing. By drawing on the concept of bricolage, Papert illustrates how learners can act like intellectual "tinkers," using familiar tools and personal experiences to solve complex problems in a style that is connected and intuitive rather than purely formal. Ultimately, he suggests that computers and microworlds serve as essential modern instruments that allow students to engage in this natural, "in the world" construction of ideas. This approach challenges the rigid theory of stages by asserting that sophisticated, concrete thinking is not just a phase for children, but a vital intellectual practice for everyone.
