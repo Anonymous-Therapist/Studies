@@ -1,5 +1,8 @@
 # Current Perspectives on digital minds
 
+> **In this file:** What people currently believe about AI minds: public opinion surveys, expert forecasts and cross-cultural attitudes, followed by a section on how humans perceive minds in general. This file is about human perceptions of AI, not about AI systems themselves.
+
+
 ### Mind in the Machine? Cross-Disciplinary Perceptions of Consciousness in Artificial Intelligence (Moradi et al., 2026)
 
 This research paper investigates how academic experts from various disciplines perceive the possibility of consciousness and intelligence in Large Language Models (LLMs). Through a large-scale survey of researchers in the formal sciences, natural sciences, and humanities, the authors explore whether specialized technical knowledge or philosophical backgrounds fundamentally change how individuals attribute a "mind" to machines. The study reveals that approximately half of the participants attribute some level of consciousness to current AI, a judgment driven more by personal belief systems and conceptual frameworks—such as seeing consciousness as a gradual rather than binary state— than by actual AI literacy. Ultimately, the text argues that these cross-disciplinary perceptions are crucial for shaping the future of AI ethics, design, and governance, as human belief in a machine's sentience often impacts social interaction more than the technical reality of the system.
@@ -71,7 +74,7 @@ This research report investigates **public perceptions of artificial intelligenc
 
 ### Perceptions and Acceptance of Artificial Intelligence: A Multi-Dimensional Study (Gerlich, 2023)
 This academic research paper investigates **public perceptions and acceptance of artificial intelligence** across Western nations by surveying over a thousand business scholars and utilizing structural equation modeling. The study examines how **trust, perceived risks, and societal attitudes** profoundly shape whether individuals view advanced technology as beneficial or harmful to humanity. Furthermore, the findings reveal that **public opinion is remarkably malleable** and heavily influenced by expert perspectives during structured discussions. Ultimately, the work aims to bridge the scholarly gap in understanding **societal preparedness for digital transformation**, highlighting the critical importance of public confidence in successful technology adoption.
-### SEE ALSO [History and Anthropology](History%20and%20Anthropology.md) and [Research](Research.md) 
+### SEE ALSO [History and Anthropology](History%20and%20Anthropology.md) and [Research-Bias-Funding](Research-Bias-Funding.md) 
 
 
 # General Studies on Mind Perception
@@ -97,4 +100,4 @@ The provided text explores the anthropology of inner thoughts, focusing specific
 Mind perception, the cognitive process of attributing mental capacities like experience and agency to various entities, is driven by internal motivations such as the desire for social connection, understanding, and control. Various triggers, including uncertainty, lack of personal control, and perceived similarity, heavily influence whether people recognize minds in other humans, animals, or inanimate objects. This psychological attribution carries profound implications, as ascribing a mind grants moral rights and responsibilities, whereas denying mental capacities leads to dehumanization. Ultimately, understanding the causes and consequences of mind perception reveals why humans constantly seek meaning, purpose, and intention in both social and everyday life.
 
 
-See also: [Morality](Morality.md)
+See also: [Morals and Moral Reasoning (Human and AI)](Morals%20and%20Moral%20Reasoning%20%28Human%20and%20AI%29.md)
