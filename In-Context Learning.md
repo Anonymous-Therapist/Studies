@@ -1,5 +1,7 @@
-
 # In Context Learning 
+
+> **In this file:** How models learn from what is in the prompt without any change to their weights: the mechanisms involved, in-context reinforcement learning, and comparisons with human learning. AI only.
+
 
 ### In-Context Learning and Induction Heads (Olsson et al., 2022) 
 
@@ -113,6 +115,5 @@ Recent research demonstrates that large language models, despite being trained e
 
 ### A Circuit for In-Context Learning (Gao & Gao, 2026)
 This paper investigates the internal mechanisms of in-context learning within pretrained language models, revealing how they perform few-shot classification during a single forward pass without altering their parameters. The authors map out a complete computational circuit across several transformer models, demonstrating that these systems operate through a gated associative lookup rather than implicit gradient descent. Specifically, the network functions as a key-value memory where middle-layer writer heads store the class of each sentence at the corresponding label token, while upper-layer reader heads match the query against these stored keys to retrieve the correct label. This retrieval process is strictly regulated by an early-layer repeat signal that acts as a gate by lowering the model's baseline attention to an empty sink token. Furthermore, a distinct set of brake heads suppresses recency bias to maintain balance across demonstration orders, while population-level dynamics explain why the network distributes these functions across numerous heads rather than relying on isolated components.
-
 
 
