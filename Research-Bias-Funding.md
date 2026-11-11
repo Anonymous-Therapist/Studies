@@ -1,5 +1,8 @@
 # WEIRD Research and BIAS
 
+> **In this file:** Research about research: WEIRD samples (Western, Educated, Industrialized, Rich, Democratic) and other bias in who gets studied, how AI is used in research, and industry funding and influence over AI research.
+
+
 ### Value conflicts in natural language processing: A systematic literature review (Forsberg & Nelimarkka, 2026)
 This academic literature review investigates how foundational human values are embedded within natural language processing research, utilizing Schwartz’s theory of basic values to analyze sixty articles published between 2010 and 2023. The authors categorize the existing scholarship into three primary themes—applications in diverse domains, responsible model design, and governance—while highlighting a notable shift toward ethical considerations in recent years. Furthermore, the study reveals significant ideological imbalances in the field, demonstrating that while values related to security and achievement are frequently prioritized, others such as stimulation and tradition are underrepresented, and hedonism and benevolence are entirely absent. Ultimately, the research calls for cross-disciplinary collaboration to align emerging language technologies with a more comprehensive spectrum of human needs, addressing geographic and commercial biases that currently skew development toward productivity rather than societal well-being.
 
@@ -212,3 +215,4 @@ This research article investigates the complex opportunities and ethical challen
 ### Corporate sponsorship of computer science conferences: trends, structural insights, and a novel approach to ranking conferences (Wang, 2026)
 This research paper investigates the growing prevalence of corporate sponsorship in computer science conferences from 2000 to 2024 by mapping these relationships into a bipartite network. The study analyzes the structural properties of this network to reveal that industry support is highly skewed toward specific fields like machine learning and computer vision, while areas such as theoretical computer science receive minimal backing. To measure conference prestige from a commercial perspective, the author introduces an innovative evaluation method called BiRank, which successfully aligns with traditional academic ranking systems. Ultimately, the work highlights how industry has become the primary consumer of academic research, shedding light on the deep commercial ties shaping modern scholarly communication.
 
+## SEE ALSO - [Attachment-Dependency](Attachment-Dependency.md), [Current Perspectives](Current%20Perspectives.md), [Morals and Moral Reasoning (Human and AI)](Morals%20and%20Moral%20Reasoning%20%28Human%20and%20AI%29.md), [Measurement](Measurement.md)
