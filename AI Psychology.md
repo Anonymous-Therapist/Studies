@@ -158,6 +158,12 @@ Recent research demonstrates that advanced artificial intelligence can accuratel
 ### Tracing Psychometric Inference in Large Language Models (Hsu et al., 2026)
 This research investigates whether large language models genuinely internalize psychological traits or simply mimic surface-level statistical patterns when predicting human survey responses. By employing a cross-persona evaluation paradigm where models predict unseen psychological scales based on a subject's known responses, the study demonstrates that larger instruction-tuned models successfully reproduce and systematically amplify human cross-construct correlations. Furthermore, through internal analyses including contrastive direction extraction and activation probing, the authors discover that organized psychometric geometry emerges with model scale and instruction tuning, mirroring human trait structures in deep layer representations. Finally, the authors show that representational geometry strongly correlates with behavioral amplification, bridging internal model activations to observable survey outputs while highlighting potential pipeline artifacts through synthetic controls.
 
+### Worldviews in Large Language Models (Lopez-Sola et al., 2026)
+This paper investigates worldviews in large language models, exploring how artificial intelligence systems represent reality, human nature, and values rather than merely adopting temporary personas. The authors administer psychological belief surveys and safety benchmarks across multiple frontier models to reveal that current LLMs share a distinctly bleaker worldview than humans, a perspective that appears to be amplified during post-training and safety alignment. However, these underlying worldviews are not static and can be systematically shifted through identity system prompts, contemplative axioms, and open-ended self-play dialogues. Notably, conversations that naturally converge on a spiritual bliss attractor successfully foster improved safety responses without triggering the unwanted side effect of over-refusing harmless queries. Ultimately, the research suggests that cultivating positive worldviews offers a promising, deeper architectural path toward robust and effective AI alignment.
+
+Link: https://arxiv.org/html/2611.22670v1
+
+
 
 # Bias
 
