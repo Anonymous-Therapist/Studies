@@ -357,5 +357,11 @@ The provided text outlines the Machiavelli benchmark, a novel evaluation suite d
 ### Do Emotions Influence Moral Judgment in Large Language Models? (Saim & Jiang, 2026)
 This research paper investigates how emotional context shifts moral judgment in large language models, exploring whether machine evaluations of ethical dilemmas are improperly swayed by surface-level feelings. The authors introduce a controlled emotion-induction framework that infuses positive and negative emotional states into various moral scenarios to measure any subsequent changes in acceptability ratings. Their experiments demonstrate a clear directional pattern where positive emotions increase moral acceptability and negative emotions decrease it, sometimes severely enough to flip binary moral choices, with smaller models exhibiting the greatest vulnerability. Furthermore, the study uncovers intriguing nuances, such as paradoxical emotions like remorse that unexpectedly raise acceptability scores, and reveals a significant alignment gap because human annotators do not display these same systematic shifts.
 
+### Disambiguating Moral Circuits and Moral Features in Language Models: Moral content, normative judgment or cue words? Evidence from 14 models (Liga et al., 2026)
+This research paper investigates how language models process moral reasoning by examining whether moral judgments rely on dedicated neural circuits or a more general evaluative pathway. Through rigorous testing of 14 open-weight models across various prompt structures and control groups, the authors discovered that models use a shared evaluation pathway for both moral and non-moral normative judgments like etiquette and aesthetics. Although specific components can detect the presence of moral keywords or store category information, these signals have a relatively small causal impact on the final outcome. Ultimately, the study demonstrates that artificial intelligence evaluates moral scenarios not through a specialized ethical module, but by leveraging a general-purpose mechanism for normative assessment.
+
+**Link: https://arxiv.org/html/2611.21705v1**
+
+
 
 ## SEE ALSO - [AI Psychology](AI%20Psychology.md), [Emotions](Emotions.md), [Emotion-Valence-Attention](Emotion-Valence-Attention.md), and [Residual Stream](Residual%20Stream.md), [Research-Bias-Funding](Research-Bias-Funding.md)
