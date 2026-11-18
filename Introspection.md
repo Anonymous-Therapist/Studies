@@ -108,5 +108,17 @@ This research investigates how large language models describe their own internal
 ### Detecting the Disturbance: A Nuanced View of Introspective Abilities in LLMs (Hahami et al., 2026)
 This research paper investigates whether large language models can introspect by accurately detecting and evaluating artificial perturbations injected into their internal representations. The authors demonstrate that simple binary tests previously used to claim self-awareness are actually confounded by global logit shifts that uniformly bias models toward affirmative answers regardless of context. However, when tested using more rigorous, bias-resistant methods like sentence localization and strength comparison, the models reveal genuine partial introspection capabilities that succeed with high accuracy. Mechanistic analyses further explain this phenomenon as a layer-dependent process where early-layer perturbations successfully trigger attention-based routing and integration, whereas late-layer interventions fail because residual stream recovery dynamics wash out the signal before the model can process it.
 
+### Language Models Can Rewrite Their Own Weights (Fan et al., 2026)
+This research demonstrates a paradigm called self-rewriting, showing that large language models can improve their own weights through pure reasoning without any training or gradients. The study reveals that a 27-billion-parameter model can independently diagnose its own operational failures, test potential solutions, and successfully rewrite its internal architecture to boost performance on unseen tasks. Furthermore, this ability to self-repair and self-optimize emerges strictly at scale, as smaller models fail to analyze or correct themselves effectively. By demonstrating that a model can function as both the physician and the patient, the findings suggest future artificial intelligence could improve through natural conversation rather than massive computational training runs.
+
+Link: https://arxiv.org/html/2611.21885v1
+
+### Do LLM Agents Still Need to Be Told How to Self-Improve? (Sundaram et al., 2026)
+The source explores whether increasingly capable language models still require human-designed algorithms to guide their own learning, or if they can autonomously construct effective self-improvement procedures when provided with basic computational tools and sandboxed resources. Using gameplay with limited information as a controlled testing environment, the authors demonstrate that advanced models successfully organize their own learning loops, employing sophisticated strategies that mirror classic self-regulated learning frameworks and self-generated curricula. Furthermore, the study reveals that these autonomously learned text-based artifacts can successfully generalize across different game engines, turn horizons, and spatial dimensions, while also transferring their benefits to entirely different models. Ultimately, the text highlights a significant evolutionary trend in artificial intelligence where modern agents require minimal external scaffolding to discover and execute robust optimization strategies on unseen tasks.
+
+Link: https://arxiv.org/html/2611.23219v1
+
+
+
 
 ## SEE ALSO - [AI Awareness](AI%20Awareness.md), [Curiosity-Metacognition-Perception](Curiosity-Metacognition-Perception.md), [Human-Consciousness](Human-Consciousness.md), [Perception-Imagination-Experience](Perception-Imagination-Experience.md)
