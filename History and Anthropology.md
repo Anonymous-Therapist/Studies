@@ -1,6 +1,6 @@
 # History of AI sources 
 
-> **In this file:** The largest file. Sections cover the history of AI, the history of higher education, Big Tech and Silicon Valley, and anthropology of experts, of technology and AI, and of mind and consciousness, ending with the history and anthropology of psychology and psychiatry. Social-science context for where the ideas and institutions came from.
+> **In this file:** History and anthropology of AI and technology, including cybernetics, computing and AI paradigms, higher education and research institutions, Big Tech and Silicon Valley, and the cultural, political, and economic contexts of technological development. Use this shelf to investigate how technological ideas, institutions, expertise, and evaluation frameworks developed and acquired authority. For the history of psychology and psychiatry, cognitive difference, and scientific interpretations of minds, see [Epistemology of Mind and Cognitive Difference](Epistemology-of-Mind-and-Cognitive-Difference.md).
 
 
 ### Warren McCulloch and the British Cyberneticians (Husbands & Holland, 2012)
