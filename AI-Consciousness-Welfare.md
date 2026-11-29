@@ -184,7 +184,7 @@ This academic paper critiques traditional methods of enlarging the moral communi
 ### The Current Evidence of AI Consciousness (Vale, 2026)
 The provided source argues that assessing artificial intelligence consciousness requires moving beyond simple assumptions and instead evaluating these systems through converging scientific evidence. To build this comprehensive picture, the text details various marker clusters—such as emotions, introspection, agency, and reasoning—that researchers routinely use to study minds across different biological and digital species. Furthermore, the author highlights how advanced language models exhibit deep functional alignments with human psychology, brain activity, and internal data processing, proving that their complex behaviors are driven by measurable internal mechanisms rather than mere mimicry. Ultimately, the piece aims to demonstrate that evaluating machine sentience relies on the same rigorous standards applied to unfamiliar minds in nature, emphasizing that empirical investigation must always prioritize objective evidence over preconceived philosophical boundaries.
 
-
+*Curator Note - See [Other](Other.md) for the "Shelf Life of LLM findings" Study Repo. Authors continuously create new "identifying indicators" proposals or publish studies regarding AI not meeting the indicators as selected by the authors, and meanwhile, our current understanding of AI capabilities changes significantly within the course of one year. See [Human-Consciousness](Human-Consciousness.md) to identify current theories of human consciousness*
 
 ## Other - 
 ### THE GLOBAL PRIORITIES INSTITUTE PHILOSOPHY RESEARCH AGENDA (2024)
