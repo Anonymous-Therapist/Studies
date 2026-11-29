@@ -274,7 +274,7 @@ The provided text investigates whether type 2 blindsight involves genuine visual
 
 # Current Issues/Disagreements in the field of Neuroscience and Consciousness
 
-### Eight Problems for the Mirror Neuron Theory of Action Understanding in Monkeys and Humans (Hickock, 2009)
+### Eight Problems for the Mirror Neuron Theory of Action Understanding in Monkeys and Humans (Hickok, 2009)
 
 The provided text is a critical scholarly evaluation of the widely accepted mirror neuron theory of action understanding, which posits that people comprehend the actions of others because observing them activates corresponding internal motor programs in the brain. The author systematically challenges this dominant paradigm by arguing that the hypothesis relies on unverified assumptions and is severely undermined by empirical data from both monkeys and humans. A central pillar of the critique is that action understanding frequently dissociates from motor system activity, demonstrating that individuals can readily recognize actions and speech without functional motor recruitment. Ultimately, the review contends that while mirror cells are fascinating neurological phenomena, the persistent overemphasis on action understanding has hindered broader scientific inquiry into alternative cognitive functions.
 
