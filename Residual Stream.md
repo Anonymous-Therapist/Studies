@@ -3,7 +3,7 @@
 > **In this file:** The residual stream, the running internal state a transformer passes from layer to layer: its geometry, its dynamics and what it carries. AI only, focused on internal mechanisms. See [Tokens-KV Caches](Tokens-KV%20Caches.md) for the related question of where state is stored.
 
 
-### Privileged Bases in the Transformer Residual Stream (Elhgage, 2023)
+### Privileged Bases in the Transformer Residual Stream (Elhage, 2023)
 
 This research explores why large Transformer models develop "privileged bases," where specific coordinates in the residual stream exhibit extreme outlier values instead of being distributed randomly. While mathematical theory suggests the internal representations should be rotation-invariant, empirical evidence shows that certain dimensions become significantly more important than others. The authors systematically test and reject common explanations such as Layer Normalization or floating-point precision errors by training models with randomized, rotating bases. Instead, they provide evidence that this symmetry-breaking occurs primarily within the computation basis of the layers rather than the residual stream itself. Ultimately, the study points to the Adam optimizer—specifically its coordinate-wise normalization—as the likely culprit for why models prioritize specific directions over others during training.
 
