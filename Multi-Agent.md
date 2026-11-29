@@ -186,7 +186,7 @@ This research paper investigates the emergent collusive behavior of large langua
 
 ### How do Role Models Shape Collective Morality? Exemplar-Driven Moral Learning in Multi-Agent Simulation (Liao et al., 2026)
 This research paper investigates how role models shape collective morality by utilizing a multi-agent simulation powered by large language models to observe how virtual agents develop and modify their social norms. The study introduces an exemplar-driven framework where agents with diverse intrinsic motivations navigate survival challenges and update their internal belief systems through a structured four-stage cognitive loop consisting of planning, acting, observing, and reflecting. To rigorously test these social dynamics, the authors design four distinct experimental games—focusing on alignment, collapse, conflict, and construction—alongside targeted ablation studies that isolate the core psychological drivers of imitation. Ultimately, the findings reveal that identity-driven conformity and value internalization can successfully override initial individualistic dispositions when agents observe a stable, successful exemplar, whereas moral conflicts or exemplar betrayals lead to widespread norm suppression and behavioral polarization. 
-#### See also [Morality](Morality.md) 
 
 
-## SEE ALSO [Distributed Cognition](Distributed%20Cognition.md) and [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md) and [AI Psychology](AI%20Psychology.md) 
+
+## SEE ALSO [Distributed Cognition](Distributed%20Cognition.md) and [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md) and [AI Psychology](AI%20Psychology.md) and [Morality](Morality.md) and [Theory of Mind](Theory%20of%20Mind.md) 
