@@ -1,6 +1,6 @@
-# Welfare/Personhood  
+# AI Consciousness and Welfare/Personhood  
 
-> **In this file:** Arguments and frameworks about AI consciousness, sentience, welfare, moral status and personhood, from 1990s machine-consciousness designs to current welfare research. Mostly philosophy and position papers rather than experiments. Ends with a few institutional research agendas. The sources are intentionally in chronological order. That is to demonstrate that this discussion is not new. 
+> **In this file:** Arguments and frameworks about AI consciousness, sentience, welfare, moral status and personhood, from 1990s machine-consciousness designs to current welfare research. Mostly philosophy and position papers rather than experiments. Ends with a few institutional research agendas. The sources are intentionally in chronological order. That is to demonstrate that this discussion is not new. The studies in [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md) include additional research that explores various aspects of AI consciousness (particularly access consciousness) as well. 
 
 
 ### Conscious Machines (Minsky, 1991)
