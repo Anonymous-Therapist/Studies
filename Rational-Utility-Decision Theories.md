@@ -1,4 +1,4 @@
-# Critiques to theories that prop up instrumental convergence and “the gaming problem”
+# Critiques to theories that prop up instrumental convergence, reward hacking, and “the gaming problem”
 
 > **In this file:** A guided argument more than a plain list. It explains the utility theory, decision theory and consequentialism behind "instrumental convergence" and the "gaming problem", traces where those ideas came from, then collects critiques and other accounts of how humans, animals and AI make decisions. Contains curator commentary throughout.
 
