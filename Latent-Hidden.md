@@ -81,3 +81,4 @@ The provided source investigates why certain evaluation prompts can re-elicit su
 
 Link: https://arxiv.org/html/2611.23096v1
 
+## See also - [Introspection](Introspection.md) and [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md)
