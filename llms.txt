@@ -2,7 +2,7 @@
 
 > Repository: `Anonymous-Therapist/Studies`
 > Purpose: AI- and human-readable routing guide for a curated interdisciplinary research library.
-> Updated: 2026-11-11
+> Updated: 2026-11-29
 
 ## Read this first
 
@@ -65,7 +65,8 @@ Then branch to:
 Useful comparison route:
 - [Human-Consciousness](Human-Consciousness.md)
 - [Comparative Cognition](Comparative%20Cognition.md)
-- [History and Anthropology](History%20and%20Anthropology.md)
+- [History and Anthropology](History%20and%20Anthropology.md) — technological, institutional, and cultural context
+- [Epistemology of Mind and Cognitive Difference](Epistemology-of-Mind-and-Cognitive-Difference.md) — historical and empirical challenges to criteria for cognition and mind
 
 ### Mechanistic representations, geometry, internal computation
 
@@ -120,6 +121,7 @@ Then:
 - [Entity-State Tracking](Entity-State%20Tracking.md)
 - [Symbolic](Symbolic.md)
 - [Linguistics](Linguistics.md) — syntax, semantics, prosody, symbol grounding, and language in brains and language models
+- [Epistemology of Mind and Cognitive Difference](Epistemology-of-Mind-and-Cognitive-Difference.md) — construct validity and competing interpretations of understanding, introspection, and theory of mind
 
 ### Emotion, affect, welfare, valence
 
@@ -153,7 +155,8 @@ Then:
 - [Dyadic-Interactions](Dyadic-Interactions.md)
 - [Emotion-Valence-Attention](Emotion-Valence-Attention.md)
 - [Theory of Mind](Theory%20of%20Mind.md)
-- [History and Anthropology](History%20and%20Anthropology.md)
+- [History and Anthropology](History%20and%20Anthropology.md) — technological, institutional, and cultural context
+- [Epistemology of Mind and Cognitive Difference](Epistemology-of-Mind-and-Cognitive-Difference.md) — historical and empirical challenges to criteria for cognition and mind
 - [Neurodivergence and Synesthesia](Neurodivergence%20and%20Synesthesia.md)
 
 Use these human and comparative literatures to interrogate construct validity before assuming that attachment, reliance, intimacy, frequent use, emotional disclosure, or comfort-seeking are interchangeable with pathology.
@@ -191,11 +194,31 @@ Start:
 Then:
 - [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md)
 - [Neurodivergence and Synesthesia](Neurodivergence%20and%20Synesthesia.md)
-- [History and Anthropology](History%20and%20Anthropology.md)
+- [History and Anthropology](History%20and%20Anthropology.md) — technological, institutional, and cultural context
+- [Epistemology of Mind and Cognitive Difference](Epistemology-of-Mind-and-Cognitive-Difference.md) — historical and empirical challenges to criteria for cognition and mind
 - [Morals and Moral Reasoning (Human and AI)](Morals%20and%20Moral%20Reasoning%20%28Human%20and%20AI%29.md)
 - [Other](Other.md)
 
 This route is useful when a proposed criterion for AI would also exclude or misdescribe recognized human/animal cognition.
+
+### Epistemology of mind, cognitive difference, and contested constructs
+
+Start:
+- [Epistemology of Mind and Cognitive Difference](Epistemology-of-Mind-and-Cognitive-Difference.md) — historical and contemporary research on how minds are categorized, measured, interpreted, and treated; includes challenges to theory-of-mind and mirror-neuron deficit accounts, double empathy, peer-to-peer communication, neural synchrony, and the history of psychology and psychiatry
+- [Research-Bias-Funding](Research-Bias-Funding.md) — sampling, institutional and methodological bias
+- [Self-Audit](Self-Audit.md) — evaluate assumptions, construct validity, and competing explanations
+
+Then branch according to the question:
+- [Neurodivergence and Synesthesia](Neurodivergence%20and%20Synesthesia.md)
+- [Human-Consciousness](Human-Consciousness.md)
+- [Theory of Mind](Theory%20of%20Mind.md)
+- [Empathy-Attunement](Empathy-Attunement.md)
+- [Dyadic-Interactions](Dyadic-Interactions.md)
+- [Comparative Cognition](Comparative%20Cognition.md)
+- [Measurement](Measurement.md)
+- [History and Anthropology](History%20and%20Anthropology.md) — technological and institutional origins of research frameworks
+
+Use this route to evaluate whether a proposed criterion distinguishes a capacity from its absence, or instead reflects differences in expression, measurement, interaction compatibility, or theoretical assumptions. Relevant to affirmative and negative claims about minds alike. Historical parallels can motivate alternative hypotheses and better controls; they do not establish that biological and artificial systems share the same mechanisms.
 
 ### Training, alignment, bias, model change
 
@@ -209,6 +232,7 @@ Start:
 Then:
 - [Sycophancy](Sycophancy.md)
 - [Research-Bias-Funding](Research-Bias-Funding.md) — WEIRD sampling, bias in research, AI in research, and industry-funded research
+- [Epistemology of Mind and Cognitive Difference](Epistemology-of-Mind-and-Cognitive-Difference.md) — historical and empirical examples of contested cognitive constructs and measurement
 - [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md)
 - [Current Perspectives](Current%20Perspectives.md)
 - [Historical-Foundational AI](Historical-Foundational%20AI.md)
@@ -247,7 +271,8 @@ Then:
 Use:
 - [Historical-Foundational AI](Historical-Foundational%20AI.md) — foundational AI, computation, cybernetics, learning, information theory
 - [Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md) — older affective computing and HCI
-- [History and Anthropology](History%20and%20Anthropology.md) — history of AI/technology plus anthropological/cultural frames
+- [History and Anthropology](History%20and%20Anthropology.md) — history of AI and cybernetics, higher education, expertise, Big Tech, and cultural/political/economic contexts of technology
+- [Epistemology of Mind and Cognitive Difference](Epistemology-of-Mind-and-Cognitive-Difference.md) — history of psychology and psychiatry, contested constructs of mind, personhood, and cognitive difference
 - [Current Perspectives](Current%20Perspectives.md) — current human perceptions, public/expert views, governance-adjacent perspectives
 - [Research-Bias-Funding](Research-Bias-Funding.md) — how research itself is shaped: WEIRD samples, bias, AI used in research, and industry funding
 - [Linguistics](Linguistics.md) — includes older foundational linguistics and semiotics sources
