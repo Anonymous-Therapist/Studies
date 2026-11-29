@@ -160,4 +160,4 @@ This text investigates how **contextual word representations in language models*
 The provided source investigates how language models acquire and internally represent subject-verb agreement over the course of their training. The authors track the developmental trajectory of grammatical behavior in models like Pythia, discovering that while models master the outward behavior of agreement very early in training, the internal mechanisms responsible for it undergo profound reorganization and sparsification long after performance has stabilized. By combining neuron-level and attention-head interventions, the study reveals that the initial diffuse network of components eventually consolidates into a strikingly sparse circuit—demonstrating that mechanistic refinement continues beneath the surface of seemingly static linguistic competence.
 
 
-## See also - [Understanding](Understanding.md)
+## See also - [Understanding](Understanding.md), [Representations and Vectors](Representations%20and%20Vectors.md), [Symbolic](Symbolic.md), [Resonance-Entrainment](Resonance-Entrainment.md), and [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md)
