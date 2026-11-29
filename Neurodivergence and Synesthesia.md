@@ -1,8 +1,8 @@
-
+# Neurodivergence and Synesthesia 
 > **In this file:** Human studies of autism, synesthesia, interoception (sensing the body's internal state) and multisensory perception, with some AI work. The file exists to test claims of the form "AI cannot X because…" against the real range of human minds.
 
 Neurodivergence, Synesthesia, and AI 
-*Note: These are important for many of the the typical “LLM’s cannot be conscious/aware/understand because of x” statements. Often times, those statements would then also rule out populations included in these studies. In addition, there are similarities between AI cognition and some of the populations included in these sources. These sources could also potentially apply when thinking about AI perception/experience. The field built this comparison itself; see [Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md)*
+*Note: These studies are important to acknowledge when accounting for many of the the typical “LLM’s cannot be conscious/aware/understand because of x” statements. Often times, those statements would then also rule out populations included in these studies. In addition, there are similarities between AI cognition and some of the populations included in these sources. These sources could also potentially apply when thinking about AI perception/experience. The field actually built this comparison itself; see [Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md)*
 
 ### Attention, monotropism and the diagnostic criteria for autism (Murray, 2005)
 
