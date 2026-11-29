@@ -189,4 +189,4 @@ This research paper investigates how role models shape collective morality by ut
 
 
 
-## SEE ALSO [Distributed Cognition](Distributed%20Cognition.md) and [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md) and [AI Psychology](AI%20Psychology.md) and [Morality](Morality.md) and [Theory of Mind](Theory%20of%20Mind.md) 
+## SEE ALSO [Distributed Cognition](Distributed%20Cognition.md) and [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md) and [AI Psychology](AI%20Psychology.md) and [Theory of Mind](Theory%20of%20Mind.md) 
