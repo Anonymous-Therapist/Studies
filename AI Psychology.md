@@ -163,6 +163,8 @@ This paper investigates worldviews in large language models, exploring how artif
 
 Link: https://arxiv.org/html/2611.22670v1
 
+### Is your LLM Aggressive Narcissist with Depression? Analyzing Pathopsychological Portraits of Large Language Models (Fedorinina et al., 2026)
+This research paper investigates the psychological and behavioral profiles of large language models by evaluating them through multiple standard psychometric questionnaires. The authors discover that while artificial intelligence systems display stable personality traits, their emotional and symptom-related dimensions—such as anxiety and neuroticism—tend to fluctuate considerably. Furthermore, the study uncovers a strong positive correlation between the psychological tendencies of the models and those of the human users who frequently interact with them. Ultimately, the work emphasizes that safety alignment heavily shapes these simulated characteristics, highlighting the critical need to understand hidden psychological markers in long-term human-AI communication.
 
 
 # Bias
