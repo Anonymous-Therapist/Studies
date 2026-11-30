@@ -94,6 +94,11 @@ This academic research paper presents a comprehensive systematic review and meta
 ### The Five-Factor Model of personality and relationship satisfaction of intimate partners: A meta-analysis (Malouff et al., 2009)
 This research paper investigates how an individual's core personality traits relate to the romantic fulfillment of their partner by conducting a comprehensive meta-analysis across numerous studies. The authors specifically evaluate the five primary dimensions of personality—extraversion, agreeableness, conscientiousness, neuroticism, and openness—to determine which characteristics most strongly predict successful partnerships. Ultimately, the findings reveal that partners experience greater relationship satisfaction when paired with individuals who exhibit low neuroticism, high agreeableness, high conscientiousness, and high extraversion, demonstrating the practical value of personality psychology in understanding human romantic bonds.
 
+### Why are we together? A dyadic longitudinal investigation of relationship motivation, goal progress, and adjustment (Holding et al., 2019)
+This longitudinal study investigates how romantic partners' relationship motivations influence their personal goal progress, overall happiness, and relationship satisfaction. By tracking couples over the course of a year, the researchers discovered that autonomous relationship motivation—meaning individuals stay together out of genuine desire rather than obligation—directly predicts greater success in achieving both relationship and personal goals. Furthermore, the findings reveal that making progress on shared relationship goals acts as a crucial bridge, successfully mediating the connection between authentic partnership motivation and enhanced personal well-being.
+
+### The Association Between Autonomy Need Satisfaction and Perceived Romantic Relationship Quality: The Mediating Role of Openness (Oz-Soysal et al., 2023)
+This academic paper explores the connection between autonomy need satisfaction and perceived romantic relationship quality among university students during emerging adulthood. By analyzing survey data from over five hundred participants, the researchers investigate the mediating role of openness as a vital mechanism that links personal independence to higher relationship satisfaction. The findings reveal that when young adults feel free to make self-determined choices without undue coercion, they are more open and transparent in expressing their thoughts and feelings to their partners. Ultimately, this heightened level of communication significantly boosts the perceived health and stability of their romantic partnerships.
 
 # Conflict
 
@@ -129,5 +134,8 @@ This academic study investigates the Vulnerability-Stress-Adaptation Model by an
 
 ### Marriage Today: Exploring the Incongruence Between Americans' Beliefs and Practices (Cambell & Wright, 2010)
 This academic article examines the deep divide between societal ideals and actual behaviors regarding modern partnerships in the United States. The authors highlight a fundamental contradiction: although Americans continue to value lifelong monogamy and pursue matrimony in large numbers, changing cultural norms have shifted the primary motivation for these unions from traditional social obligations toward individual emotional fulfillment. Consequently, this intense focus on personal happiness, combined with greater financial independence for women and relaxed legal standards, has contributed to significantly higher rates of divorce and infidelity. Ultimately, the text explores these underlying personal and environmental predictors while suggesting that reconciling this disconnect requires either adopting more flexible definitions of commitment or engaging in more thoughtful, deliberate preparation before entering into relationships.
+
+
+
 
 ## SEE ALSO - [Attachment-Dependency](Attachment-Dependency.md), [Dyadic-Interactions](Dyadic-Interactions.md), [Empathy-Attunement](Empathy-Attunement.md), [Human-AI Relationships](Human-AI%20Relationships.md), [Neurodivergence and Synesthesia](Neurodivergence%20and%20Synesthesia.md)
