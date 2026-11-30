@@ -184,6 +184,10 @@ This qualitative research study investigates cultural and ethnic identity among 
 ### Positioning: The Discursive Production of Selves (Davies & Harre, 1990)
 The text introduces **positioning theory** as a dynamic framework for social psychology that replaces static concepts like formal roles with the fluid realities of **conversational interactions**. The authors argue that human behavior and selfhood are continuously shaped through **discursive practices** and unfolding narratives rather than pre-existing, abstract rules. By examining how speakers assign **subject positions** to themselves and others—often leading to unintended friction and differing interpretations—the paper demonstrates that words carry multiple meanings depending on the underlying story lines and **moral orders** invoked by the participants. Ultimately, the framework reveals how everyday conversations actively construct our social identities and relationships in real time.
 
+### Defining and Measuring Self-Concept Change (Gore & Gross, 2010)
+This academic review explores how individuals define and alter their self-concepts, emphasizing that a person's identity is a dynamic network of characteristics rather than a fixed trait. The authors examine individual and cultural differences, highlighting that factors like self-esteem, uncertainty orientation, and collectivistic versus individualistic backgrounds significantly influence a person's openness to identity shifts. Furthermore, the text addresses methodological challenges in psychological research, ultimately advocating for the use of intraclass correlation coefficients to accurately measure subtle, meaningful changes in identity over time.
+
+
 # Role-Play and Code Switching in Humans
 
 ### A critical hit: Dungeons and Dragons as a buff for autistic people (Atherton et al., 2025)
