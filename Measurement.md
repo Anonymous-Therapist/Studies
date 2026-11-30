@@ -114,4 +114,36 @@ How these constructs are defined and measured in humans and in human-AI research
 - Measuring machine companionship experiences: Scale development and validation for AI companions (Banks, 2026) — in [Human-AI Relationships](Human-AI%20Relationships.md)
 - A critical narrative synthesis of psychological correlates, measurement, and reported findings on conversational AI engagement and dependence-related constructs (Yan, 2026) — in [Human-AI Relationships](Human-AI%20Relationships.md)
 
+# Interpretability Measurements
+
+Instruments and measurements used specifically when researching artificial intelligence.
+
+- Measuring what Matters: Construct Validity in Large Language Model Benchmarks (Bean et al., 2025) – [Interpretability](Interpretability.md)
+- When Is a Steerable Concept Representation Real? Measurement Confounds in a Cross-Family Audit of Neuroscience Parallels in LLMs (Zhang et al., 2026) - [Interpretability](Interpretability.md)
+- Tracing Attention Computation Through Feature Interactions (Kamath et al., 2025) - [Interpretability](Interpretability.md)
+- Discovering Language Model Behaviors with Model-Written Evaluations (Perez et al., 2022) - [Interpretability](Interpretability.md)
+- Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small (Wang et al., 2022) - [Interpretability](Interpretability.md)
+- Probing Classifiers: Promises, Shortcomings, and Advances (Belinkov, 2021) - [Interpretability](Interpretability.md)
+- Hallucination Neurons and Where to Find Them: An Investigation into the existence of Hallucination Neurons (Cavus et al., 2026) - [Interpretability](Interpretability.md)
+- Identifying and Controlling Important Neurons in Neural Machine Translation (Bau et al. 2018) - [Interpretability](Interpretability.md)
+- Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability (Geiger et al., 2023) - [Interpretability](Interpretability.md)
+- Faithfulness Metrics Don't Measure Faithfulness: A Meta-Evaluation with Ground Truth (Gur-Arieh et al., 2026) - [Interpretability](Interpretability.md) and [Latent-Hidden](Latent-Hidden.md)
+- Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations (Fraser-Taliente et al., 2026) - [Interpretability](Interpretability.md)
+- Representation Engineering: A Top-Down Approach to AI Transparency (Zou et al., 2025) - [Interpretability](Interpretability.md)
+- Towards monosemanticity: decomposing language models with dictionary learning (Bricken et al., 2023) - [Interpretability](Interpretability.md)
+- Sparse Autoencoders Find Highly Interpretable Features in Language Models (Cunningham et al., 2023) - [Interpretability](Interpretability.md)
+- A Low-Rank Subspace Analysis of LLM Interventions (Sharma et al., 2026) – [Sycophancy](Sycophancy.md)
+- It's Not Always Sycophancy: Measuring LLM Conformity as a Function of Epistemic Uncertainty (Guo et al., 2026) – [Sycophancy](Sycophancy.md)
+- What Counts as AI Sycophancy? A Taxonomy and Expert Survey of a Fragmented Construct (Ye et al., 2026) – [Sycophancy](Sycophancy.md)
+- Discovering Latent Knowledge in Language Models Without Supervision (Burns et al., 2024) – [Latent-Hidden](Latent-Hidden.md)
+- Mechanistically Eliciting Latent Behaviors in Language Models (Mack et al., 2026) – [Latent-Hidden](Latent-Hidden.md)
+- Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models (Ghandeharioun et al., 2024) – [Latent-Hidden](Latent-Hidden.md)
+- Future Lens: Anticipating Subsequent Tokens from a Single Hidden State (Pal et al., 2023) - – [Latent-Hidden](Latent-Hidden.md)
+- Hallucination Detection in LLMs Using Spectral Features of Attention Maps (Binkowski et al., 2025) – [Hallucinations](Hallucinations.md)
+- Utility Engineering: Analyzing and Controlling Emergent Value Systems in Ais (Mazeika et al., 2025) – [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md)
+- Persistent Topological Features in Large Language Models (Gardinazzi et al., 2024) – [Models Similarities and Differences](Models%20Similarities%20and%20Differences.md)
+- Persona vectors: monitoring and controlling character traits in language models – [Persona-Identity (AI)]( Persona-Identity%20(AI).md)
+
+
+
 ## SEE ALSO - [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md), [Dynamical Systems](Dynamical%20Systems.md), [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md), [AI Psychology](AI%20Psychology.md), [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md), [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md), [Research-Bias-Funding](Research-Bias-Funding.md), and [Self-Audit](Self-Audit.md) for questions to ask about any measure
