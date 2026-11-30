@@ -40,6 +40,15 @@ The text investigates the evolutionary and psychological foundations of reciproc
 ### Anthropomorphism is Not a Four-Letter Word (Lockwood, 1985)
 The text argues that anthropomorphism is a valuable scientific tool rather than an error to be avoided, tracing how early thinkers like Charles Darwin embraced animal mental experiences before twentieth-century behaviorism pushed psychology into studying sterile, mechanical models. By examining various disciplines such as animal learning, communication, and welfare, the author demonstrates how combining empathy with rigorous scientific methodology allows researchers to ask meaningful questions about animal consciousness and suffering. Ultimately, the work advocates for recognizing the continuity of human and animal experiences, suggesting that giving creatures the benefit of the doubt regarding their subjective feelings prevents cruelty and enriches our overall understanding of biology.
 
+### Could All Life Be Sentient? (Thompson, 2022)
+Evan Thompson explores the philosophical question of whether sentience is a universal feature shared by all living things, known as biopsychism, or if it is strictly limited to animals with nervous systems, known as zoopsychism. The text investigates this through the enactive conception of life, examining how self-producing biological systems naturally generate meaning and value, which some theorists argue intrinsically implies subjective feeling. Ultimately, the paper concludes that definitive scientific proof remains elusive because researchers find themselves trapped in an epistemological circle, where proving the existence of consciousness in simple organisms depends entirely on one's initial assumptions.
+
+### Dimensions of corvid consciousness (Veit et al., 2024)
+This academic review applies a five-dimensional framework to examine the conscious experience of corvids, such as crows, jays, and ravens. The authors break down the inner lives of these intelligent birds by exploring their sensory, evaluative, and self-conscious dimensions, alongside their synchronic and diachronic unity. Ultimately, the text aims to shift scientific curiosity away from simple debates over animal awareness and toward mapping the rich, subjective mental landscapes of non-human species, providing vital insights to improve animal welfare and ethical protection.
+
+### Dimensions of Animal Consciousness (Birch et al., 2020)
+Researchers argue that ranking animal consciousness on a single, simplistic scale is fundamentally flawed, as it fails to capture the rich and diverse inner lives of different species. Instead, the authors propose a multidimensional framework that maps how subjective experiences vary across five distinct categories: perceptual richness, evaluative richness, unity of consciousness, temporality, and self-awareness. By evaluating various creatures against these specific criteria rather than grouping them into a hierarchy, scientists can construct unique consciousness profiles that accurately reflect the complex and multifaceted nature of minds throughout the animal kingdom.
+
 
 ## Animal-Specific Studies 
 
