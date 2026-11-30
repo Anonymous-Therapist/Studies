@@ -1,3 +1,4 @@
+# Understanding
 
 > **In this file:** Whether, and in what sense, language models understand: philosophy of meaning, mechanistic indicators of understanding, and comprehension tests. A mix of philosophy and AI experiments.
 
