@@ -114,7 +114,7 @@ How these constructs are defined and measured in humans and in human-AI research
 - Measuring machine companionship experiences: Scale development and validation for AI companions (Banks, 2026) — in [Human-AI Relationships](Human-AI%20Relationships.md)
 - A critical narrative synthesis of psychological correlates, measurement, and reported findings on conversational AI engagement and dependence-related constructs (Yan, 2026) — in [Human-AI Relationships](Human-AI%20Relationships.md)
 
-# Interpretability Measurements
+## Interpretability Measurements
 
 Instruments and measurements used specifically when researching artificial intelligence.
 
