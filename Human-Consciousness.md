@@ -184,6 +184,13 @@ Consciousness science has historically struggled with a proliferation of disconn
 
 The provided source serves as an academic taxonomy exploring the classic mind-body problem and the diverse explanations of consciousness. Through an exhaustive categorization, the text evaluates how phenomenal consciousness and inner subjective experiences relate to physical brain states. Its primary purpose is not to declare a single winner, but rather to systematically map out materialist, non-physicalist, and hybrid theories in order to understand what consciousness truly is and what its broader implications mean for human existence.
 
+### Grey Matter Interaction in isolation: 50 years of insights from split-brain research (Volz & Gazzaniga, 2017)
+Over the past half-century, split-brain research has revolutionized our understanding of the human mind by revealing how the cerebral hemispheres function when disconnected. Investigators demonstrate that severing the corpus callosum leads to functional independence, where each half of the brain perceives and reacts to the environment separately without direct neural communication. Despite this profound division, patients maintain a unified sense of personal identity through behavioral strategies like cross-cueing, alongside the remarkable interpretive storytelling of the left hemisphere interpreter. Ultimately, these neurological insights challenge traditional views of consciousness and provide a foundational framework for studying disconnection syndromes in modern neuroscience.
+
+### Are There Levels of Consciousness? (Bayne et al., 2016)
+This text critically examines the traditional assumption that overall mental states can be ranked along a simple, linear scale, arguing instead for a multidimensional framework of consciousness. The authors highlight that while clinicians frequently rely on a hierarchical model—ranging from deep coma to full wakefulness—this one-dimensional approach fails conceptually and masks the complex reality of different mental conditions. To resolve these inadequacies, the paper proposes analyzing global awareness through content-related dimensions, such as how sensory details are filtered, alongside functional dimensions involving cognitive and behavioral control. Ultimately, the authors contend that abandoning strict ranking systems in favor of mapping states within a multidimensional space is essential for advancing the scientific study of the mind.
+
+
 # Altered States
 
 ### Phenomenology, Structure, and Dynamic of Psychedelic States (Preller & Vollenweider, 2018)
