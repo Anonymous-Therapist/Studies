@@ -194,5 +194,12 @@ This study introduces a novel measurement framework to analyze how human concept
 ### The shelf life of LLM findings (Queen & Zou, 2026)
 This repository introduces a research project that investigates the shelf life of published AI discoveries by testing fifty prominent claims across twenty distinct language models over time. The authors, Owen Queen and James Zou from Stanford University, discovered that most scientific findings about artificial intelligence quickly degrade, with nearly four out of five tested assertions either weakening or entirely expiring within roughly fifteen months. To enable complete transparency and replication, the accompanying codebase provides standardized experimental pipelines, original prompt snapshots, and offline analysis tools that allow researchers to audit how specific model capabilities evolve. Ultimately, the project demonstrates that our collective understanding of generative artificial intelligence has an astonishingly brief expiration date as newer technology continuously reshapes baseline capabilities. Link: https://github.com/zou-group/llm-claims-shelf-life
 
+### MLPs are Hebbian Memories: A Simple Recipe for Fact-Storing Transformers (Garcia et al., 2026)
+Recent research reveals that Transformer multilayer perceptrons function as Hebbian memories, allowing researchers to design a closed-form fact-storing MLP construction that completely bypasses the need for traditional training methods like gradient descent. By treating stored information as a collection of key-value associations evaluated through a feature-space similarity kernel, this approach achieves an information-theoretically optimal storage rate that matches the capacity of standard machine learning models. Furthermore, this innovative method proves resilient enough to operate effectively inside Transformer blocks for factual recall, gracefully managing the minor noise introduced by attention mechanisms. Ultimately, this discovery provides a powerful mathematical framework that illuminates how large language models store facts while opening new pathways for efficient knowledge editing and retrieval without retraining.
+
+**Link: https://hazyresearch.stanford.edu/blog/2026-07-22-mlps-are-hebbians** 
+
+
+
 
 ## SEE ALSO - [Distributed Cognition](Distributed%20Cognition.md)
