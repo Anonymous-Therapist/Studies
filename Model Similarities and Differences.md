@@ -131,7 +131,7 @@ Different artificial intelligence models organize factual information using rema
 ### Plato’s Key (Cheng et al., 2026)
 Recent research demonstrates that differently trained language models share a common underlying geometry, allowing them to exchange internal data without retraining their core weights. By applying a simple rotation and global scale, researchers can successfully transfer factual information from one artificial intelligence system to another simply by swapping a single hidden state. Furthermore, this mathematical alignment reveals that some model failures stem from awkward internal representations rather than missing information, enabling an external model's adjusted key to safely unlock otherwise forgotten knowledge. Ultimately, these findings suggest that diverse neural networks function as different viewpoints of a unified spatial reality, opening exciting possibilities for cross-model communication and more efficient system designs.
 
-
+**Link: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key#conclusion** 
 
 
 ## SEE ALSO - [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md), [Measurement](Measurement.md), [Geometry-Manifolds](Geometry-Manifolds.md), and [Representations and Vectors](Representations%20and%20Vectors.md) 
