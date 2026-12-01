@@ -79,6 +79,9 @@ This academic study examines how the transition into emerging adulthood is affec
 
 This research paper investigates how mental models of interpersonal relationships operate through social-cognitive principles of memory and perception. The authors demonstrate that adult attachment styles are not rigid, permanent personality traits, but rather flexible internal working models shaped by an individual's accumulated life experiences. By conducting three distinct studies, the text reveals that most people actually possess multiple relational schemas corresponding to secure, avoidant, and anxious-ambivalent attachment styles. Furthermore, the study highlights how these mental frameworks are governed by availability and accessibility, showing that temporary factors like cognitive priming can actively influence how people perceive and evaluate potential romantic partners.
 
+### Dyadic Relationships from a Cross-Cultural Perspective: Parent-Child Relationships and Friendship (Rubin et al., 2011)
+The provided text examines how cultural norms and values profoundly shape children's interpersonal connections, specifically focusing on parent-child relationships and friendships. By analyzing dimensions like individualism versus collectivism and power distance, the authors demonstrate that standard Western psychological frameworks cannot be universally applied without considering local societal contexts. Furthermore, the selection highlights how attachment security and peer dynamics manifest differently across various global regions, emphasizing the necessity of viewing social behavior through a cross-cultural perspective.
+
 
 # Addiction Critiques 
 
