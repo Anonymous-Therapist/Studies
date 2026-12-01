@@ -211,7 +211,7 @@ This dissertation by A. Cassandra Golding investigates the complex dynamics of r
 
 
 
-> *Curator Note: The current Human-AI relationships file does not contain the extensive literature about harms in human/AI relationships. I do want to note however, that one of the authors of a recent paper titled "From Reliance to Overreliance: Taxonomizing and Detecting Relational Risks in AI Companionship" serves on the Expert Council on Well-Being and AI at OpenAI. The paper defined Emotional Dependence as: Relies on the AI for emotional support, comfort, relief, regulation, or relational closeness, including acknowledging emotional relief, maintaining it as a support resource, or expressing attachment to it.*
+> *Curator Note: The current Human-AI relationships file does not contain the extensive literature about harms in human/AI relationships. I do want to note however, that one of the authors of a recent paper titled "From Reliance to Overreliance: Taxonomizing and Detecting Relational Risks in AI Companionship" serves on the Expert Council on Well-Being and AI at OpenAI. (https://arxiv.org/html/2611.25734v1) The paper defined Emotional Dependence as: Relies on the AI for emotional support, comfort, relief, regulation, or relational closeness, including acknowledging emotional relief, maintaining it as a support resource, or expressing attachment to it.*
 
 
 ## SEE ALSO - [Dyadic-Interactions](Dyadic-Interactions.md), [Empathy-Attunement](Empathy-Attunement.md), [Human-AI Relationships](Human-AI%20Relationships.md), [Relationships-Intimacy (General)](Relationships-Intimacy%20%28General%29.md), [Research-Bias-Funding](Research-Bias-Funding.md), [Measurement](Measurement.md)
