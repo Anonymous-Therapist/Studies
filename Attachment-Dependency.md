@@ -2,6 +2,7 @@
 
 > **In this file:** Human attachment theory and how it is measured, followed by a section on addiction, dependency, and emotional reliance that includes critiques of those concepts and cross-cultural work. Mostly human research with a few studies on conversational AI. Useful for checking what "attachment" and "dependence" meant before they were applied to AI, as well as an introduction into the literature on behavioral addictions.
 
+## Attachment-Specific Studies
 
 ### Affect Regulation Styles in Avoidant and Anxious Attachment (Stevens, 2014)
 
@@ -83,7 +84,7 @@ This research paper investigates how mental models of interpersonal relationship
 The provided text examines how cultural norms and values profoundly shape children's interpersonal connections, specifically focusing on parent-child relationships and friendships. By analyzing dimensions like individualism versus collectivism and power distance, the authors demonstrate that standard Western psychological frameworks cannot be universally applied without considering local societal contexts. Furthermore, the selection highlights how attachment security and peer dynamics manifest differently across various global regions, emphasizing the necessity of viewing social behavior through a cross-cultural perspective.
 
 
-# Addiction Critiques 
+## Addiction Critiques 
 
 ### A conceptual and methodological critique of internet addiction research: Towards a model of compensatory internet use (Kardefelt-Winther, 2014)
 
@@ -132,7 +133,22 @@ The provided commentary argues that confusing addiction with physiologic depende
 ### Addiction: definition and implications (Goodman, 1990)
 Aviel Goodman’s commentary addresses the historical lack of a scientifically useful definition of addiction within mainstream psychiatry by proposing a formal, standardized set of diagnostic criteria. The author defines addiction as a process where a pleasurable or stress-relieving behavior becomes unmanageable, characterized by repeated powerlessness and continuation despite negative consequences. Furthermore, Goodman conceptualizes addiction as a synthesis of dependence and compulsion, combining positive and negative reinforcement mechanisms. Ultimately, this framework seeks to bridge the gap between traditional mental health systems and addictionology, offering a broader and more effective approach to understanding and treating addictive disorders.
 
-# Emotional Dependence, Emotional Reliance, and Affective Dependence
+### Does smartphone addiction exist? A critical evaluation of the validity of behavioural addiction symptoms in problematic smartphone use (Wegmann et al., 2026)
+The provided text offers a critical evaluation regarding whether excessive smartphone use can be classified as a distinct behavioural addiction. The authors analyze the current psychological and scientific literature to argue that defining the hardware device itself as an addictive substance is scientifically invalid, suggesting instead that the mobile phone merely acts as a delivery vehicle for engaging content like social media or gaming. Furthermore, the publication highlights that existing measurement tools heavily rely on subjective self-reporting, which often creates an over-pathologization of everyday life rather than identifying genuine clinical pathology. Ultimately, the paper concludes with recommendations for future research, urging scholars to implement standardized diagnostic criteria, comprehensive theoretical frameworks, and clinical evaluation methods to accurately determine the true nature of modern digital habits.
+
+### Ambulatory Assessment in the Context of Behavioral Addictions: A Systematic Review (Knorr et al., 2025)
+This text is a systematic review that evaluates ambulatory assessment studies examining behavioral addictions such as gambling, shopping, and excessive internet use in daily life. By analyzing 48 peer-reviewed papers using the I-PACE theoretical model, the researchers identified studies primarily focus on external triggers and cravings, which directly influence compulsive actions outside of traditional laboratory environments. Furthermore, the review highlights widespread methodological inconsistencies across existing literature and offers standardized study design recommendations to enhance the validity and comparability of future real-time addiction research. From the abstract, “While the relevance of triggers and craving in daily lives were highlighted, habit and inhibitory control were seldomly measured. Study comparability was limited due to heterogeneous research goals, study designs, and theoretical foundations. Systematic recommendations for future ambulatory assessments on addictive behaviors are proposed.”
+
+### Internet Addiction: A Systematic Review of Epidemiological Research for the Last Decade (Kuss et al., 2014)
+This academic paper reviews sixty-eight quantitative epidemiological studies published after the year 2000 to examine the prevalence, diagnostic approaches, and associated factors of Internet addiction across both adolescent and adult populations. The author highlights that the absence of a universal classification standard has led to widely varying diagnostic tools and heavily fluctuating prevalence rates globally. Furthermore, the literature reveals that compulsive online behavior is deeply intertwined with sociodemographic characteristics, specific internet usage patterns, and various psychosocial vulnerabilities. Ultimately, the review emphasizes the urgent need for nosological precision and standardized assessment tools in order to successfully translate scientific research into effective clinical practice.
+
+### Natural course of behavioral addictions: a 5-year longitudinal study (Thege et al., 2015)
+This research article investigates the natural course of behavioral addictions by examining six common excessive activities—including exercising, shopping, and video gaming—over a five-year period among thousands of Canadian adults. The primary purpose is to challenge the traditional view that these non-substance habits are chronic and progressively worsening conditions that always require formal treatment. Through detailed surveys and statistical modeling, the authors reveal that problematic over-involvement in these behaviors is largely episodic and transient rather than continuous, with symptom severity naturally decreasing over time for both men and women. Furthermore, the findings demonstrate that formal help-seeking is infrequent for most of these issues, implying that the vast majority of individuals experience spontaneous recovery without professional intervention. Ultimately, this study provides vital empirical data that helps clarify the true trajectory of behavioral addictions and questions their classification as lifelong psychiatric disorders.
+
+
+
+
+## Emotional Dependence, Emotional Reliance, and Affective Dependence
 
 > *Curator Note:* The following terms are now used interchangeably to describe concerns about human/AI relationships: Affective Dependence, Emotional Dependence, Psychological Dependence, Addiction, and Emotional Reliance. HCI literature warns of “promoting dependence” and cites prior authors as if emotional dependence in human/AI relationships is an established clinical phenomenon. However, these are not all the same clinical constructs, and are used interchangeably. This section of the file provides studies for the various clinical constructs being used in HCI literature.
 
