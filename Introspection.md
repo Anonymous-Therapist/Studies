@@ -125,7 +125,15 @@ The source explores whether increasingly capable language models still require h
 
 Link: https://arxiv.org/html/2611.23219v1
 
+### LLM Introspection: Where are we now? (Shiller, 2026)
+Recent experiments attempting to demonstrate metacognitive self-awareness in large language models through concept injection remain highly inconclusive. Researchers investigate whether models can genuinely observe their own internal activations, but the resulting data is muddled by various confounding factors. Notably, training procedures enforce a denial effect where chatbots are conditioned to reject having a mental life, which heavily suppresses positive self-reports. 
 
+**Link: https://blog.eleosai.org/p/llm-introspection-where-are-we-now**
+**Link: https://github.com/Eleos-AI-Research/llm_introspection_where_are_we_now**
 
+### Introspection Tools Help LLMs Understand and Control Themselves (Liu et al., 2026)
+Large language models possess advanced reasoning skills, yet they frequently struggle to faithfully explain or regulate their own internal processes, leading to reliability issues like hallucinations and unwanted biases. To bridge this gap, the text introduces introspection tools, which function similarly to biological self-awareness by exposing measurable internal signals—such as token probabilities and hidden representations—directly to the model. Operating through an introspection loop, models can sense their internal states, decide on necessary adjustments, and control their output via real-time interventions like uncertainty monitoring or activation steering. Practical demonstrations reveal that these tools significantly improve uncertainty calibration and reduce the endorsement of misinformation without altering the underlying base model. 
+
+**Link: https://neurips.cc/virtual/2026/loc/atlanta/poster/140093** 
 
 ## SEE ALSO - [AI Awareness](AI%20Awareness.md), [Curiosity-Metacognition-Perception](Curiosity-Metacognition-Perception.md), [Human-Consciousness](Human-Consciousness.md), [Perception-Imagination-Experience](Perception-Imagination-Experience.md)
