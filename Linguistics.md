@@ -7,9 +7,11 @@
 
 In this text, Holly P. Branigan and Martin J. Pickering challenge the traditional division of labor between linguists and psychologists by advocating for structural priming as a superior method for investigating linguistic representations. While linguistic theory has historically relied on acceptability judgments, the authors argue that these explicit intuitions are often confounded by processing difficulty and cannot be used with populations like young children. Instead, they propose that the implicit tendency of speakers to repeat grammatical patterns reveals a single, shallow level of syntax that is distinct from, yet interfaced with, semantic and phonological representations. By synthesizing evidence from diverse languages and developmental studies, the paper seeks to establish a psychologically motivated account of language that replaces static grammatical theories with a dynamic, evidence-based understanding of how the mind structures speech.
 
-### Can Language Models Learn Typologically Implausible Languages? (Xua et al., 2025)
+### Can Language Models Learn Typologically Implausible Languages? (Xu et al., 2025)
 
 This study investigates whether the architectural design of artificial language models (LMs) inherently favors the same typological universals found in human speech, specifically focusing on the concept of word order harmony. By training models on naturalistic yet "counterfactual" versions of English and Japanese, the researchers tested how efficiently LMs could acquire implausible languages that violate standard linguistic correlations, such as pairing prepositions with verb-final structures. The experiments revealed that while LMs are technically capable of learning these unnatural grammars, they do so with reduced efficiency and lower accuracy compared to typologically plausible languages. Ultimately, the authors argue that these findings suggest domain-general learning biases—rather than innate, language-specific hardware—may be sufficient to explain why certain linguistic patterns dominate across the globe.
+
+Link: https://doi.org/10.1162/TACL.a.640
 
 ### What Do Prosody and Text Convey? Characterizing How Meaningful Information is Distributed Across Multiple Channels (Yadavalli et al., 2025) 
 
@@ -28,6 +30,8 @@ This academic article explores the evolving and often contentious relationship b
 
 Researchers investigated how artificial intelligence understands lexical ambiguity by adopting a "developmental approach" to study the internal mechanisms of Transformer language models during their training process. By analyzing various sizes of the Pythia model suite, the authors identified specific attention heads that specialize in connecting ambiguous words to their clarifying context, such as linking the word "lamb" to the modifier "marinated." While larger models like the 410M parameter version developed robust, generalizable circuits for this task, the smaller 14M model relied on fragile mechanisms highly sensitive to word order and grammar. Through causal analysis, the study proved that "ablating" or deactivating these specific heads directly impaired the models' ability to distinguish between different word meanings. Ultimately, this work highlights how contextualization skills emerge at distinct milestones, providing a clearer map of how complex linguistic reasoning is built during a model's growth.
 
+Link: https://doi.org/10.1162/TACL.a.691
+
 ### From pre-representational cognition to language (Ikegami & Zlatev, 2007)
 
 In this chapter, Ikegami and Zlatev explore the evolutionary and conceptual transition from pre-representational cognition to the complex structures of language. The authors argue that while basic survival relies on dynamical categories—which emerge through direct physical interaction and active perception—true language requires a sophisticated "bifurcation" of the mind into perception and imagination. They introduce the concept of an internal meaning space, a cross-modal network that integrates various sensory inputs and serves as a vital bridge between simple motor skills and conscious mental representations. By examining Japanese mimetics and synaesthetic metaphors, the text illustrates how linguistic meaning remains "grounded" in bodily experience even as it reaches for higher levels of abstract, symbolic communication. Ultimately, the work posits that language is neither purely a mental program nor a simple reflex, but a multi-layered system rooted in the fundamental value systems of life.
@@ -40,7 +44,7 @@ This research introduces a novel information-theoretic framework designed to mea
 
 Sascha Lecours’ thesis, In Defense of the Systems Reply, serves as a philosophical rebuttal to John Searle’s famous Chinese room thought experiment. While Searle argues that computers merely manipulate symbols without genuine comprehension, Lecours defends the idea that understanding emerges from the total system rather than any individual component. The text systematically dismantles Searle’s objections, specifically addressing the memorization counter-argument and the perceived gap between syntax and semantics. Ultimately, Lecours advocates for a behaviorist standard, suggesting that a modified Turing Test remains the most valid measure for identifying a mind.
 
-### LANGUAGE, LANGUAGE DISTURBANCES, AND THE TEXTURE OF CONSCIOUSNESS (Schutz, 1950)
+### Language, Language Disturbances, and the Texture of Consciousness (Schutz, 1950)
 
 In this scholarly article, Alfred Schutz explores the profound intersection between neurological language disturbances and the philosophical structure of human thought. By examining the clinical research of Kurt Goldstein on brain injuries, Schutz highlights how the loss of abstract or categorial attitudes fundamentally alters an individual’s ability to use symbols and perceive typical patterns in the world. He elegantly synthesizes these medical findings with the theories of thinkers like Bergson, Cassirer, and Husserl, arguing that language is not merely a tool but a reflection of the tensions of consciousness and our attention to life. Ultimately, the text serves to demonstrate that understanding speech pathologies can reveal the hidden mechanisms of typification and relevance that allow healthy minds to navigate reality and social interaction.
 
@@ -52,11 +56,15 @@ This research explores the deep cognitive connection between language and music 
 
 This research article investigates the development of pragmatic prosody—the use of vocal features like pitch, duration, and intensity to convey social meaning—among children aged three to four. By utilizing the Audiovisual Pragmatic Test (APT), the study evaluates how preschoolers transition from mastering simple communication to managing complex vocal nuances that reflect their internal beliefs and emotions. A central theme of the work is the exploration of how these expressive speech skills relate to a child's Theory of Mind (ToM), or their ability to understand the mental states of others. The findings suggest that while young children can easily produce prosody for unbiased speech acts, such as basic questions, they struggle with biased speech acts that require encoding subtle disbelief or surprise. Ultimately, the paper argues that the acquisition of advanced vocal expression is driven by a sophisticated interaction between age-related development and social-cognitive maturation.
 
+Link: https://doi.org/10.3389/fpsyg.2021.662124
+
 ### Evidence from Formal Logical Reasoning Reveals that the Language of Thought is not Natural Language (Kean et al., 2026)
 
 This research investigates whether the human "language of thought" is truly built upon natural language or if logical reasoning operates through a separate cognitive system. By combining fMRI brain imaging of healthy adults with behavioral studies of patients suffering from severe aphasia, the authors demonstrate that the brain regions responsible for sentence processing are not required for inductive or deductive logic. While inductive reasoning appears to recruit the multiple demand system—a network associated with general problem-solving—deductive reasoning utilizes a distinct set of frontal and parietal areas entirely independent of linguistic structures. These findings suggest that human thought is modular, meaning our ability to calculate, reason, and infer relies on a non-linguistic representational format rather than the words and grammar we use to communicate.
 
-### STUDIES OF INTERFERENCE IN SERIAL VERBAL REACTIONS (Stroop, 1935)
+Link: https://doi.org/10.1101/2025.07.26.666979
+
+### Studies of Interference in Serial Verbal Reactions (Stroop, 1935)
 
 In this seminal 1935 paper, J. Ridley Stroop investigates the phenomenon of associative interference by measuring how conflicting stimuli affect the speed of human speech. His research demonstrates that while reading a color name is barely hindered by the ink color it is printed in, naming the ink color itself becomes significantly slower and more difficult when the physical text spells out a different color. Stroop concludes that this disparity exists because reading is a highly practiced, automatic habit, whereas naming colors is a less frequent activity that struggles to overcome the dominant impulse to read. Through series of experiments involving practice and repetition, the text explores how these ingrained verbal reactions can be modified over time, ultimately suggesting that our cognitive efficiency is a direct product of our environmental training and education.
 
@@ -76,9 +84,13 @@ This text investigates the historical and conceptual intersection of biology and
 
 This article explores the intersection of Western and Eastern semiotics by comparing Charles Sanders Peirce’s triad of signs with classical Indian semantic theory. Edwin Gerow investigates how Indian thinkers independently developed analogues to the icon and index through concepts like gauni and laksana, which distinguish between metaphors of similarity and those of consequential relation. The text's primary purpose is to identify an Indian counterpart to Peirce’s symbol, ultimately locating it in the theory of dhvani, or poetic suggestion. Gerow concludes that while Indian semiotics offers a sophisticated "thirdness," it is uniquely shaped by a view of language as a natural, impersonal power rather than a mere social convention.
 
+Link: https://www.jstor.org/stable/1398627
+
 ### Can a Large Language Model Replace Humans at Rating Lexical Semantic Relations Strength? (dos Santos & Leal, 2026)
 
 This research explores whether Large Language Models (LLMs) can successfully emulate human intuition when measuring the semantic strength of relationships between words. By testing various models from providers like OpenAI and Google against established human-annotated datasets, the authors demonstrate that LLM predictions correlate remarkably well with human judgments of similarity and relatedness. A critical component of the study involved using a new, unpublished dataset (PAP900) to prove that these models possess a genuine linguistic understanding rather than simply reciting memorized data from their training. Ultimately, the paper suggests that LLMs are now sophisticated enough to supplement or replace traditional algorithms and expensive human crowdsourcing in complex semantic evaluation tasks.
+
+Link: https://doi.org/10.1162/COLI.a.587
 
 ### Distributed Sensitivity to Syntax and Semantics throughout the Language Network (Shain et al., 2024) - (Also check the paper "The Semantic Hub Hypothesis" in [Representations and Vectors](Representations%20and%20Vectors.md)!)
 
@@ -100,13 +112,17 @@ This study investigates whether the human brain’s ability to accept surreal sc
 
 Using a categorical framework, this paper argues that large language models do not solve the symbol grounding problem but instead circumvent it by exploiting pre-grounded human content. The authors model the transformation of information into truth-evaluated propositions as a subcategory of relations, contrasting the human path of direct experience and interpretation with the artificial path of statistical pattern matching. They define soundness as an entailment relation where the AI’s output must be a subset of the human ground-truth; consequently, hallucinations are characterized as structural failures of this entailment rather than mere technical bugs. Ultimately, the study asserts that LLM competence is epistemically parasitic on human experience and social norms, serving as a sophisticated interface to accumulated knowledge without possessing any genuine understanding of the world. 
 
-### THE TEMPORAL STRUCTURE OF LANGUAGE PROCESSING IN THE HUMAN BRAIN CORRESPONDS TO THE LAYERED HIERARCHY OF DEEP LANGUAGE MODELS (Goldstein et al., 2023)
+### The Temporal Structure of Language Processing in the Human Brain Corresponds to the Layered Hierarchy of Deep Language Models (Goldstein et al., 2023)
 
 This research demonstrates that the internal architecture of deep language models (DLMs), such as GPT-2, serves as a functional map for how the human brain processes spoken narrative over time. By utilizing high-resolution electrocorticography (ECoG) data, the authors discovered a remarkable alignment between the layered hierarchy of neural network computations and the temporal sequence of activity in the brain's language centers. Specifically, the study reveals that the progression from early to late layers in a computer model corresponds to the chronological accumulation of linguistic information within high-order regions like Broca’s area. This suggests that the brain transforms speech through a series of nonlinear transformations similar to the mathematical operations used by artificial intelligence to derive meaning from context. Ultimately, these findings advocate for a new computational paradigm in neuroscience, proposing that the spatial layers of modern AI can successfully model the complex spatiotemporal dynamics of human communication.
+
+Link: https://doi.org/10.1038/s41467-025-65518-0
 
 ### Symbols and grounding in large language models (Pavlick, 2023)
 
 Ellie Pavlick’s article explores whether large language models (LLMs) can serve as plausible representations of human language understanding despite common skepticism from the scientific community. Rather than judging these models solely on their external performance, the author argues that researchers must investigate their underlying competence by analyzing the internal algorithms and representations they develop "under the hood." She specifically challenges the notion that LLMs are disqualified as cognitive models due to a perceived lack of symbolic structure and grounding, providing evidence that these systems can implicitly learn discrete concepts and map internal data to the physical world. Ultimately, the text posits that it is premature to dismiss LLMs as insights into the human mind, suggesting that the next decade of empirical study will likely reveal deeper connections between artificial and biological language processing.
+
+Link: https://doi.org/10.1098/rsta.2022.0041
 
 ### A polar coordinate system represents syntax in large language models (Diego-Simón et al., 2024)
 
@@ -120,9 +136,13 @@ This research examines whether the internal mechanisms of large language models 
 
 This text by J.H. Kwabena Nketia examines the integral relationship between music and language, specifically how the linguistic properties of speech shape the structural foundations of song. Drawing on the concept of prosodies, the author illustrates how the rhythmic pulses of syllables and the melodic contours of speech tones are directly mirrored in musical composition, particularly within African traditions. The study highlights the importance of phraseology, which involves the intentional arrangement of verbal and musical units to create a specific stylistic swing or aesthetic character. Ultimately, Nketia argues that song making is a unified creative process where text and tune are coterminous, ensuring that even spontaneous improvisations remain anchored to the underlying rhythmic and tonal patterns of the language.
 
+Link: https://www.jstor.org/stable/1519954
+
 ### Chapter Title: Latent linguistics: the conception of language in large language models. Book Title: Understanding Conversational AI Book Subtitle: Philosophy, Ethics, and Social Impact of Large Language Models (Poibeau, 2025)
 
 Thierry Poibeau’s work explores how modern large language models (LLMs) embody specific philosophical and linguistic theories, moving from their technical roots in distributional semantics to their resonance with structuralist thought. By analyzing LLMs as systems that generate meaning through internal relations among signs rather than direct real-world experience, the text highlights a fundamental tension between syntactic fluency and the lack of referential grounding. The author examines critical perspectives, such as the "stochastic parrot" hypothesis, which argue that these models mimic understanding without genuine comprehension or an ability to verify factual truth. Ultimately, the chapter investigates how emerging methods like multimodality and human feedback attempt to bridge this gap, suggesting that LLMs function within a pragmatic framework of language use even while remaining detached from physical reality.
+
+Link: https://www.jstor.org/stable/jj.37105684.5
 
 ### Late Transformer Layers Recode Syntax Canonically: Evidence from Greek Scrambling and Cross-Layer Generalisation (Zacharopoulos et al., 2026)
 

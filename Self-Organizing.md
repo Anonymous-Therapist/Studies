@@ -38,6 +38,8 @@ This research explores how complex adaptive systems can improve their ability to
 
 This research paper describes how attractor neural networks—systems that settle into stable patterns of activity—emerge naturally from the Free Energy Principle (FEP). By treating a complex system as a "deep particular partition" of nested, interacting components, the authors derive biologically plausible rules for how neurons learn and process information without needing a global controller. A central finding is that these networks favor approximately orthogonal representations, meaning they store memories as distinct, non-overlapping building blocks to maximize efficiency and reduce redundancy. This structural elegance allows the system to perform macro-scale Bayesian inference, effectively combining learned priors with noisy sensory data to recognize patterns or generalize to new situations. Furthermore, the model naturally handles sequential data through asymmetric connections and demonstrates a remarkable resistance to catastrophic forgetting by maintaining its internal structure through spontaneous activity.
 
+Link: https://doi.org/10.1016/j.neucom.2026.133472
+
 ### Symbiogenesis: from Barricelli’s Legacy to Collective Intelligence (Ashford et al., 2025)
 
 This paper explores the concept of symbiogenesis, which is defined as the formation of new, complex entities through the permanent union of previously independent individuals. The researchers revisit the 1954 experiments of Nils Aall Barricelli, who demonstrated that simple numerical organisms on a grid could spontaneously develop self-replicating structures and lifelike behaviors only when allowed to interact symbiotically. By replicating and expanding Barricelli's work into two-dimensional environments and DNA-inspired models, the authors show that these interactions—rather than just mutation and replication—are the essential catalyst for open-ended evolution. Ultimately, the text argues that integrating emergent symbiogenesis into modern computing could unlock new pathways for artificial life and the development of collective intelligence.
@@ -45,6 +47,8 @@ This paper explores the concept of symbiogenesis, which is defined as the format
 ### The Artificial Experimentalist: Discovery and Control of Self-Organizing Phenomena with Autotelic Reinforcement Learning (Cvjetko et al., 2026)
 
 The researchers introduce CARL, a computational framework designed to discover and control self-organizing patterns within complex systems like cellular automata. Unlike traditional methods that simply observe a simulation from the start, this system uses autotelic reinforcement learning to interactively "nudge" the environment through local perturbations to achieve diverse, self-generated goals. By imposing action costs, the agent is incentivized to find stable, self-sustaining configurations called solitons, effectively working with the system's natural physics rather than fighting against them. Ultimately, the study demonstrates that these agents can generalize to new rules and even act as a real-time interface for human users to guide complex emergent phenomena through unfamiliar environments.
+
+Link: https://hal.science/hal-05698778
 
 ### Computational Life: How Well-formed, Self-replicating Programs Emerge from Simple Interaction (Agüera y Arcas et al., 2024)
 
@@ -69,6 +73,8 @@ This research paper challenges the conventional wisdom of using fixed roles and 
 ### Remapping and navigation of an embedding space via error minimization: a fundamental organizational principle of cognition in natural and artificial systems (Hartl et al., 2026)
 
 This research proposes a substrate-independent framework for understanding intelligence as the navigation and remapping of embedding spaces. By moving beyond brain-centric definitions, the authors argue that both biological collectives (like cells and tissues) and artificial intelligence (like transformers and diffusion models) solve problems by organizing complex data into structured, internal landscapes. These systems use iterative error minimization to refine their positions within these spaces, allowing a cell to "navigate" toward a specific limb shape or an AI to "steer" toward a coherent sentence. Ultimately, the text defines cognition as a scale-free process of continual model refinement, where agents at every level of organization maintain stability while remaining flexible enough to adapt to novel contexts.
+
+Link: https://doi.org/10.1016/j.plrev.2026.06.009
 
 ### Embedded Universal Predictive Intelligence: a coherent framework for multi-agent learning (Meulemans et al., 2026)
 

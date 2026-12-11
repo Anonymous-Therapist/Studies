@@ -34,6 +34,8 @@ This cross-cultural psychological study investigates the relationship between se
 
 This biographical essay explores the intellectual legacy of Gregory Bateson, a polymath who sought to bridge the gap between biological systems and human thought. The author traces Bateson’s journey from his roots in natural history and anthropology to his development of a holistic philosophy that rejects linear, reductionist logic in favor of contextual relations. Central to the text is Bateson's concept of "the pattern which connects," a unifying framework suggesting that the structures of the mind and the processes of ecology share an underlying, metaphorical language of abduction. Ultimately, the article portrays Bateson as a visionary who aimed to heal the modern divide between nature and culture by expanding our understanding of how all living systems possess an inherent, "mind-like" way of knowing.
 
+Link: https://www.jstor.org/stable/26367983
+
 ### Social Identity as Social Glue: The Origins of Group Loyalty (Van Vugt & Hart, 2004)
 The provided source explores the social glue hypothesis of social identity, investigating how a person's psychological connection to a community influences their group loyalty when faced with tempting alternatives to leave. Through a series of experiments focusing on step-level social dilemmas, the authors demonstrate that individuals with strong group identification are significantly more likely to remain in the group and resist attractive exit options, thereby preserving overall group integrity and preventing collective collapse. Furthermore, the research evaluates various potential explanations for this phenomenon, ultimately concluding that high identifiers maintain their loyalty primarily due to extremely positive group perceptions rather than self-justification or external social norms.
 
@@ -52,6 +54,8 @@ Daniel Dennett argues that the human identity is not a physical part of the brai
 ### The Development of Self-Concept (Marshall, 1989)
 
 This scholarly article explores how young children form a global self-concept through the integration of self-esteem, perceived competence, and an internal locus of control. The author explains that children’s self-perceptions are initially unstable and tied to specific actions, but they eventually evolve into more complex, differentiated domains as they begin to compare themselves with peers. A central theme of the text is that caregiver responsiveness, authoritative parenting, and multidimensional classroom environments are essential for fostering a child's belief in their own value and agency. Ultimately, the source serves as a practical guide for educators to implement strategies—such as supporting autonomy, avoiding competition, and providing attainable challenges—to ensure children develop the confidence necessary for healthy psychological and academic growth.
+
+Link: https://www.jstor.org/stable/42726214
 
 ### Sameness and the self: philosophical and psychological considerations (Klein, 2014)
 
@@ -128,6 +132,8 @@ This research explores how the human brain processes thoughts about its own mind
 
 Richard Heersmink’s article argues that because human cognition is often distributed across external tools and social networks, our very sense of personal identity is likewise an environmentally extended construct. By combining the extended mind thesis with narrative theories of the self, the author suggests that technologies like lifelogging do not merely supplement our memories but can actually constitute our autobiographical history. This perspective shifts the definition of a person away from a purely biological organism toward a "soft self" that is physically and psychologically integrated with artifactual resources. Ultimately, the text highlights the normative and ethical necessity of protecting these external memory systems, as interfering with a person's technological scaffolds is equivalent to harming the individual’s mind and identity.
 
+Link: https://doi.org/10.1007/S11229-016-1102-4
+
 ### Personality Stability and Change: A Meta-Analysis of Longitudinal Studies (Bleidorn et al., 2022)
 
 This comprehensive meta-analysis synthesizes hundreds of longitudinal studies to investigate how personality traits evolve or remain stable throughout a person's life. The researchers emphasize that while individual differences in character are notably consistent, people generally undergo a maturation process that involves significant increases in emotional stability and agreeableness as they age. By examining both the relative standing of individuals and average population shifts, the study clarifies that personality is a dynamic system that tends to solidify during young adulthood but remains open to change. Ultimately, this work provides a precise roadmap of the lifespan development of the Big Five traits, highlighting how time, age, and maturity interact to shape who we become.
@@ -144,9 +150,13 @@ The foundational premise of this text is that cultures and selves operate in a c
 
 Mainstream psychology has historically neglected cultural influences by relying heavily on Western-centric models, a limitation that indigenous psychology seeks to correct by developing culture-inclusive theories. To bridge this gap, Kwang-Kuo Hwang introduces universal frameworks such as the Mandala Model of Self to map internal mental structures and the Face and Favor Model to explain interpersonal social dynamics. These models integrate intentional psychology with philosophical paradigms like critical realism, allowing researchers to analyze how deep-seated cultural traditions shape human agency and behavior. Ultimately, the text demonstrates that combining qualitative cultural analysis with empirical research provides a robust method for understanding diverse mentalities across the global community.
 
+Link: https://doi.org/10.1111/jtsb.12050
+
 ### The Traditional African Perception of a Person Some Implications for Bioethics (Tangwa, 2000)
 
 In his comparative analysis, Godfrey B. Tangwa contrasts the Western moral philosophy of personhood—which relies on strict, exclusionary criteria like rationality and self-consciousness to limit moral consideration—with a traditional African perspective that grants unconditional moral worth to all human beings regardless of their developmental stage or mental capacity. While Western ethics often segregates human populations and concentrates narrowly on the patient to justify practices like colonization or abortion, the eco-bio-communitarian worldview of traditional African societies views humanity as deeply interconnected with nature and emphasizes an egalitarian and inclusive morality. Ultimately, the author's purpose is to critique the profit-driven, economically determined nature of Western thought and suggest that modern societies could greatly benefit by combining Western technological efficiency with the reverential moral sensitivities found in traditional African cultures.
+
+Link: https://www.jstor.org/stable/3527887
 
 ### Culture and the Self: Implications for Cognition, Emotion, and Motivation (Markus & Kitayama, 1991)
 
@@ -164,7 +174,7 @@ This study explores how Black adolescent girls develop their identities while na
 
 This academic study explores identity shifting among racially and ethnically diverse college students in the United States, examining how and why these young adults modify their behaviors, language, and presentations. The researchers surveyed 764 minoritized young adults to investigate both outgroup shifting—modifying oneself to blend in with dominant White Americans—and ingroup shifting—adjusting to conform to the norms of one's own heritage group. Through qualitative analysis, the authors identified six distinct types of shifts (behavioral, linguistic, cognitive, physical, food, and affect) and two primary motivations (avoiding risks like discrimination and obtaining rewards like social acceptance). Ultimately, the text highlights that identity shifting is a complex coping mechanism driven by systemic inequality, revealing the constant psychological navigation required of individuals balancing multiple cultural worlds.
 
-### Multiple social identities: a cognitive consistency model on identity integration (Rotha et al., 2025)
+### Multiple social identities: a cognitive consistency model on identity integration (Roth et al., 2025)
 
 This academic text introduces the Multiple Identity Integration Model (MIIM), a framework that applies cognitive consistency principles to understand how people manage multiple social identities. The authors explain that while individuals often belong to various groups simultaneously, the degree to which these identities are successfully combined depends heavily on group compatibility. Through a series of empirical studies, the research demonstrates that when two ingroups are perceived as incompatible, individuals tend to disproportionately favor one identity over the other and exhibit greater intergroup bias. Ultimately, the purpose of this study is to provide a unified psychological explanation for how identity integration, group compatibility, and intergroup attitudes are deeply interconnected.
 
@@ -217,7 +227,7 @@ In this text, Timothy C. Clapper argues that the general education community sho
 
 This academic review examines the conceptual intersection and practical distinctions between educational role-play and role-playing games (RPG) within pedagogical settings. The authors argue that while both methods utilize role-taking and simulated environments to facilitate learning, they differ in their diegetic frameworks and the presence of formal game mechanics. A central theme is the potential for transformative learning, where students shift their worldviews through emotional involvement and immersion, occasionally experiencing bleed between their real-world identity and their fictional character. Ultimately, the text serves as a guide for educators to navigate these active learning tools, emphasizing the need for structured debriefing to manage the intense psychological experiences these activities can provoke.
 
-### CROSS-CULTURAL CODE-SWITCHING: THE PSYCHOLOGICAL CHALLENGES OF ADAPTING BEHAVIOR IN FOREIGN CULTURAL INTERACTIONS (Molinksy, 2007)
+### Cross-Cultural Code-Switching: The Psychological Challenges of Adapting Behavior in Foreign Cultural Interactions (Molinsky, 2007)
 
 Andrew Molinsky introduces the concept of cross-cultural code-switching, defined as the intentional alteration of one’s behavior to align with foreign norms during specific social encounters. While traditional research focuses on long-term adjustment, this text highlights the psychological toll and emotional labor required to navigate the performance and identity challenges of a single interaction. The author argues that individuals experience varying levels of stress based on norm complexity, personal values, and the degree of discrepancy between cultures, which can trigger emotions ranging from performance anxiety to a loss of authentic self. Ultimately, the source provides a theoretical framework to help organizations and individuals understand how emotional intelligence and cognitive flexibility combine to determine success in a globalized professional environment.
 

@@ -13,6 +13,8 @@ Abstract: This paper presents a representation system for maintaining interactin
 
 This research article investigates how different emotional states, characterized by the intersection of valence and arousal, influence a person's ability to focus their visual attention. By inducing specific moods like sadness, anxiety, and happiness, the authors discovered that sadness (low arousal, negative affect) actually improved performance on a rapid-target identification task, whereas anxiety (high arousal, negative affect) significantly hindered it. The study suggests that these emotional combinations impact the prioritization of information, potentially because certain moods prevent the mind from "overinvesting" resources in irrelevant distractions. Ultimately, the text argues that the control of attention is not just about being in a good or bad mood, but depends on the complex way specific feelings interact with our cognitive filters.
 
+Link: https://www.jstor.org/stable/40064925
+
 ### Affective Experience, Desire, and Reasons for Action (Smithies & Weiss)
 
 This paper investigates how affective experiences serve as the foundational source of our reasons for action. The authors utilize the thought experiment of Radioman—a person motivated to turn on radios without any accompanying feeling of attraction—to demonstrate that mere behavioral dispositions or functional states are insufficient to provide rational justification for behavior. Central to their thesis is the reflective access constraint, which posits that a person possesses a reason for action only if they can rationally recognize that reason through introspection. Because affective experiences possess phenomenal valence—a unique "feeling" of being positively or negatively oriented toward a goal—they provide the necessary phenomenal character to satisfy this constraint and ground the rationality of our desires. Consequently, the authors conclude that desires provide reasons only insofar as they are dispositions to produce these conscious, valenced feelings rather than being mere triggers for mechanical movement.
@@ -24,17 +26,25 @@ The reviewed source investigates the biological and environmental factors that d
 
 This article explores the hypothesis that attention is not a singular process but rather a collection of distinct neurobiological mechanisms that map to specific behavioral outcomes. By utilizing the framework of signal detection theory, researchers have been able to separate the effects of attention into two independent categories: sensitivity, which relates to the quality of stimulus encoding, and criterion, which reflects an observer's internal threshold for making a response. Recent neurophysiological evidence indicates that these components are managed by different brain structures, with area V4 primarily influencing sensitivity while the lateral prefrontal cortex and superior colliculus contribute to shifts in criterion. Ultimately, the text argues that defining attention through its specialized biological circuits and behavioral indices provides a more precise understanding than treating it as a broad, unitary concept.
 
+Link: https://doi.org/10.2307/26897080
+
 ### Emotional Valence and the Free-Energy Principle (Joffily & Coricelli, 2012)
 
 This paper introduces a mathematical framework for understanding emotions by integrating them into the free-energy principle, which views the brain as a system that minimizes surprise to maintain order. The authors define emotional valence as the rate of change in free-energy over time, where a decrease in surprise signals positive affect and an increase signals negative affect. By analyzing the second derivative of this change, the model provides a formal taxonomy for basic emotions such as hope, fear, happiness, and relief based on whether expectations are being met faster or slower than anticipated. Crucially, these emotional signals serve a meta-learning function, acting as a regulatory mechanism that adjusts the learning rate in response to environmental volatility. This approach elegantly bridges the gap between cognition and emotion, suggesting that our feelings are not merely byproduct experiences but essential tools for adapting to an unpredictable world.
+
+Link: https://doi.org/10.1371/journal.pcbi.1003094
 
 ### Metacognitions in Desire Thinking: A Preliminary Investigation  (Caselli et al., 2010)
 
 This study investigates desire thinking, a conscious mental process where individuals vividly imagine and rehearse the pleasure associated with a specific urge, such as drinking or gambling. By interviewing patients with various impulse disorders, the researchers discovered that people hold specific metacognitive beliefs—thoughts about their own thinking—that both encourage and punish this mental habit. While participants often use these fantasies as a strategy to regulate internal emotions, the process ultimately backfires by intensifying cravings and creating a sense of uncontrollability. The findings suggest that because these cognitive patterns are transdiagnostic, meaning they appear across different addictions, metacognitive therapy could be a powerful tool for helping patients regain executive control.
 
-### The Attention System of the Human Brain: 20 Years After (Peterson & Posner, 2012)
+Link: https://doi.org/10.1017/S1352465810000317
+
+### The Attention System of the Human Brain: 20 Years After (Petersen & Posner, 2012)
 
 This article provides a comprehensive update to a seminal neuroscientific framework, detailing how the human attention system is organized into distinct, specialized anatomical networks. The authors argue that attention is a separate organ system composed of three primary pillars: the alerting network for maintaining vigilance, the orienting network for prioritizing sensory information, and the executive network for managing goal-directed behavior and conflict resolution. By integrating twenty years of neuroimaging and genetic data, the text expands these categories into five refined circuits, including the frontoparietal and cingulo-opercular systems that independently regulate task control. Ultimately, the source demonstrates how these biological structures underpin individual differences in self-regulation and offer a roadmap for understanding both typical development and clinical pathologies.
+
+Link: https://doi.org/10.1146/annurev-neuro-062111-150525
 
 ### The Attention-Welfare Link (Saad & Bradley, 2026)
 
@@ -84,6 +94,8 @@ This research paper explores how large language models, specifically ChatGPT, po
 
 This paper introduces a principled computational framework for understanding emotional valence—the positive-negative spectrum of feelings—through the lens of deep active inference. The authors propose that humans and animals do not just experience emotions as passive reactions, but rather infer their affective states based on the fluctuating subjective fitness of their internal models. Specifically, the model tracks affective charge (AC), a signal that measures how well an agent’s actions are successfully achieving preferred outcomes and reducing uncertainty. By structuring this process within a deep temporal hierarchy, the researchers demonstrate how a biological system can maintain stable beliefs about its own well-being and use those beliefs to optimize confidence in future actions. Ultimately, this work offers a formal bridge between metacognition and affect, providing a mathematical tool to study how "good" and "bad" feelings emerge from the brain's attempt to navigate a complex world.
 
+Link: https://doi.org/10.1162/neco_a_01341
+
 ### Bodily precision': a predictive coding account of individual differences in interoceptive' accuracy (Ainley et al., 2016)
 
 This academic paper explores why some people are more sensitive to their internal bodily signals than others, using a framework called predictive coding. The authors propose that interoceptive accuracy—the ability to correctly perceive one's own heartbeat—is determined by the precision the brain assigns to internal sensations versus its own mental expectations. By applying the free energy principle, the text argues that high-accuracy individuals use attention to prioritize internal data, allowing them to update their internal models more effectively than those who rely on rigid, pre-existing beliefs. Ultimately, this model aims to unify scattered findings in neuroscience and psychology, offering new insights into how internal awareness influences emotional regulation, decision-making, and various clinical mental health disorders.
@@ -92,9 +104,13 @@ This academic paper explores why some people are more sensitive to their interna
 
 This scientific meta-analysis synthesizes nearly 100 neuroimaging studies to map the brain activity involved when humans witness others in pain, a phenomenon known as pain empathy. The researchers identified a core network primarily involving the anterior insula and anterior cingulate cortex, which serves as a universal foundation for sharing the emotional states of others regardless of the specific situation. Beyond this foundation, the study reveals how secondary networks are recruited depending on the visual cues available—such as whether one sees a pained facial expression or a physical injury—and the perspective the observer is instructed to take. By distinguishing between affective resonance (the gut-level feeling of another's pain) and cognitive empathy (the mental effort to understand another's viewpoint), the authors provide a sophisticated framework showing that empathy is not a single process, but a flexible system of interacting neural components shaped by how we focus our attention.
 
+Link: https://doi.org/10.1093/scan/nsz055
+
 ### Emotional words evoke region- and valence-specific patterns of concurrent neuromodulator release in human thalamus and cortex (Batten et al., 2025)
 
 This scientific study explores how the human brain processes the emotional meaning of language by measuring the real-time release of three key chemical messengers: dopamine, serotonin, and norepinephrine. Using advanced electrochemical sensors and machine learning during specialized brain surgeries, researchers tracked these neuromodulators in the thalamus and anterior cingulate cortex while patients evaluated positive, negative, and neutral words. The findings reveal that emotional processing is not a simple "one-transmitter-per-emotion" system, but rather involves region-specific and valence-dependent patterns, such as serotonin increasing for positive words in the thalamus. Furthermore, the study highlights a unique hemispheric lateralization in the cortex, where dopamine levels shifted differently in the left and right sides of the brain based on a word's emotional impact. Ultimately, this research demonstrates that the neurobiological signaling of word semantics is a complex, coordinated effort across multiple chemical systems and brain structures.
+
+Link: https://doi.org/10.1016/j.celrep.2024.115162
 
 ### Where arousal meets attention: a simultaneous fMRI and EEG recording study (Foucher et al., 2004)
 
@@ -107,7 +123,7 @@ This research paper introduces an autonomous virtual agent designed to navigate 
 
 This chapter investigates whether modern artificial intelligence can be said to possess desires, exploring how various philosophical theories of mind apply to technologies like reinforcement learning and large language models. By examining the functional roles of desire—such as its connection to reward learning, instrumental reasoning, and agency—the author identifies a minimal implementation problem, where simple systems might technically meet criteria for desire despite our intuition that they lack genuine mental life. The text further probes whether consciousness or specific normative qualities are necessary prerequisites for desire, weighing these theoretical questions against the practical concerns of AI welfare and AI safety. Ultimately, the author suggests that while attributing desires to AI remains controversial, doing so provides a valuable framework for understanding artificial agency and the ethical obligations we may owe to increasingly sophisticated machines
 
-### Desire emerges from excitement: A psychophysiological perpective on sexual motivation (Both et al., 2007)
+### Desire emerges from excitement: A psychophysiological perspective on sexual motivation (Both et al., 2007)
 
 This text challenges the traditional view that sexual desire is an internal drive like hunger, arguing instead that desire emerges from excitement triggered by external rewards. By moving away from the "drive model" toward incentive motivation, the authors suggest that sexual interest is an emotional response to attractive stimuli rather than a spontaneous biological need. Through psychophysiological research, they demonstrate that action tendencies and physical arousal actually precede the conscious experience of wanting. Central to this process is the role of dopamine, which facilitates the transition from emotional processing to physical readiness for action. Ultimately, the source concludes that desire is the awareness of a sexually excited body, meaning clinical issues with low libido often stem from a lack of engaging incentives rather than a broken internal instinct.
 
@@ -115,9 +131,13 @@ This text challenges the traditional view that sexual desire is an internal driv
 
 This academic paper introduces arousal-biased competition (ABC) theory, a framework designed to explain how emotional excitement or stress dictates what we notice and remember. The authors argue that arousal acts as an amplifier for the brain’s natural selection process, creating a "winner-take-more" effect where high-priority information—such as goal-relevant tasks or visually striking objects—becomes even more dominant while less important details are further suppressed. By examining mechanisms in the amygdala and frontoparietal attention networks, the text demonstrates how this intensified competition accounts for long-standing contradictions in psychology, such as why stress sometimes sharpens memory for specific details but other times causes retrograde amnesia for surrounding events. Ultimately, the source reconciles diverse findings by asserting that the priority of a stimulus during an experience determines whether arousal will ultimately enhance or impair its mental representation.
 
+Link: https://doi.org/10.1177/1745691611400234
+
 ### Emotional Arousal and Memory Binding: An Object-Based Framework (Mather, 2007)
 
 This academic article explores the object-based framework to reconcile why emotional arousal sometimes improves and other times damages our ability to link different elements of a memory. The author argues that within-object binding—the connection of internal features like color or location to a specific item—is generally strengthened because emotionally arousing objects instinctively capture focused attention. Conversely, this intense focus often results in arousal-impaired binding for relationships between separate items or background details, as the mind prioritizes the "emergency" stimulus over its surrounding context. Ultimately, the text suggests that while we may remember the central, provocative details of a crisis with high vividness and confidence, our memory for how those pieces fit into the broader environment is frequently fragmented or inaccurate.
+
+Link: https://www.jstor.org/stable/40212334
 
 ### Emotion strengthens high priority memory traces but weakens low priority memory traces (Sakaki et al., 2014)
 

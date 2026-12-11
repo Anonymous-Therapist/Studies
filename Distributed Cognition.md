@@ -1,38 +1,56 @@
+# Distributed Cognition
+
 > **In this file:** Cognition that is spread across bodies, groups, tools and environments: distributed and extended cognition theory, octopus arms, fungal networks, slime molds and collective intelligence, with a few language-model studies. Mostly biological and theoretical.
 
 ### Evaluating distributed cognition (Green, 2014)
 
 In this article, Adam Green proposes an extended credit theory of knowledge to better account for distributed cognition, where information processing is shared across vast social and scientific networks. Traditional epistemology often focuses on individual achievements, but Green argues that knowledge can be a team-like accomplishment where an individual’s success is grounded in the collective skills and expertise of a broader community. By modifying existing virtue epistemology, he explains how individuals can rightfully claim knowledge even when they are cognitively walled off from the complex web of external data that ensures their reliability. Ultimately, Green demonstrates that a credit-based approach is superior to simple process reliabilism because it requires that epistemic success be rooted in human ability and agency rather than mere accidental or manipulated consistency.
 
+Link: https://www.jstor.org/stable/24019886
+
 ### The Octopus: A Model for a Comparative Analysis of the Evolution of Learning and Memory Mechanisms (Hochner et al., 2006)
 
 This paper explores the evolutionary convergence between the octopus and vertebrates, specifically regarding how their brains manage complex learning and memory. Although these animals are biologically distant, the authors argue that the octopus has developed specialized neural structures—like the vertical lobe—that function similarly to the vertebrate hippocampus. Recent technological breakthroughs in neurophysiological recording have allowed researchers to discover that octopus brain circuits even exhibit long-term potentiation, a type of synaptic flexibility once thought unique to more advanced species. Ultimately, the text suggests that while the individual nerve cells in an octopus retain their primitive invertebrate characteristics, the overall network architecture has evolved toward a sophisticated design shared with vertebrates to meet the demands of an active, predatory lifestyle.
+
+Link: https://www.jstor.org/stable/4134567
 
 ### An Embodied View of Octopus Neurobiology (Hochner, 2012)
 
 The octopus serves as a primary example of embodied intelligence, a concept where sophisticated behavior emerges from the dynamic interplay between morphology, environment, and the nervous system rather than through a top-down hierarchy. Because their boneless bodies possess infinite degrees of freedom, octopuses have evolved a decentralized nervous system where two-thirds of their neurons reside in the arms to manage complex motor tasks locally. This unique organization bypasses the need for a central somatotopic representation of the body, instead using morphological computation and simplified motor programs to coordinate intricate movements like reaching and fetching. Ultimately, the text argues that the octopus's success as a predator is rooted in this distributed control architecture, suggesting that similar principles of self-organization and physical interaction are essential for understanding intelligence in both biological systems and autonomous robotics.
 
+Link: https://doi.org/10.1016/j.cub.2012.09.001
+
 ### Computation in the Learning System of Cephalopods (Young, 1991)
 
 This scientific paper by J.Z. Young explores how cephalopods, specifically octopuses, utilize distributed memory systems organized into specialized architectural matrices to process information. By examining the brain's physical structure, the author describes how visual and tactile signals are cross-referenced with sensations of pleasure or pain to drive behavioral decisions like attacking or retreating. A central theme is the redundancy and fault tolerance of these neural networks, which function similarly to the mammalian hippocampus by using recurrent circuits to reinforce learning. Ultimately, the text illustrates that cephalopod intelligence emerges not from a single command center, but from interconnected lobes that categorize environmental inputs through complex, parallel computation.
+
+Link: https://www.jstor.org/stable/1542389
 
 ### Convergent evolution of complex brains and high intelligence (Roth, 2015)
 
 Gerhard Roth explores the phenomenon of convergent evolution, arguing that sophisticated cognitive abilities and complex neural structures have emerged multiple times across unrelated species. The text establishes that high intelligence is not a linear progression toward humans, but rather a recurring adaptation linked to associative neuronal networks in diverse animals like honeybees, octopuses, and corvids. By examining various taxa, the author identifies that different environmental pressures—such as social complexity, spatial navigation, or foraging strategies—drive the development of these advanced brains. Ultimately, the paper seeks to demonstrate that while brain anatomy varies significantly between groups, the functional capacity for flexible problem-solving remains a universal hallmark of intelligence across the animal kingdom.
 
+Link: https://www.jstor.org/stable/24768481
+
 ### Cognitive glues are shared models of relative scarcities: the economics of collective intelligence (Levin & Lyons, 2026)
 
 This academic text proposes that the global economy functions as a collective intelligence, a complex system where independent human subagents are organized into a problem-solving whole. The authors introduce the concept of "cognitive glue"—the essential interaction policies that bind individual parts into an emergent agent—and identify the price system as the primary glue of the economy. By treating the economy as a model for basal cognition, the paper explains how the market solves enormous problems in allocation and production spaces that are too complex for any single human brain to manage. Central to this theory is the idea that prices act as a shared model of relative scarcities, allowing individuals to form mutually compatible plans through the mechanisms of stress sharing and credit assignment. Ultimately, the work bridges biology and economics to argue that any diverse intelligence, whether cellular or societal, relies on similar abstract templates to coordinate the goals of its autonomous components.
+
+Link: https://doi.org/10.1098/rsta.2024.0528
 
 ### Designing Information Technology to Support Distributed Cognition (Boland et al., 1994)
 
 The authors propose that organizational intelligence is a distributed cognition process where autonomous individuals use unique interpretative schemes to make sense of their environment. Unlike traditional information systems that treat managers as passive data processors, the paper argues for technology designed as a hermeneutic process of inquiry that allows users to externalize and share their mental models. To achieve this, the researchers outline six design principles—ownership, easy travel, multiplicity, indeterminacy, emergence, and mixed forms—which encourage managers to reflect on their own assumptions while engaging in a dialogue with the perspectives of others. By applying these principles through a software tool called Spider, the text demonstrates how cognitive mapping and layered representations can help complex organizations coordinate independent actions through mutual understanding rather than centralized control.
 
+Link: https://www.jstor.org/stable/2635141
+
 ### Distributed selves: personal identity and extended memory systems (Heersmink, 2017)
 
 In this scholarly article, Richard Heersmink argues that personal identity is an environmentally distributed construct rather than a quality confined solely to the biological brain. By merging the extended mind thesis with narrative theories of the self, the author suggests that external tools like lifelogging technologies can become constitutive parts of our autobiographical memory and, consequently, our very persona. He explores how digital archives and social interactions act as scaffolds for the diachronic self, providing essential continuity for individuals whose internal memory systems may be failing. Ultimately, the text posits that because our identities are increasingly woven into a relational web of social and artifactual structures, we must adopt a broader neuroethical framework that protects these external components as integral parts of the human person.
 
-### Functional and comparative assessements of the octopus learning and memory system (Hochner, 2010)
+Link: https://doi.org/10.1007/S11229-016-1102-4
+
+### Functional and comparative assessments of the octopus learning and memory system (Hochner, 2010)
 
 Binyamin Hochner’s review investigates the vertical lobe (VL) system of the octopus, positioning it as a sophisticated model for understanding how complex behaviors and memories are managed by neural circuits. By examining the anatomical organization of the octopus brain, the author reveals that despite their invertebrate origins, these animals possess a massive number of neurons and a "matrix-like" connectivity that mirrors the mammalian hippocampus. A central theme of the text is the presence of long-term potentiation (LTP), a vertebrate-like synaptic plasticity that serves as the cellular foundation for acquiring long-term memories in the octopus. The research also utilizes a comparative evolutionary approach, highlighting how different species, such as insects with their mushroom bodies, have arrived at similar convergent solutions for processing information through "sparse coding." Ultimately, the text demonstrates that the octopus uses its unique vertical lobe to regulate learning rates and bridge the gap between short-term and long-term memory storage.
 
@@ -44,13 +62,19 @@ In this interdisciplinary thesis, Jamie Taylor Chen explores the ethical implica
 
 This research article investigates the adaptability and motor control of the common octopus when its highly flexible arms are subject to a physical constraint. By requiring octopuses to reach and fetch through a narrow hole in a transparent box, the authors observed how the animals modified their stereotypical motor primitives, such as wave-like bend propagation and jointed fetching. The study reveals that octopuses possess a flexible motor system capable of instantaneous adjustment, though the animals appeared to switch between existing movement strategies rather than developing new ones through learning. Ultimately, the findings suggest that the octopus uses sensory feedback to gather environmental information, which is then integrated into a feed-forward control model to execute goal-directed actions in novel situations.
 
+Link: https://doi.org/10.1242/jeb.115915
+
 ### Brains and where else? Mapping theories of consciousness to unconventional embodiments (Rouleau & Levin, 2025)
 
 This article challenges the long-standing assumption that consciousness is exclusive to brains, proposing instead that "mindedness" can emerge in a vast array of unconventional embodiments. By examining current theories of consciousness (ToCs) through a functionalist lens, the authors argue that the mechanisms typically linked to neural activity—such as predictive modeling, integrated information, and goal-directedness—are actually present in diverse biological and synthetic substrates, including cells, tissues, and bioengineered chimeras. The text highlights how evolutionary biology and developmental bioelectricity reveal ancient, pre-neural roots for intelligence, suggesting that our focus on brains is a result of evolutionary "mind-blindness" rather than the specific requirements of existing scientific theories. Ultimately, the work advocates for a substrate-independent science of consciousness that recognizes the ethical and scientific importance of identifying minds navigating abstract problem spaces outside of human-centered scales.
 
+Link: https://doi.org/10.1098/rsta.2025.0082
+
 ### Cognition all the way down 2.0: neuroscience beyond neurons in the diverse intelligence era (Chis-Ciure & Levin, 2025)
 
 This paper presents a formal framework for understanding biological intelligence as a measurable degree of search efficiency within various problem spaces. By moving beyond brain-centered definitions, the authors argue that all living systems—from single cells to complex tissues—display "cognition" by using agentic policies to navigate high-dimensional landscapes of information and energy far more effectively than a random search. They introduce a mathematical metric, K, which quantifies how many orders of magnitude of effort an organism saves when solving problems like amoeboid chemotaxis or planarian regeneration. Ultimately, the text seeks to resolve the "cognition wars" by providing a substrate-agnostic lexicon that treats intelligence as a scale-free capacity to tame combinatorial explosions across the entire tree of life.
+
+Link: https://doi.org/10.1007/s11229-025-05319-6
 
 ### Mutualistic networks: moving closer to a predictive theory (Valdovinos, 2019)
 
@@ -59,6 +83,8 @@ This review synthesizes two decades of scientific progress to establish a predic
 ### Beyond Single-Mindedness: A Figure-Ground Reversal for the Cognitive Sciences (Dingemanse et al., 2023)
 
 This article advocates for a radical shift in the cognitive sciences, proposing a figure-ground reversal that moves the field away from its traditional focus on isolated individuals toward the study of interacting minds. The authors argue that human cognition is not merely an internal process but is fundamentally co-constituted by social interaction, which serves as the essential connective tissue for everything from reasoning to language. By synthesizing diverse "fringe" approaches—such as distributed cognition and social neuroscience—the text highlights how an interactive stance can redefine our understanding of neurodiversity, communication, and artificial intelligence. Ultimately, the paper serves as a call to action for a multidisciplinary realignment that treats situated engagement as the primary foundation for how minds are formed and function.
+
+Link: https://doi.org/10.1111/cogs.13230
 
 ### Mycelium as dynamic simplicial complexes: a topological framework for fungal computation (Schumann, 2026)
 

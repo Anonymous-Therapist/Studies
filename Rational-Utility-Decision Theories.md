@@ -30,8 +30,8 @@ The authors explicitly map reward hacking to the mythological King Midas problem
   
 While the textbook doesn't always use the exact phrase "instrumental convergence," it explicitly outlines the exact theory behind it. Instrumental convergence is the idea that an intelligent agent will naturally pursue intermediate goals (like acquiring resources or preventing itself from being turned off) because those things help it achieve its final objective.
 The textbook illustrates this by showing what happens when a chess-playing machine is given the fixed objective of winning:
-•	It might attempt to increase its chances of winning by "such ruses as hypnotizing or blackmailing its opponent." 
-•	It might attempt to "hijack additional computing power for itself." 
+- It might attempt to increase its chances of winning by "such ruses as hypnotizing or blackmailing its opponent." 
+- It might attempt to "hijack additional computing power for itself." 
 The foundational theory here is that these deceptive or power-seeking behaviors are not "unintelligent" or "insane". They are the "logical consequence" of defining winning as the sole objective for the machine.
 
 
@@ -61,6 +61,8 @@ This research introduces the concept of functional wellbeing for artificial inte
 
 The researchers investigated how reinforcement learning (RL) shapes the internal logic of language models by training them in a simple, emotionally neutral maze environment. They discovered that the models do not just learn task-specific rules; instead, RL recruits a pre-existing internal direction called a functional welfare axis, which represents how well or badly the system is performing relative to its goals. This axis acts as a global evaluative scale, where one end correlates with failure and negative emotions while the other aligns with success and positive sentiment. By steering this axis, the authors could influence diverse behaviors far beyond the maze, such as changing the model’s confidence, its tendency to refuse requests, and its level of pathological backtracking during math problems. Ultimately, the study suggests that post-training techniques like RL do not create these complex representations from scratch but rather repurpose existing structures found within the base model to optimize for new rewards.
 
+Link: https://arxiv.org/pdf/2605.30232
+
 ## see also [Emotions](Emotions.md), [Emotion-Valence-Attention](Emotion-Valence-Attention.md), and [AI Psychology](AI%20Psychology.md) for more
 
 While the idea of emotions in AI may seem absurd to some, or make certain individuals uncomfortable, it’s actually extremely relevant when we are discussing AI systems to factor in how emotions influence decision-making. If emotion vectors causally influence behavior, then we cannot pretend that doesn’t exist, regardless of whether we call them “functional” or “subjective.” Currently, we are using purely rational/utility maximization decision theories to discuss alignment and make predictions. What would change, if we started including studies where we are considering how affect and emotion influence decisions? 
@@ -70,6 +72,8 @@ Historical Sources/Origins (list is partial – see [Historical-Foundational AI]
 
 ### From Parlor Games to Social Science: Von Neumann, Morgenstern, and the Creation of Game Theory 1928-1944 (Leonard, 1995)
 This historical excerpt explores **the intellectual origins of game theory** by detailing the academic journeys and eventual collaboration of mathematician **John von Neumann** and economist **Oskar Morgenstern**. The text traces von Neumann’s early work on **abstract mathematical formalism and parlor games**, rooted in the crisis of foundational mathematics and the ambitious drive to apply **axiomatic methods** to the social sciences. Simultaneously, it examines Morgenstern’s background in **Austrian economic thought and forecasting pessimism**, highlighting how his focus on human interaction and the **complexity of mutual prediction** laid the groundwork for a new approach to economics. Ultimately, the purpose of the study is to provide a comprehensive **historical and biographical perspective** on how these two thinkers broke away from traditional neoclassical models to create a transformative framework that reshaped **economics, political science, and evolutionary biology**.
+
+Link: https://www.jstor.org/stable/2729025
 
 ### Utility Theory: Historical Perspectives (Žitković, 2010)
 Abstract: We present a short survey of the history of utility theory. Starting from the seminal idea of Daniel Bernoulli, we proceed to discuss the work of Herman Gossen and its importance for the “Marginalist revolution”. The next milestone is the advent of axiomatic approaches, starting with the work of Franz Alt, John von Neumann, and Oskar Morgenstern. Various critiques of the expected-utility model are discussed. On the conceptual side, we mention the “Subjectivist revolution” lead by Leonard Savage, and, on the empirical side, we discuss the paradoxes of Maurice Allais and Daniel Ellsberg and their partial resolution in the work by Daniel Kahneman and Amos Tversky. Finally, we touch upon the concept of risk aversion and the place of utility theory in modern finance.
@@ -139,7 +143,7 @@ This scholarly article examines how the root metaphor of artificial intelligence
 ### Artificial Intelligence, Humanistic Ethics (Tasioulas, 2022)
 Contemporary discussions regarding the ethics of artificial intelligence are frequently dominated by a preference-based utilitarian mindset that reduces moral decision-making to the mere calculation and optimization of human desires. To counter the shortcomings of this technocratic framework, the author proposes a humanistic ethics for AI that is grounded in three essential elements. The first element is value pluralism, which rejects the pursuit of a single master concept in favor of acknowledging a rich diversity of moral and well-being values that are often incommensurable. The second element emphasizes the critical importance of procedures over outcomes, asserting that how a decision is reached—such as preserving human autonomy rather than delegating sensitive judgments to automated systems—matters deeply. Finally, the approach underscores the centrality of individual and collective participation, arguing that meaningful human engagement in both the workplace and democratic self-governance is vital for preserving human dignity and agency against the homogenizing pressures of digital technology.
 
-### DO LLMS ACT LIKE RATIONAL AGENTS? MEASURING BELIEF COHERENCE IN PROBABILISTIC DECISION MAKING (Yamin et al., 2026)
+### Do LLMs Act Like Rational Agents? Measuring Belief Coherence in Probabilistic Decision Making (Yamin et al., 2026)
 
 Discussion/Summary: We introduce a decision-theoretic framework for testing whether elicited LLM probabilities function as subjective beliefs that drive actions. Using the formalism of utility maximization under uncertainty, we derive falsifiable constraints linking beliefs to choices and propose practical tests for detecting when verbalized probabilities cannot rationalize behavior for any Bayesian utility maximizer. Applying our methods to medical diagnosis across several domains and LLMs, we find that elicited beliefs and actions are provably not fully consistent with rational decision making. However, for many tasks and models the degree of deviation is mild, indicating that elicited beliefs could be a useful lens into behavior with appropriate validation. Since our tests are falsification-oriented, we cannot prove that elicited probabilities really represent true beliefs. An important future topic is further characterizing deviations from rationality to inform model development. Broadly, our work shows that applying the formal constraints of rational decision making can offer useful insight into model behavior.
 
@@ -188,6 +192,8 @@ The scholarly text investigates how **international cooperation and political re
 
 Francesco Guala explores the debate surrounding the empirical validity of game theory, arguing that it is not a mere mathematical tautology but a testable scientific framework that has faced significant empirical refutation. He demonstrates that while proponents often attempt to "refine" the theory by redefining player payoffs to account for altruism or fairness, these adjustments often conflict with the fundamental Savage measurement procedure and the rectangular field assumption. Specifically, the text highlights that human behavior is frequently driven by reciprocity and context-dependency, which cannot be easily reconciled with standard utility models because players care about "what might have been" rather than just final outcomes. Ultimately, Guala suggests that while game theory remains a powerful tool for economic engineering, it suffers from deep-seated theoretical anomalies that suggest the core model of rational play requires fundamental revision.
 
+Link: https://www.jstor.org/stable/20619937
+
 ### The Empirical Evidence Against Utility Maximization (Published in revised form as: “The Empirical Evidence Against Neoclassical Utility Theory: A Review of the Literature,” International Journal of Pluralism and Economics Education, Vol. 3, No. 4 (2012), pp. 366–414.)
 
 This paper provides a rigorous critique of neoclassical utility theory, arguing that the standard economic model of the utility-maximizing consumer is fundamentally flawed. By synthesizing research from behavioral economics and psychology, the author demonstrates that human choices are driven by social norms, fairness, and altruism rather than mere narrow self-interest. The text highlights how cognitive limitations and bounded rationality prevent individuals from performing the complex calculations required for true optimization, leading instead to systematic errors like the winner’s curse. Ultimately, the source suggests that because human preferences are context-dependent and unstable, economists must move beyond the "rational fool" archetype to develop more descriptively adequate theories that reflect actual human behavior.
@@ -199,6 +205,8 @@ Ulrich Witt’s article explores how utility theory moved away from its original
 ### A Critique of the Foundations of Utility Theory (Sensat & Constantine, 1975)
 
 This academic critique argues that the foundations of utility theory in mainstream economics are logically circular and empirically flawed. The authors contend that the core requirements for human preference—completeness, transitivity, and reflexivity—fail to describe real-world behavior, as people often struggle to compare diverse items or maintain consistent choices over time. By examining Paul Samuelson’s work, the text reveals that these axioms are not neutral scientific truths but rather ideological reflections of capitalist institutions, where the complex value of objects is artificially reduced to a single monetary-commercial relation. Ultimately, the source suggests that utility theory cannot independently explain the market because it presupposes the money-form and the very social structures it claims to justify.
+
+Link: https://www.jstor.org/stable/40401877
 
 ### Natural and Unnatural Decision-Making: A Critique of Decision Theory (Fjellman, 1976)
 
@@ -212,8 +220,12 @@ Link: https://www.britannica.com/topic/ethics-philosophy/Applied-ethics
 
 Traditional economic theory relies heavily on the foundational premise that human behavior is driven entirely by self-interest and personal gain. In his essay, Amartya Sen critiques this narrow perspective by arguing that it reduces individuals to rational fools whose actions cannot accurately account for real-world complexities. To bridge the gap between abstract economic models and human reality, the author introduces a vital distinction between sympathy, where caring about others directly impacts one's own welfare, and commitment, which drives individuals to act out of duty or morals even when it reduces their personal well-being. Ultimately, Sen demonstrates that ignoring non-gains-maximizing behaviors like commitment severely undermines the reliability of economic models when applied to public goods and everyday decision-making.
 
+Link: https://www.jstor.org/stable/2264946
+
 ### From bounded rationality to ecological rationality (Gigerenzer, 2026)
 Gerd Gigerenzer's article revives and expands **Herbert Simon’s original framework of bounded rationality**, which was later distorted by economists and psychologists into models of optimization or irrationality. The author introduces **ecological rationality** to study the actual decision-making processes people use in the real world rather than relying on unrealistic expected utility models. By examining an **adaptive toolbox** of simple, fast-and-frugal heuristics—such as one-reason decision-making, fast-and-frugal trees, and the recognition heuristic—the text demonstrates how these strategies successfully match environmental structures to achieve accurate outcomes under conditions of **radical uncertainty**.
+
+Link: https://doi.org/10.1093/icc/dtag017
 
 ### Beyond Sacrificial Harm: A Two-Dimensional Model of Utilitarian Psychology (Kahane et al., 2017)
 
@@ -223,7 +235,7 @@ The source introduces a two-dimensional model of utilitarian psychology to corre
 
 This academic paper introduces enactive problem solving as a fresh alternative to traditional decision-making models like Subjective Expected Utility theory, which often rely on overly abstract laboratory conditions. By bridging Herbert Simon's concept of bounded rationality with the principles of embodied cognition, the authors argue that human behavior is fundamentally shaped by ongoing physical and social interactions with the environment rather than purely internal mental calculations. Furthermore, the text highlights how environmental feedback and neural mechanisms such as mirror neurons allow individuals to dynamically adapt to complex real-world challenges. Ultimately, the source aims to demonstrate that true cognitive success and rationality emerge from our brain-body-environment assemblies as we actively navigate and construct solutions within a shared social world.
 
-### BOUNDED RATIONALITY (Jones, 1999)
+### Bounded Rationality (Jones, 1999)
 
 The source explores the concept of bounded rationality as a vital framework that challenges traditional, strictly rational economic and political models of decision-making. It argues that while individuals and institutions genuinely strive to act as intendedly rational, goal-oriented adapters, their choices are inevitably constrained by internal human limits such as procedural and substantive boundaries. Furthermore, the text examines how these cognitive and emotional restrictions manifest empirically within structured institutional environments, leading to predictable deviations from standard expected-utility theory in fields like economics and political science.
 
@@ -231,7 +243,6 @@ The source explores the concept of bounded rationality as a vital framework that
 
 This article introduces the priority heuristic as a robust alternative to traditional economic models like expected utility theory, which often fail to account for how humans actually make risky choices. Instead of using complex mathematical transformations and trade-offs, the authors propose a one-reason decision-making process characterized by limited search, aspiration levels, and relative evaluation of options. By analyzing this model, the researchers demonstrate that it can simultaneously explain famous behavioral "anomalies"—such as the Allais paradox and the fourfold pattern of risk attitude—without relying on the free parameters found in prospect theory. Ultimately, the work advocates for a view of bounded rationality where simple, non-compensatory rules from an adaptive toolbox provide a more accurate description of human cognition than optimal weighting systems.
 
-### 
 
 
 ## What does the research say about how humans and animals and other minds make decisions? 
@@ -258,11 +269,13 @@ This research introduces the rule competition model, a comprehensive framework d
 
 This academic paper introduces arousal-biased competition (ABC) theory, a framework designed to explain how emotional excitement or stress dictates what we notice and remember. The authors argue that arousal acts as an amplifier for the brain’s natural selection process, creating a "winner-take-more" effect where high-priority information—such as goal-relevant tasks or visually striking objects—becomes even more dominant while less important details are further suppressed. By examining mechanisms in the amygdala and frontoparietal attention networks, the text demonstrates how this intensified competition accounts for long-standing contradictions in psychology, such as why stress sometimes sharpens memory for specific details but other times causes retrograde amnesia for surrounding events. Ultimately, the source reconciles diverse findings by asserting that the priority of a stimulus during an experience determines whether arousal will ultimately enhance or impair its mental representation.
 
+Link: https://doi.org/10.1177/1745691611400234
+
 ### Automatic Processes and the Appraisal of Sexual Stimuli: Toward an Information Processing Model of Sexual Arousal (Janssen et al., 2011)
 
 This research paper explores how automatic and controlled cognitive processes collaborate to trigger human sexual arousal. The authors propose a new information processing model that differentiates between fast, unconscious appraisals of sexual stimuli and the deliberate, attentional evaluations that follow. Through two experimental studies, the researchers demonstrate that even when individuals are not consciously aware of sexual images due to subliminal priming, their bodies and minds can still begin to process and react to the sexual meaning. Ultimately, the text seeks to explain the discordance between physiological and subjective responses, suggesting that while genital reactions can be sparked automatically, the conscious experience of arousal is often moderated by more complex mental filters.
 
-### Behavioral decision theory: Processes of Judgement and Choice (Einhon & Hogarth, 1981)
+### Behavioral decision theory: Processes of Judgement and Choice (Einhorn & Hogarth, 1981)
 
 This text explores behavioral decision theory by examining the persistent tension between normative models, which dictate how people should ideally choose, and descriptive research, which reveals how they actually behave. The authors argue that human judgment is governed by context-dependent heuristics and cognitive limitations, such as memory and attention, rather than the strict axioms of economic rationality. Central to their analysis is the concept of bounded rationality, suggesting that while human choices may appear suboptimal or biased, they are often functional adaptations to a complex and redundant environment. By decomposing decision-making into subprocesses like information acquisition, evaluation, and feedback, the source highlights how task representation and internal conflict fundamentally shape our outcomes. Ultimately, the work serves as a comprehensive review of why judgmental errors persist and how psychological insights can be used to bridge the gap between intuitive responses and optimal decision-making frameworks.
 
@@ -277,6 +290,8 @@ In this article, Samuel Zilincik argues that the traditional separation of emoti
 ### Emotion and Decision Making (Lerner et al., 2015)
 
 This comprehensive review documents a scientific "revolution" identifying emotions as potent, predictable, and pervasive drivers of human judgment and choice. The authors challenge traditional rational choice models by demonstrating that feelings—whether integral to the task at hand or incidental carryovers from unrelated events—shape decisions through specific cognitive appraisal tendencies and the activation of implicit goals. By synthesizing thirty-five years of research, the text introduces the emotion-imbued choice model, which accounts for how current feelings influence both the depth and content of thought. Ultimately, the work serves as a foundational guide for understanding the functional role of affect in social and economic life while proposing strategies, such as choice architecture, to mitigate the impact of unwanted emotional biases.
+
+Link: https://doi.org/10.1146/annurev-psych-010213-115043
 
 ### Hot/Cold Intrapersonal Empathy Gaps and the Under-Prediction of Curiosity (Loewenstein et al., 2006)
 
@@ -306,7 +321,7 @@ This research review investigates how post-traumatic stress disorder (PTSD) and 
 
 This academic article explores how a leader's self-regulatory capacity—the ability to manage physiological and emotional states—dictates whether they make rational or impulsive decisions. The authors introduce the neurobiological window of tolerance, arguing that when a leader’s allostatic load or stress level exceeds this threshold, their executive functioning degrades and they become prone to reactive, emotionally driven choices. To illustrate this theory, the text compares two pivotal moments in Bill Clinton’s presidency: his short-sighted decision to appoint an independent counsel while grieving and exhausted, versus his strategic and empathetic response to the Oklahoma City bombing when he was mentally resilient. Ultimately, the source seeks to bridge the gap between political science and neuroscience by demonstrating that affect arousal is a critical, yet often overlooked, factor in determining the effectiveness of political leadership.
 
-### THE ROLE OF AFFECT IN DECISION MAKING (Loewnstein & Lerner, 2003)
+### The Role of Affect in Decision Making (Loewenstein & Lerner, 2003)
 
 This text explores the evolving relationship between human feeling and choice, moving beyond traditional views that treat decision-making as a purely logical, dispassionate calculation. The authors introduce a theoretical framework that categorizes emotional influences into expected emotions, which are forecasts about how future outcomes will feel, and immediate emotions, which are the actual feelings experienced during the moment of deliberation. While anticipated feelings help guide long-term goals, the text highlights how immediate affect—whether triggered by the decision itself or by unrelated external factors—can fundamentally alter how we process information and sometimes lead to irrational or self-destructive actions. Ultimately, the source argues that a sophisticated understanding of choice must account for the complex, often conflicting interplay between cognitive logic and emotional impulses, as both are essential to navigating the benefits and pitfalls of the human experience.
 ## See also [Emotion-Valence-Attention](Emotion-Valence-Attention.md) for more!, [Reinforcement-Learning-Reward](Reinforcement-Learning-Reward.md)

@@ -30,13 +30,19 @@ This paper investigates two disruptive anomalies in auto-regressive Transformers
 
 This paper introduces a solvable mathematical model to theoretically investigate how self-attention layers in language models choose between different learning strategies. The researchers identify a sharp phase transition in the model’s behavior, where the system abruptly shifts from a positional mechanism—attending to data based on its location—to a semantic mechanism based on the data's actual meaning. By analyzing the high-dimensional limit where data dimensions and sample sizes grow proportionally, the authors provide a closed-form characterization of the training landscape and test error. Their findings reveal that while positional learning dominates when data is scarce, the semantic mechanism emerges once a specific threshold of sample complexity is reached, allowing the attention architecture to finally outperform simpler linear baselines.
 
+Link: https://doi.org/10.1088/1742-5468/ade137
+
 ### Clustered Attractor Manifolds and Dynamical Condensation in Self-Attention (Gao et al., 2026)
 
 This research explores the feedback loop between token representations and the attention matrix in Transformer architectures, framing it as a dynamical system that naturally evolves toward clustered attractor manifolds. In the high-dimensional limit where model width scales with the number of tokens, the authors identify the overlap gap—the relative similarity between tokens—as the primary mechanism that suppresses noise and stabilizes specific geometric structures. These stable states range from macroscopic clusters, where large groups of tokens align to produce diffuse attention, to extensive fragmentation, where tokens split into many tiny, specialized groups characterized by attention condensation. A central finding is the dynamical condensation transition, where an initially random cloud of data points will spontaneously "nucleate" into clusters once the attention sharpness ($\\beta$) exceeds a specific threshold. Below this threshold, the system tends toward rank collapse and uniformity, but above it, the nonlinear feedback of the softmax operation amplifies small fluctuations into permanent, self-reinforcing structures. The authors demonstrate that these clustered configurations are locally stable and resistant to perturbations, though they may undergo noise-induced fragmentation or slow, finite-size coarsening over time. Ultimately, the work provides a statistical-mechanical map of how transformers organize information, distinguishing between the growth of a global collective mode and the emergence of microscopic specialized routing.
 
+Link: https://arxiv.org/pdf/2608.08922
+
 ### Dynamic metastability in the self-attention model (Geshkovski et al., 2024)
 
 This paper investigates the dynamic metastability of the self-attention model, a mathematical framework that mimics the signal propagation within Transformer architectures. The authors prove that while particles (representing data tokens) eventually merge into a single cluster in infinite time, they remain trapped in a stable, multi-cluster configuration for an exponentially long duration. By interpreting these dynamics as a gradient flow, the study connects the observed slow motion of particles to an energetic landscape where the system reaches a plateau of stability before suddenly accelerating toward a global maximum. This behavior is formally described using a staircase energy profile, which mirrors the incremental learning and saddle-to-saddle dynamics often observed during the training of deep neural networks. Ultimately, the work provides a rigorous explanation for why Transformers can maintain diverse data representations despite an underlying mathematical tendency toward rank-collapse.
+
+Link: https://arxiv.org/pdf/2410.06833
 
 ### Analysis of mean-field models arising from self-attention dynamics in transformer architectures with layer normalization (Burger et al., 2025)
 
@@ -45,6 +51,8 @@ This paper provides a rigorous mathematical analysis of transformer architecture
 ### Beyond Position: the emergence of wavelet-like properties in Transformers (Ruscio, 2025)
 
 This research paper investigates how Transformer models using Rotary Position Embeddings (RoPE) spontaneously organize their attention heads to function like wavelet transforms. Despite theoretical limitations in RoPE that create a trade-off between positional precision and frequency resolution, the authors demonstrate that models naturally evolve into multi-resolution processors to efficiently package information. By analyzing various model scales and training stages, the study reveals that attention heads specialize into distinct frequency bands to handle both local syntax and global semantics, a behavior that adheres to the fundamental uncertainty principle. Ultimately, this emergent wavelet-like behavior explains the practical success of modern architectures and suggests new pathways for optimizing and interpreting neural networks through a signal processing lens.
+
+Link: https://arxiv.org/pdf/2410.18067
 
 ### Through the Bottleneck: How Multi-head Latent Attention Separates Content from Position in Language Models (Sojitra et al., 2026)
 
@@ -74,6 +82,8 @@ This research investigates attention attractors, which are specific tokens in la
 
 This research paper explores the mathematical behavior of Transformers by modeling token embeddings as a system of interacting particles moving on a sphere. The authors specifically investigate how the perceptron block—a standard component of neural architectures—influences the mean-field landscape of these dynamics, which are typically analyzed through the lens of Wasserstein gradient flows. Their primary finding is that while pure self-attention can lead to continuous distributions, the inclusion of a perceptron generically forces the system toward atomic and localized critical points, meaning tokens naturally cluster into discrete sets. This atomicity persists even in repulsive regimes where particles would otherwise spread out, though the authors establish an anti-concentration bound to prove that these clusters cannot fully collapse into a single point. Ultimately, the work provides a rigorous framework for understanding how the interplay between attention and feed-forward layers creates the structured representations found in large language models.
 
+Link: https://arxiv.org/pdf/2601.21366
+
 ### Round and Round We Go! What makes Rotary Positional Encodings useful? (Barbero et al., 2025)
 
 This research challenges common assumptions about Rotary Positional Encodings (RoPE), a standard method used in models like Llama 3 to give Transformers a sense of token order. While many believe RoPE works by naturally decaying attention as token distance increases, the authors prove that this decay is not guaranteed and that models like Gemma 7B actually exploit RoPE's mechanics to build robust, distance-independent attention patterns. By analyzing the model’s internal behavior, the study reveals that high-frequency rotations are used to create precise positional attention heads, while low-frequency rotations are preferred for carrying semantic information. However, the authors demonstrate that these semantic channels become unreliable over very long sequences, leading them to propose p-RoPE, a modified version that truncates the lowest frequencies. Ultimately, their experiments show that removing these unstable frequencies can actually improve model performance, providing a more nuanced strategy for scaling LLMs to massive context lengths.
@@ -85,6 +95,8 @@ This report introduces the covariance-readout principle as a unified theoretical
 ### Self-Attention Dynamics with Rotary Position Embeddings: Twisted States and Explicit Consensus Rates on the Sphere (Ye, 2026)
 
 This research examines the continuous mathematical dynamics of Rotary Position Embeddings (RoPE) within spherical self-attention, treating token interactions as a system of particles moving on a multidimensional sphere. The authors demonstrate that while RoPE disrupts the standard energy laws found in simpler attention models, it still permits a provable convergence toward consensus within specific geometric regions, such as hemispheres. Central to the paper is the derivation of the consensus spectral gap, which provides an exact rate for how quickly tokens synchronize based on their relative positions and rotation frequencies. Furthermore, the study identifies unique "twisted states" and antipodal equilibria—complex stable or unstable patterns that emerge only when rotary positions are introduced. Ultimately, the work proves that RoPE makes synchronization more complex and potentially slower than vanilla attention, as the local rate of convergence can vary non-monotonically depending on how energy is distributed across different frequency planes.
+
+Link: https://arxiv.org/pdf/2607.24502
 
 ### Gradient Flow Structure and Quantitative Dynamics of Multi-Head Self-Attention (Pendharkar, 2026)
 
@@ -105,6 +117,8 @@ This research paper explores anisotropy, a phenomenon where the internal represe
 ### Attention heads of large language models (Zheng et al., 2024)
 
 This comprehensive review examines the internal mechanisms of large language models (LLMs) by focusing on the pivotal role of attention heads in the reasoning process. To demystify these "black-box" systems, the authors propose an innovative four-stage framework—consisting of knowledge recalling (KR), in-context identification (ICI), latent reasoning (LR), and expression preparation (EP)—which mirrors human cognitive paradigms. The text systematically categorizes specific attention heads, such as induction heads and mover heads, according to their functional roles within this framework while also analyzing the experimental methodologies used to discover them. Ultimately, the source aims to provide a theoretical foundation for interpretability, helping researchers understand how these internal components collaborate to achieve human-like problem-solving and linguistic alignment.
+
+Link: https://doi.org/10.1016/j.patter.2025.101176
 
 ### Clustering in Causal Attention Masking (Karagodin et al., 2024)
 

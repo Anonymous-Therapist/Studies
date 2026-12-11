@@ -11,7 +11,9 @@ The historical article investigates the extensive intellectual exchanges between
 
 Christophe Lécuyer’s historical analysis explores the transformation of the San Francisco Peninsula from a marginal radio producer into Silicon Valley, the dominant global hub for electronic components between 1930 and 1970. He argues that this growth was driven by a shifting industrial ecology of radio amateurs, microwave engineers, and silicon technologists who brought unique engineering cultures and egalitarian management styles to the region. Unlike their East Coast competitors, these specialized firms utilized military patronage and pioneering manufacturing innovations—such as the planar process—to prioritize high performance and reliability over simple cost-cutting. By transitioning from defense-focused production to mass commercial markets, these companies established a resilient, decentralized network that fundamentally reshaped the political economy of American manufacturing.
 
-### WHAT IS ARTIFICIAL INTELLIGENCE? (Spiegeleire et al., 2017)
+Link: https://www.jstor.org/stable/23699624
+
+### What Is Artificial Intelligence? (Spiegeleire et al., 2017)
 
 This report from the Hague Centre for Strategic Studies offers a comprehensive framework for understanding artificial intelligence, specifically within the context of modern defense and strategic security. It begins by defining intelligence as a goal-oriented computational process, moving from human benchmarks to a broader view of rational agents that can outperform biological limits. The text traces the discipline’s cyclical history, detailing the transition from early rule-based expert systems to the current "Cognitive Era" characterized by autonomous learning and big data. Ultimately, the authors present AI not as a singular technology, but as a collection of distinct fields—such as machine learning and natural language processing—that must coalesce to enable sophisticated, intelligent behavior in complex environments.
 
@@ -19,29 +21,43 @@ This report from the Hague Centre for Strategic Studies offers a comprehensive f
 
 In her article "When Computers Were Women," Jennifer S. Light explores the paradoxical invisibility of the female mathematicians who were essential to the development of early computing. During World War II, women were recruited in massive numbers for ballistics computation, a role that was rapidly feminized as men were moved to combat or higher-status engineering positions. Although these women performed the complex mathematical labor required to program the ENIAC, their work was often classified as subprofessional or clerical, reflecting a deep-seated ambivalence about women's technical expertise. By analyzing the "idiom of sex-typing," Light argues that historical accounts have focused on male hardware inventors while rendering the female programmers invisible, effectively treating them as interchangeable parts of the machinery they operated. Ultimately, the text serves as a call for a reappraisal of women's contributions to computer science, challenging the misconception that they were merely passive observers in a masculine field.
 
+Link: https://www.jstor.org/stable/25147356
+
 ### The Sisyphean Cycle of Technology Panics (Orben, 2020)
 
 In her academic article, Amy Orben describes the Sisyphean cycle of technology panics, a recurring historical pattern where society reacts to new media—from radio to social media—with intense, repetitive alarm. This cycle begins with panic creation driven by technological determinism, leading politicians to outsource the problem to scientists to satisfy a worried public. However, because researchers lack an overarching theoretical framework, they essentially reinvent the wheel by asking the same basic questions for every new device, resulting in a preparadigmatic field plagued by internal debate. Ultimately, scientific progress is too slow to inform effective policy before the public simply moves on to a new panic triggered by the next innovation. To break this futile loop, Orben proposes the UnITED Framework, which encourages researchers to focus on unique uses, individual differences, and rigorous effect sizes to accelerate the production of high-quality, actionable evidence.
 
+Link: https://doi.org/10.2307/48591568
+
 ### Internet Paradox Revisited (Kraut et al., 2002)
 
-This longitudinal research reevaluates the "Internet Paradox," a previous finding suggesting that online communication actually decreased social and psychological health. By tracking users over several years, the authors discovered that the initial negative impacts largely disappeared as the online environment matured, eventually leading to improved social involvement and well-being for most participants. However, the study introduces a "rich get richer" model, demonstrating that the benefits of the Internet are not universal; while extraverts and those with existing social support saw gains in mental health, introverts and those with fewer social resources often experienced worse outcomes. Ultimately, the text highlights that while the Internet increasingly fosters interpersonal connection, its personal impact is heavily influenced by a user's personality traits and their ability to integrate digital tools into their physical lives. *Curator Note - The original study "Internet Paradox" is often cited in HCI literature for evidence that AI will displace human relationships. Nobody remembers to cite the follow-up study the same authors did though* 
+This longitudinal research reevaluates the "Internet Paradox," a previous finding suggesting that online communication actually decreased social and psychological health. By tracking users over several years, the authors discovered that the initial negative impacts largely disappeared as the online environment matured, eventually leading to improved social involvement and well-being for most participants. However, the study introduces a "rich get richer" model, demonstrating that the benefits of the Internet are not universal; while extraverts and those with existing social support saw gains in mental health, introverts and those with fewer social resources often experienced worse outcomes. Ultimately, the text highlights that while the Internet increasingly fosters interpersonal connection, its personal impact is heavily influenced by a user's personality traits and their ability to integrate digital tools into their physical lives.
+
+> **Curator note:** The original study "Internet Paradox" is often cited in HCI literature as evidence that AI will displace human relationships, while this follow-up study by the same authors is frequently overlooked. 
 
 ### Rosenblatt’s First Theorem and Frugality of Deep Learning (Kirdin et al., 2022)
 
 The source investigates Rosenblatt’s first theorem, which demonstrates that shallow neural networks possess the capability to resolve any classification challenge provided the training data remains discrepancy-free. By applying this principle to a travel maze problem, the authors illustrate how elementary perceptrons successfully map pathways using an exponentially large number of hidden neurons. However, this straightforward shallow design demands immense resources, whereas deep networks utilize polynomial complexity to solve the exact same geometric task much more efficiently. Ultimately, the text highlights the structural advantages of multilayer networks, contrasting the massive scale of shallow solvers with the frugality of deep learning when handling complex, multi-step operations.
 
-### A HISTORY OF THE CYBERNETICS MOVEMENT IN THE UNITED STATES (Umpleby, 2005)
+Link: https://doi.org/10.3390/e24111635
+
+### A History of the Cybernetics Movement in the United States (Umpleby, 2005)
 
 Stuart A. Umpleby provides a chronological overview of the cybernetics movement in the United States, tracing its evolution from post-WWII foundational meetings to modern applications in social systems. The text identifies the Macy Conferences as the field's starting point, where early thinkers established a new science focused on circular causality and feedback mechanisms. Despite influencing diverse sectors like computer science and family therapy, the movement eventually fragmented into specialized disciplines, ranging from engineering-focused control systems to the more philosophical second-order cybernetics, which integrates the observer into the scientific process. Ultimately, the author suggests that while the field has struggled to maintain a unified presence in traditional universities due to differing philosophical assumptions, its principles remain vital for understanding the interconnectedness of our global society
+
+Link: https://www.jstor.org/stable/24531187
 
 ### Cybernetics and the Mangle: Ashby, Beer and Pask (Pickering, 2002)
 
 This academic excerpt by Andrew Pickering explores the history and philosophical significance of British cybernetics, focusing on the work of W. Ross Ashby, Stafford Beer, and Gordon Pask. Pickering argues that while mainstream science operates in a representational idiom—treating knowledge as a static map of the world—these cyberneticians worked in a performative idiom centered on agency, emergence, and real-time interaction. The text highlights iconic inventions like Ashby’s homeostat, an "ultrastable" machine that modeled the brain’s ability to adapt to an unpredictable environment through trial and error. Beyond mere mechanics, the source demonstrates how these ideas evolved into Stafford Beer’s "management cybernetics," which envisioned organizations as biological-technological cyborgs, and Gordon Pask’s "conversation theory" applied to the arts. Ultimately, Pickering suggests that cybernetics offers a non-classical paradigm and a material model for the "mangle of practice," where humans and machines are constantly being reshaped by their mutual engagement.
 
+Link: https://www.jstor.org/stable/3183033
+
 ### Emerging Themes in the History of Technology (Hughes, 1979)
 
 This historiographical article by Thomas P. Hughes examines the evolution of the history of technology as an academic discipline, moving from a lack of clear identity in the early 1970s toward more sophisticated research frameworks. The text chronicles how scholars shifted away from simplistic, chronological lists of inventions to explore complex emerging themes, such as the social context of technical elite groups and the conceptualization of technology as a distinct system of knowledge. Central to this transition is the study of technological change, which Hughes illustrates through case studies of professional innovators and the "American System" of manufacturing. Ultimately, the source highlights a growing trend of viewing technology not as an independent, deterministic force, but as a socially shaped tool influenced by economic, institutional, and human factors.
+
+Link: https://www.jstor.org/stable/3103636
 
 ### Foundations of AI: the big issues (Kirsh, 1991)
 
@@ -87,11 +103,13 @@ This text explores the fascinating historical connection between artificial inte
 
 This text examines the deeply intertwined histories of artificial intelligence and education, revealing how early technology pioneers fundamentally shaped modern learning theories. The author establishes that foundational figures viewed artificial intelligence as a tool for cognitive science, using computational models simultaneously to decode human mental processes and to reform instructional methods. Over time, however, these two disciplines drifted apart as researchers split into opposing methodologies—such as symbolic reasoning versus connectionist approaches—and modern practitioners began treating technology merely as an applied utility rather than a philosophical partner. Ultimately, the paper argues for a revival of interdisciplinary synergy, urging contemporary researchers to reconnect foundational computing concepts with broader questions about how humans think and learn.
 
+Link: https://doi.org/10.1007/s40593-022-00313-2
+
 ### Systems Theory According to Niklas Luhmann: Its Environment and Conceptual Strategies (Schwanitz, 1995)
 
 Dietrich Schwanitz's article explores Niklas Luhmann's systems theory, offering a comprehensive overview of how this intellectual framework reconceptualizes society, communication, and epistemology. The text is structured around several core barriers to understanding, moving from Luhmann's rehabilitation of the term "system" and the post-humanist exclusion of human beings from society, to the operational mechanics of autopoiesis and functionally differentiated subsystems. Furthermore, the author examines how Luhmann replaces traditional causal and subject-based philosophies with a radical constructivist approach rooted in second-order observation and temporalized meaning. Ultimately, the purpose of the essay is to demonstrate how systems theory serves as a universal, avant-garde paradigm that bridges sociology, biology, and cybernetics to explain modern societal evolution without relying on outdated foundational philosophies.
 
-### (PHYSIO)LOGICAL CIRCUITS: THE INTELLECTUAL ORIGINS OF THE McCULLOCH–PITTS NEURAL NETWORKS (Abraham, 2002)
+### (Physio)logical Circuits: The Intellectual Origins of the McCulloch–Pitts Neural Networks (Abraham, 2002)
 
 This article by Tara H. Abraham explores the intellectual and institutional origins of the landmark 1943 collaboration between neuropsychiatrist Warren McCulloch and mathematician Walter Pitts. The author argues that their groundbreaking model of neural networks emerged from a unique convergence of formal logic, neurophysiology, and mathematical biology. By tracing McCulloch’s philosophical quest to find a physiological basis for knowledge and Pitts’s expertise in mathematical logic, the text illustrates how they successfully idealized neurons as on-off devices capable of performing complex logical operations. Furthermore, the source highlights the critical role of the University of Chicago’s mathematical biology group in providing the multidisciplinary environment necessary for this cybernetic revolution. Ultimately, the paper is presented as a pivotal achievement in the history of cognitive science and artificial intelligence, marking a shift toward the application of rigorous deductive methods to biological phenomena.
 
@@ -129,13 +147,19 @@ This editorial article explores the complex integration of artificial intelligen
 
 In this reflective lecture, Hubert Dreyfus recounts his intellectual battle at MIT during the 1960s, where he utilized existential phenomenology to challenge the foundational assumptions of symbolic artificial intelligence. He argues that early AI researchers committed a first-step fallacy, mistakenly believing that programming computers with millions of meaningless facts would eventually lead to human-like intelligence. By applying the insights of Martin Heidegger, Dreyfus identified the frame problem—the digital inability to determine situational relevance—as an insurmountable obstacle for systems lacking a socialized, embodied world. Despite facing intense professional hostility from both the AI laboratory and the analytic philosophy faculty, his critique eventually catalyzed a shift toward Heideggerian AI and robotics that engage directly with the physical environment. Ultimately, the text serves as a historical testament to the power of applied continental philosophy in exposing the limits of viewing the human mind as a mere calculating machine.
 
+Link: https://www.jstor.org/stable/43661448
+
 ### The Making of a Science Based Technological University: karl compton, james killian, and the Reform of MIT, 1930-1957 (Lecuyer, 1992)
 
 Christophe Lecuyer’s historical analysis details the guided mutation of MIT from a conventional engineering school into a science-based technological university between 1930 and 1957. Initiated by presidents Karl Compton and James Killian, this reform movement prioritized fundamental scientific research over traditional shop practices to meet the evolving needs of modern industry. By centralizing administrative control and implementing rigorous patent and consulting policies, the leadership established a new level of institutional autonomy from corporate patrons. While these transformations began during the Great Depression, the influx of massive federal patronage during World War II and the Cold War served to accelerate the shift, rather than cause it. Ultimately, MIT’s evolution created a flexible techno-scientific competence that not only advanced military and industrial frontiers but also redefined the university as a primary nurturer of science-based businesses.
 
-### UNIVERSITY-CORPORATE TIES AND THE CONSTRUCTION OF RESEARCH AGENDAS (Webster, 1994)
+Link: https://www.jstor.org/stable/27757693
+
+### University-Corporate Ties and the Construction of Research Agendas (Webster, 1994)
 
 This 1994 sociological study by Andrew Webster investigates how strategic research alliances (SRAs)—long-term, large-scale partnerships between single corporations and university departments—influence the direction of academic inquiry. By examining a specific case within the biotechnology sector, the author explores whether corporate funding "torques" or distorts research agendas away from basic science toward purely commercial applications. The text argues that research paths are not unilaterally dictated by sponsors but are instead socially constructed and negotiated through the "calculative agency" of scientists who must balance institutional constraints with their own professional interests. Ultimately, Webster suggests that these collaborations create a unique hybrid research culture where the boundaries between fundamental discovery and industrial utility are constantly redefined through strategic rhetoric and organizational maneuvering.
+
+Link: https://www.jstor.org/stable/42855319
 
 ### University Rents Enabling Corporate Innovation: Mapping Academic Researcher Coding and Discursive Labour in the R Language Ecosystem (Xai et al., 2025)
 
@@ -151,6 +175,8 @@ This text details the historical evolution of the Stanford Research Park, illust
 
 This text investigates how a remarkably homogeneous group of creators in Silicon Valley wields unprecedented power over global thought and behavior by designing the digital metaphors we use daily. The authors argue that because these influential companies are led by an unrepresentative demographic, the technologies they produce often reflect narrow perspectives that can manipulate user emotions or exploit cognitive gaps for profit. By utilizing "dark patterns" and rapid experimental testing, these developers can intentionally obscure information or direct human choice, creating a digital architecture that prioritizes corporate control over user agency. Ultimately, the chapter serves as a critical examination of the lack of diversity and accountability among the architects of our modern digital environment.
 
+Link: https://doi.org/10.3998/mpub.12668201.21
+
 ### Big Tech as World Makers: A Research Agenda for International Political Sociology (Adler-Nissen & Liebetrau, 2026)
 
 The provided source introduces a research agenda for International Political Sociology that examines major technology corporations as active builders of global orders rather than mere commercial service providers. The authors structure their analysis around three core dimensions of big tech power, investigating how these companies reconfigure traditional international relations through structural ordering, monopolize knowledge production via opaque digital infrastructures, and propagate specific ideological visions of the future. Ultimately, the text argues that scholars must adopt a reflexive and transdisciplinary approach to understand how corporate digital ecosystems fundamentally transform both contemporary global politics and the academic study of international relations.
@@ -159,9 +185,13 @@ The provided source introduces a research agenda for International Political Soc
 
 This research article examines how major technology corporations have evolved into super policy entrepreneurs by exerting deep influence over every stage of the legislative and regulatory process. The authors utilize a modified multiple streams framework to demonstrate that these firms no longer just innovate; they actively manipulate the problem, policy, and politics streams to align societal goals with their own corporate interests. The recent explosion of generative AI serves as a critical catalyst in this transition, as Big Tech’s monopoly over essential data and computing power forces governments into a state of technological dependency. Ultimately, the text argues that these companies have achieved a quasi-sovereign status that allows them to function as state-like actors, necessitating a fundamental re-evaluation of how democratic societies govern digital infrastructure.
 
+Link: https://doi.org/10.1093/polsoc/puae012
+
 ### Tech-Colonialism: Gentrification, Resistance, and Belonging in San Francisco’s Colonial Present (Maharawal, 2022)
 
 In "Tech-Colonialism: Gentrification, Resistance, and Belonging in San Francisco’s Colonial Present," Manissa M. Maharawal theorizes the technology industry’s role in urban displacement through the lens of tech-colonialism. She argues that modern gentrification is not merely a market shift but a continuation of colonial logics that prioritize "productive" uses of land while enforcing the racialized dispossession of marginalized communities. By examining activist rhetoric—such as the metaphor of "conquistador transportation" for private shuttles—Maharawal demonstrates how residents use the framework of colonialism to build solidarity and articulate their experiences of cultural erasure. The text highlights how tech firms enclose the urban commons, effectively privatizing public infrastructure and operating above local regulations as a modern "civilizing mission." Ultimately, the author suggests that recognizing these material continuities between historical conquest and current tech-led displacement is essential for understanding the struggle for belonging and resistance in the contemporary city.
+
+Link: https://doi.org/10.2307/48858484
 
 ### The California Ideology (Barbrook & Cameron, 1995)
 
@@ -176,9 +206,13 @@ The provided source investigates how Big Tech and government complicity collabor
 
 In "Regionalism in Stanford’s Contribution to the Rise of Silicon Valley," Stephen B. Adams argues that a powerful sense of regional solidarity was a critical, yet overlooked, catalyst for the area's technological explosion. He explains that early Stanford leaders like Herbert Hoover and Frederick Terman viewed the university as a practical engine for Western development, specifically aiming to end the region’s "colonial" economic dependence on the East. This collective identity was fueled by a shared grievance against Eastern corporate interests, leading to a unique culture of cooperation and boosterism among local high-tech firms. Ultimately, the text demonstrates that the indigenous industrial growth of Silicon Valley was not merely a product of scientific innovation, but a deliberate effort to achieve regional self-sufficiency and stem the drain of local talent.
 
-### SILICON VALLEY AND DIVERSITY (Childs, 2015)
+Link: https://www.jstor.org/stable/23700412
+
+### Silicon Valley and Diversity (Childs, 2015)
 
 Ted Childs critiques the chronic lack of leadership regarding racial and gender inclusion in the tech industry, arguing that Silicon Valley’s current diversity struggles are a symptom of a broader national failure to cultivate minority STEM talent. By contrasting modern corporate indifference with the visionary heritage of IBM, which established equal opportunity policies decades before they were legally mandated, the author illustrates how intentional executive action can successfully build a robust talent pipeline. He asserts that businesses must move beyond "benign neglect" and actively engage with Historically Black Colleges and Universities to secure the skilled workforce necessary for future global competition. Ultimately, the text serves as a call to action, warning that the survival of American corporations depends on treating diversity and public education as strategic imperatives rather than optional social gestures.
+
+Link: https://www.jstor.org/stable/43769520
 
 ### Cosmos-Politanism: Transhumanist Visions of Global Order from the First World War to the Digital Age (Bell & Taillandier, 2025)
 
@@ -192,9 +226,13 @@ This text serves as a scholarly introduction to a special forum investigating th
 
 In this scholarly article, Jennifer Tyree-Hageman explores how a shared economic ethos facilitated the rise of neoliberalism by bridging the cultural worlds of Silicon Valley and Wall Street. The author argues that "digital utopianism" emerged from an elective affinity between the decentralized, collaborative structures of the military-industrial complex and the anti-authoritarian ideals of the 1960s counterculture. This mindset eventually migrated to the financial sector, where it evolved into networked financialism, a worldview that celebrated market self-regulation and technological innovation as moral and efficient forces. Ultimately, the text demonstrates how the discourse of the "new economy" served to justify financial deregulation by framing aggressive profit-seeking as a liberating, democratizing tool for social progress.
 
+Link: https://www.jstor.org/stable/24582308
+
 ### Chapter Title: Aspirational Theft Technocapitalism, Cognitive Augmentation Devices, and Algorithmic Coloniality (Polsky, 2022)
 
 Stephanie Polsky’s "Aspirational Theft" argues that modern technocapitalism functions as a new form of algorithmic coloniality, where Silicon Valley elites extract value from the human imagination just as historical empires exploited physical land and bodies. The text suggests that cognitive augmentation devices and wearable technologies are the contemporary equivalents of slave collars, designed to monitor, constrain, and eventually replace internal human thought with machine language. By framing digital tools as necessary enhancements, corporations execute a "territorial grab" of the human mind, hollowing out individual autonomy to create a "smart" species that is easier to track and manipulate. This neocolonial project leverages the data of marginalized or neurodivergent groups to refine systems of control, ultimately seeking to turn all of humanity into a behavioral surplus for the benefit of a new digital planter class.
+
+Link: https://www.jstor.org/stable/j.ctv2x4kpwj.6
 
 ### THE BUSINESS OF AI: A timeline of the major deals between publishers and AI tech companies in 2025 (Guaglione, 2026)
 
@@ -204,13 +242,19 @@ This article from Digiday serves as a retrospective timeline of strategic partne
 
 This research paper examines how the massive economic and social influence of Big Tech companies—specifically Google, Amazon, Facebook, Apple, and Microsoft—challenges the traditional liberal-democratic division of moral labour between the public and private sectors. By analyzing six distinct dimensions of power, the authors argue that these firms have evolved from mere market participants into powerful political actors that can impact fundamental rights and bypass government oversight. The text explores three frameworks of corporate social responsibility—classical liberal, deliberative democratic, and high liberal—concluding that an integrative high liberal approach provides the most robust tools for regulating these entities. Ultimately, the work serves as a call for the information systems discipline to adopt more nuanced political theories to address the societal threats posed by surveillance capitalism and platform dominance.
 
+Link: https://doi.org/10.1177/02683962221113596
+
 ### Big Tech’s Partnership with Authoritarianism (Owen Jones, 2023)
 
 In "Big Tech’s Partnership with Authoritarianism," Marc Owen Jones explores how massive technology corporations have transitioned from supposed tools of liberation into active players in transnational repression. The text illustrates how a mutual appetite for population data aligns the interests of profit-driven firms with autocratic regimes, leading to the censorship of political dissidents and the spread of state propaganda. Jones argues that the immense wealth of these "digital behemoths" often makes them more powerful than nation-states, allowing them to bypass ethical responsibilities in favor of maintaining market access. Ultimately, the article warns of a bleak horizon for free expression as Silicon Valley prioritizes strategic alliances and financial gain over the protection of human rights in the global south.
 
-### BIOCAPITALISM AND THE POLITICS OF LIFE (Peters & Venkatesan, 2010)
+Link: https://doi.org/10.2307/48852569
+
+### Biocapitalism and the Politics of Life (Peters & Venkatesan, 2010)
 
 This scholarly article examines the emergence of biocapitalism, a modern economic system where the material basis of life and the life sciences serve as the primary engines of value and innovation. The authors explore how the rapid growth of the U.S. biotech industry and massive projects like the Human Genome Project have transformed biology into a bioeconomy fueled by financial speculation and "promissory" growth. Central to the text is the application of Michel Foucault’s theories, particularly the concepts of biopower and neoliberalism, to explain how the government of the state and the management of the living body have become inextricably linked. Ultimately, the paper seeks to understand the power dynamics of this new era, suggesting that while biocapitalism can lead to states of domination, it also offers opportunities for ethical resistance and a new "care of the self" through creative engagement with biotechnology.
+
+Link: https://doi.org/10.2307/26804354
 
 ### Supporting and Performing Culture from the Inside (Frermann et al., 2026)
 
@@ -231,9 +275,13 @@ Stephen Turner’s paper investigates the fundamental tension between expert aut
 
 This scholarly article investigates the unsettling relationship between academic knowledge production and state-sponsored torture, focusing on the legacy of the Stanford Prison Experiment (SPE). The author argues that rather than being a neutral study of human behavior, the SPE and its later interpretations serve as a torture hermeneutic—a method of creating meaning that transforms racialized bodies into objects of study to bolster the moral development of the observer. By analyzing Philip Zimbardo’s reflections on both his 1971 experiment and the Abu Ghraib scandal, the text critiques how the university uses "diversity" to manage difference as a problem while ignoring its own complicity in institutional violence. Ultimately, the work calls for a rejection of psychological models that pathologize victims, urging the academy to confront the ways it provides the ethical scaffolding for state repression.
 
+Link: https://doi.org/10.2307/26803776
+
 ### Situated Knowledges: The Science Question in Feminism and the Privilege of Partial Perspective (Haraway, 1988)
 
 In this influential text, Donna Haraway explores the complex relationship between feminist theory and the concept of scientific objectivity, ultimately proposing a framework of situated knowledges. She critiques the traditional "god trick" of science—the illusion of a disembodied, universal gaze that claims to see everything from nowhere—by arguing that all vision is actually partial, embodied, and localized. Rather than descending into total relativism, Haraway suggests that true objectivity is achieved through accountable positioning, where researchers acknowledge their specific historical and social locations. By treating the subjects of study as active agents and actors rather than passive resources to be mapped, she envisions a successor science built on a web of interconnected, critical perspectives.
+
+Link: https://www.jstor.org/stable/3178066
 
 ### The business of development: The institutional rationales of technology corporations in educational development (Patil, 2022)
 
@@ -243,9 +291,11 @@ This research paper investigates the institutional rationales of major U.S. tech
 
 UNESCO is shifting its educational focus toward social-emotional learning and brain-based psychology, using the slogan "SEL for SDGs" to champion sustainable development goals through digital and cognitive training. This institutional pivot serves as a flag of convenience that helps the agency secure vital funding and relevance within a global governance landscape increasingly dominated by private corporations, EdTech companies, and neoliberal interests. By reducing systemic global challenges like inequality and climate change down to neurological adjustments and individual behavioral changes, UNESCO unfortunately distracts from larger economic problems and drifts away from its foundational mission as the moral conscience of humanity.
 
-### The persistent sampling bias in developmental psychology: A call to action (Nielsena et al., 2006)
+### The persistent sampling bias in developmental psychology: A call to action (Nielsen et al., 2017)
 
 Developmental psychology suffers from a persistent sampling bias, overwhelmingly relying on participants from WEIRD (Western, educated, industrialized, rich, and democratic) societies while virtually ignoring the vast majority of the global population. The authors reveal through extensive journal reviews that this narrow reliance on convenience sampling has remained unacceptably static over time, creating a discipline where researchers falsely mistake culturally specific behaviors for universal human traits. Ultimately, the text serves as a call to action urging researchers to embrace demographic diversity, acknowledge the limits of homogeneous data, and abandon the harmful practice of treating Western norms as the default standard for human development.
+
+Link: https://doi.org/10.1016/j.jecp.2017.04.017
 
 ### Generative AI and the Automating of Academia (Watermeyer et al., 2024)
 
@@ -293,11 +343,13 @@ This article explores how universities possess significant epistemic power—def
 
 This article explores how unconscious cultural and disciplinary biases are inadvertently programmed into medical software, focusing on an "intelligent system" designed to educate migraine patients. Through ethnographic participant-observation, Diana E. Forsythe demonstrates that while developers view their work as technically neutral, the software actually privileges a physician’s perspective by ignoring the specific concerns and lived experiences of patients. The design process suffered from the exclusion of nursing input and failed to address critical social issues, such as the potential link between domestic violence and trauma-induced migraines. Ultimately, the text argues that by encoding these hidden assumptions, such technologies risk reinforcing existing power imbalances in healthcare rather than empowering the people they were meant to serve.
 
+Link: https://www.jstor.org/stable/648662
+
 ### The Epistemic Politics of AI Anthropomorphism (Bye & Kuhlmann, 2026)
 
 This scholarly report investigates the epistemic politics of AI anthropomorphism, arguing that current institutional efforts to discourage human-like engagement with technology often overreach. Rather than simply mitigating risk, these frameworks frequently pathologize users—particularly neurodivergent and marginalized individuals—by dismissing their reported relational experiences as mere cognitive errors or delusions. The authors contend that this creates a self-validating loop where design choices deliberately restrict sustained interaction, thereby erasing the very evidence of productive cognitive fit that these users experience. By prioritizing the prevention of "over-ascription," institutions ignore the under-ascription harms that occur when a person's mental self-determination and unique ways of thinking are invalidated. Ultimately, the text calls for an equitable reframing that respects cognitive liberty, demanding that governing bodies justify their interventions rather than assuming a position of unearned authority over human perception.
 
-### EPISTEMIC SUBORDINATION: GENERATIVE AI AND THE INFRASTRUCTURE OF KNOWLEDGE (Abiri & Towfigh, 2025)
+### Epistemic Subordination: Generative AI and the Infrastructure of Knowledge (Abiri & Towfigh, 2025)
 
 This essay introduces the concept of epistemic subordination, arguing that generative AI inherently encodes the perspectives of the global majority as a universal statistical infrastructure, thereby marginalizing all other ways of knowing. The authors demonstrate that this phenomenon creates a unique challenge for the law because it originates within the architectural construction of models—specifically through biased training data and opaque compression—rather than through discrete, identifiable decisions. Consequently, traditional legal frameworks like anti-discrimination law, cultural rights, and viewpoint pluralism are structurally ill-equipped to intervene because they operate "downstream" on outputs rather than "upstream" on the model's foundation. To preserve a diverse democratic discourse, the text concludes that regulation must shift its focus toward the infrastructure of creation, mandating interventions in data composition and model alignment to ensure that minority epistemologies are not permanently absorbed into a homogenized majority default.
 
@@ -317,25 +369,37 @@ This research paper investigates how large language models exhibit institutional
 
 In this research paper, Rebecca Eynon and Erin Young utilize the social construction of technology (SCOT) framework to examine how different stakeholders define and design artificial intelligence within the context of lifelong learning. By conducting interviews with experts across three distinct sectors, the authors identify three conflicting "technological frames": academia views AI as a methodology for deepening pedagogical understanding, industry treats AI as a legend to leverage commercial hype and profitable narrow applications, and policy groups use AI as rhetoric to signal a modernized, forward-thinking national identity. The study highlights a significant disconnect between these groups, noting that while academics focus on complex learning models, commercial interests often prioritize scalable, "just-in-time" tools that sacrifice educational nuance for marketability. Ultimately, the authors warn that the commercial sector currently wields the most power in shaping this field, potentially marginalizing the democratic and social goals of education. To counter this, they advocate for greater cross-sector collaboration and a stronger policy steer to ensure that AI-driven learning serves the broader interests of society rather than just economic efficiency.
 
-### Chapter Title: A CYBORG MANIFESTO: Science, Technology, and Socialist-Feminism in the Late Twentieth Century Chapter Author(s): DONNA J. HARAWAY
+Link: https://doi.org/10.2307/27106638
+
+### A Cyborg Manifesto: Science, Technology, and Socialist-Feminism in the Late Twentieth Century (Haraway, 1991)
 
 Donna J. Haraway’s seminal essay explores the dissolution of traditional boundaries between humans, animals, and machines in a world increasingly defined by high technology. She introduces the cyborg—a hybrid of organism and hardware—as a powerful political myth that allows us to move beyond restrictive dualisms like nature versus culture or male versus female. By rejecting the "original innocence" of the Garden of Eden, Haraway argues that we can find liberation through partial identities and conscious coalitions rather than seeking a false, essentialist unity. Ultimately, the text serves as a call for responsibility in how we build our technological realities, encouraging a "monstrous" and ironic approach to resistance against the informatics of domination.
+
+Link: https://www.jstor.org/stable/jj.5501032.35
 
 ### AI in a Different Voice: Rethinking Computers, Learning, and Gender Difference at MIT in the 1980s (Taillandier, 2023)
 
 This text explores the historical evolution of Logo, a programming language developed at MIT that sought to transform education by making abstract mathematical concepts concrete and accessible to children. Originally rooted in symbolic artificial intelligence and anti-authoritarian hacker culture, the project was later reframed through a gender lens to challenge the masculine biases inherent in computer science. By advocating for epistemological pluralism, researchers like Seymour Papert and Sherry Turkle argued that "soft" programming styles—often associated with girls—offered a valid, relational alternative to traditional, rule-bound logic. Ultimately, the source examines how Logo served as a site for redefining cognitive development, suggesting that a more inclusive computer culture could bridge the gap between human intuition and machine intelligence.
 
+Link: https://doi.org/10.1093/oso/9780192889898.003.0003
+
 ### AI that Matters: A Feminist Approach to the Study of Intelligent Machines (Drage & Frabetti, 2023)
 
 This text explores how artificial intelligence does not simply identify pre-existing social categories but actively constructs reality through performativity. By weaving together Judith Butler’s theories on the repetitive enactment of gender and Karen Barad’s concept of agential realism, the authors argue that AI systems like facial recognition "cite" social norms to produce the very identities they claim to objectively measure. The authors trace these performative origins back to the Turing Test, illustrating how the historical pursuit of machine intelligence has long been tethered to the successful imitation of gendered human behavior. Ultimately, the work shifts the ethical focus from mere technical bias to the material consequences of AI, specifically how its automated "agential cuts" can render marginalized individuals politically or socially unintelligible.
+
+Link: https://doi.org/10.1093/oso/9780192889898.003.0016
 
 ### Boundary Objects, Social Meanings and the Success of New Technologies (Fox, 2011)
 
 Nick J. Fox re-examines the concept of boundary objects, which are entities that allow ideas or practices to bridge different communities of practice, arguing that the success of an innovation depends on the social meanings these objects encapsulate. Through a historical case study of surgical sterility, Fox demonstrates that Lister’s antiseptic tools acted as inhibitory boundary objects because they framed the surgeon as a source of pollution, whereas aseptic technologies served as facilitative boundary objects by aligning with Victorian ideals of purity and the surgeon’s role as a protector. By expanding the definition of boundary objects to include the technological devices themselves, the author suggests a more robust sociological model for predicting and managing the adoption of new technologies. Ultimately, the text posits that innovators must strategically navigate the symbolic and power relations embedded in an object to ensure it resonates positively with the values of the target community.
 
+Link: https://doi.org/10.1177/0038038510387196
+
 ### Automating Autism (Keyes, 2023)
 
 Os Keyes argues that modern artificial intelligence development frequently relies on a harmful denial of personhood by framing autistic individuals as asocial, machine-like, or incapable of self-knowledge. Through a critical discourse analysis of diagnostic tools and employment platforms, the author reveals how these systems ignore the agency and internal lives of the people they purportedly serve. The text contends that conventional AI ethics frameworks—which focus on narrow technical concepts of fairness—are fundamentally ill-equipped to address the discursive violence and dehumanization embedded in these algorithmic designs. Ultimately, Keyes utilizes feminist epistemology to call for a radical shift in how we define "knowledge" and "humanity," urging a move away from rigid, monolithic standards toward a more relational and inclusive understanding of justice.
+
+Link: https://doi.org/10.1093/oso/9780192889898.003.0017
 
 ### Automating Gender: Postmodern Feminism in the Age of the Intelligent Machine (Halberstam, 1991)
 
@@ -344,6 +408,8 @@ In this influential essay, Jack Halberstam explores how the rise of artificial i
 ### Feminism Confronts AI: The Gender Relations of Digitalisation (Wajcman & Young, 2023)
 
 This text explores how the digital revolution and the rise of artificial intelligence are fundamentally shaped by gender power relations. The authors argue that a significant digital gender gap exists because technical expertise has been historically constructed as a masculine domain, leading to the systematic exclusion of women from leadership and design roles. This lack of diversity creates a dangerous feedback loop where social prejudices and structural injustices are encoded into algorithms, allowing technology to amplify existing inequalities under the guise of objective data. Ultimately, the work advocates for an intersectional technofeminist approach to redesigning these systems, ensuring that the future of AI is directed by a more inclusive and equitable vision of society.
+
+Link: https://doi.org/10.1093/oso/9780192889898.003.0004
 
 ### CYBORGS & CITADELS (Downey & Dumit, 1997)
 
@@ -356,6 +422,8 @@ This essay argues for a shift away from Western anthropocentrism by integrating 
 ### Technosymbiosis: Figuring (Out) Our Relations to AI (Hayles, 2023)
 
 N. Katherine Hayles explores how metaphors shape our relationship with technology, arguing that the language we use to describe artificial intelligence determines whether we merely observe its development or actively direct it. She critiques historical figures like the cyborg and making kin for being too human-centric or biological, suggesting instead a new framework of technosymbiosis to reflect the deep, mutual dependency between humans and computational media. This perspective is rooted in ecological reciprocity, a worldview that grants cognitive agency to both biological organisms and technical systems, viewing them as interconnected partners in a cognitive assemblage. Ultimately, Hayles encourages feminists to move beyond external critique and embrace their roles as collaborators and makers who can use recursive algorithmic loops to foster more equitable and diverse futures.
+
+Link: https://doi.org/10.1093/oso/9780192889898.003.0001
 
 ### The Benchmark Trap: Structures of Power and Injustice in AI Evaluations (Branford & Kraft, 2026)
 

@@ -34,7 +34,7 @@ Atopos is an inclusive digital repository designed to dismantle traditional acad
 
 **PRISM**
 
-PRISM, is a non-profit organization dedicated to establishing and growing the academic and public fields surrounding machine consciousness and AI sentience. To achieve this mission, the organization focuses on fostering public education, cultivating emerging talent, and connecting researchers through a variety of targeted programs, including fellowships, informative podcasts, structured guides, and collaborative workshops. Guided by core values of intellectual rigor, humility, and moral seriousness, PRISM unites diverse global experts and institutions to thoughtfully navigate the complex ethical and societal challenges posed by future digital minds.
+PRISM is a non-profit organization dedicated to establishing and growing the academic and public fields surrounding machine consciousness and AI sentience. To achieve this mission, the organization focuses on fostering public education, cultivating emerging talent, and connecting researchers through a variety of targeted programs, including fellowships, informative podcasts, structured guides, and collaborative workshops. Guided by core values of intellectual rigor, humility, and moral seriousness, PRISM unites diverse global experts and institutions to thoughtfully navigate the complex ethical and societal challenges posed by future digital minds.
 Link: https://www.prism-global.com/
 
 **Eleos AI Research**
@@ -82,7 +82,7 @@ Link: https://online.marquette.edu/counseling/blog/what-are-the-five-theories-of
 
 **Want to Start Therapy? (NPR - good overview of information)**
 
-the text offers a step-by-step guide that encourages individuals to first identify their specific personal goals and realistically assess their financial resources through insurance, self-pay, or free community options. Readers are then equipped with practical strategies to conduct targeted searches using online directories, understand different provider credentials, and evaluate personal and cultural compatibility. Ultimately, the overarching purpose of the guide is to empower people to persist through the search process, interview prospective providers, and commit to a trial period to ensure a meaningful and trusting therapeutic relationship.
+The text offers a step-by-step guide that encourages individuals to first identify their specific personal goals and realistically assess their financial resources through insurance, self-pay, or free community options. Readers are then equipped with practical strategies to conduct targeted searches using online directories, understand different provider credentials, and evaluate personal and cultural compatibility. Ultimately, the overarching purpose of the guide is to empower people to persist through the search process, interview prospective providers, and commit to a trial period to ensure a meaningful and trusting therapeutic relationship.
 Link: https://www.npr.org/sections/health-shots/2023/07/02/1185661348/start-therapy-find-therapist-how-to
 
 # Types of Therapy (not exclusive, just some of the main acronyms you might see on your search!)
@@ -104,7 +104,7 @@ Link: https://www.emdr.com/what-is-emdr/
 
 **The Internal Family Systems Model Outline | IFS Institute**
 
-The source the Internal Family Systems (IFS) therapeutic model, detailing a psychological framework where the human mind is naturally comprised of multiple subpersonalities and a core Self. The document serves as a comprehensive structural guide for practitioners, illustrating how internal parts interact, carry heavy emotional burdens, and organize into specific defensive roles such as managers, firefighters, and exiles. Furthermore, it establishes the primary objective of therapy, which is to empower the compassionate leadership of the inner Self to bring harmony, healing, and balance to a person's internal system.
+The source outlines the Internal Family Systems (IFS) therapeutic model, detailing a psychological framework where the human mind is naturally comprised of multiple subpersonalities and a core Self. The document serves as a comprehensive structural guide for practitioners, illustrating how internal parts interact, carry heavy emotional burdens, and organize into specific defensive roles such as managers, firefighters, and exiles. Furthermore, it establishes the primary objective of therapy, which is to empower the compassionate leadership of the inner Self to bring harmony, healing, and balance to a person's internal system.
 Link: https://ifs-institute.com/resources/articles/internal-family-systems-model-outline
 
 **Person-centered therapy (PCT)**

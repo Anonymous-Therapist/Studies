@@ -3,7 +3,7 @@
 > **In this file:** Why language models produce false or unsupported output: internal mechanisms, detection methods and surveys. AI only. This file is about failures at the output; for knowledge a model holds internally but does not express, see [Latent-Hidden](Latent-Hidden.md).
 
 
-### DO I KNOW THIS ENTITY? KNOWLEDGE AWARENESS AND HALLUCINATIONS IN LANGUAGE MODELS (Ferrando et al., 2025)
+### Do I Know This Entity? Knowledge Awareness and Hallucinations in Language Models (Ferrando et al., 2025)
 Large language models frequently struggle with factual errors, but the internal mechanisms driving model hallucinations remain poorly understood. To address this gap, researchers utilize sparse autoencoders as an interpretability tool to uncover specific directions within a model's representation space that govern entity recognition and self-knowledge. These meaningful directions successfully dictate whether a model can accurately recall facts about a given subject or whether it will ultimately refuse to answer due to a lack of information. Furthermore, manipulating these internal representations causally influences downstream attention mechanisms, demonstrating that instruction-tuning successfully repurposes existing neural pathways to control knowledge refusal and mitigate hallucinations.
 
 ### Two Pathways to Truthfulness: On the Intrinsic Encoding of LLM Hallucinations (Luo et al., 2026)
@@ -20,6 +20,8 @@ This research paper investigates large language model hallucinations by analyzin
 ### Hallucination Basins: A Dynamic Framework for Understanding and Controlling LLM Hallucinations (Cherukuri & Varshney, 2026)
 
 The research paper investigates the internal mechanisms of large language models and introduces a geometric framework called hallucination basins to explain why these systems generate fluent yet factually incorrect outputs. The authors demonstrate that hallucinations are driven by a task-dependent geometric collapse, where token trajectories become trapped in specific attractor regions of the latent space depending on the answer cardinality of the task. Furthermore, the study establishes that factoid tasks exhibit clear single-basin collapse and high separability, whereas complex generation and misconception tasks form multi-basin partitioning with overlapping structures. Ultimately, this dynamical systems perspective enables the development of a lightweight, geometry-aware steering method that successfully mitigates hallucinations without requiring any model retraining.
+
+Link: https://arxiv.org/abs/2604.04743
 
 ### Hallucination Detection in LLMs Using Spectral Features of Attention Maps (Binkowski et al., 2025)
 

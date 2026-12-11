@@ -3,9 +3,11 @@
 > **In this file:** Rhythm, neural oscillations, synchronization and coupled oscillators, including music and beat perception. Mostly human neuroscience and mathematics, about half pre-2015. Closely tied to [Resonance-Entrainment](Resonance-Entrainment.md).
 
 
-### A Rhythmic Theory of Attention (Fiebelkorn & Kastner) 
+### A Rhythmic Theory of Attention (Fiebelkorn & Kastner, 2019) 
 
 The "rhythmic theory of attention" posits that our ability to focus is not a continuous stream but a fundamentally periodic process governed by neural oscillations. By studying brain activity in primates and humans, the authors demonstrate that the theta rhythm (3–8 Hz) acts as a temporal organizer, alternating between states of sensory sampling and potential shifting. This rhythmic mechanism prevents the brain from becoming permanently locked onto one stimulus, instead providing regular windows of opportunity to re-evaluate the environment or move the eyes toward new information. Ultimately, this theory suggests that the brain resolves functional conflicts between staying focused and exploring elsewhere by isolating these sensory and motor processes into distinct, alternating phases of time.
+
+Link: https://doi.org/10.1016/j.tics.2018.11.009
 
 ### Moonlight in Latent Space: Chirality and Structural Correspondence Between Beethoven's Op. 27 No. 2 and Machine Learning Mechanisms (Ying & Luo, 2026)
 
@@ -23,7 +25,9 @@ This research paper introduces a **connectionist entrainment model** that explai
 
 ### Sensorimotor Coupling Modulates Perceived Time and Agency Across Visual Perspectives (Imaizumi et al., 2026) 
 
-This study investigates how the human brain processes time perception and the sense of agency during voluntary movement using virtual reality. Through a series of experiments, researchers discovered that sensorimotor coupling—the match between our intended actions and the visual feedback we receive—is a primary driver of how we experience the duration of events. When visual feedback was delayed or shown as a pre-recorded movement, participants felt less in control and perceived time as being compressed, whereas synchronous feedback led to longer perceived durations. Interestingly, these effects remained consistent whether participants viewed the action from a first-person or third-person perspective, suggesting that the brain uses a shared predictive system to monitor both its own actions and the reactions of others. Ultimately, the findings indicate that our subjective experience of time and self-control arises from domain-general predictive computations rather than mechanisms strictly limited to self-representation. *Curator Note - See also [Human-Consciousness](Human-Consciousness.md) for more studies on time perception and [Dyadic-Interactions](Dyadic-Interactions.md) as well as [Resonance-Entrainment](Resonance-Entrainment.md) for more studies regarding this topic.*
+This study investigates how the human brain processes time perception and the sense of agency during voluntary movement using virtual reality. Through a series of experiments, researchers discovered that sensorimotor coupling—the match between our intended actions and the visual feedback we receive—is a primary driver of how we experience the duration of events. When visual feedback was delayed or shown as a pre-recorded movement, participants felt less in control and perceived time as being compressed, whereas synchronous feedback led to longer perceived durations. Interestingly, these effects remained consistent whether participants viewed the action from a first-person or third-person perspective, suggesting that the brain uses a shared predictive system to monitor both its own actions and the reactions of others. Ultimately, the findings indicate that our subjective experience of time and self-control arises from domain-general predictive computations rather than mechanisms strictly limited to self-representation.
+
+> **Curator note:** See also [Human-Consciousness](Human-Consciousness.md) for more studies on time perception, and [Dyadic-Interactions](Dyadic-Interactions.md) as well as [Resonance-Entrainment](Resonance-Entrainment.md) for more studies on this topic.
 
 ### Subliminal stimuli modulate somatosensory perception rhythmically and provide evidence for discrete perception (Baumgarten et al., 2017)
 
@@ -37,9 +41,13 @@ This research investigates how individuals acquire a deep understanding of Weste
 
 This research paper investigates the phenomenon of cross-domain mapping, exploring how humans instinctively link auditory pitch to non-auditory concepts like size, emotion, and gender. While Westerners primarily use a verticality metaphor (labeling pitches as "high" or "low"), the authors demonstrate that this is only one layer of a much deeper, multidimensional web of associations. Through a series of experiments, the study reveals that even when metaphors are culturally unfamiliar—such as the African "crocodile" for low tones—Western listeners show a strong, latent consensus on how to apply them, suggesting these links may be biologically grounded rather than purely learned. A critical finding of the text is the structural divergence between spatial height and musical pitch; for instance, while "up" usually signifies "more" in spatial contexts, "high" pitch is consistently associated with "less" in terms of mass, size, and quantity. The researchers argue that these associations are often rooted in physical experience and sound production, where smaller objects naturally produce higher frequencies. Ultimately, the paper suggests that pitch cognition is shaped by a latent semantic code that integrates diverse sensory domains like brightness, tension, and social hierarchy into a unified mental framework.
 
+Link: https://doi.org/10.1016/j.cognition.2009.10.013
+
 ### Interoceptive rhythms and perceptual experience: Mechanisms, contexts, and strategies for real-world research (Lopez-Martin et al., 2026)
 
 This comprehensive review explores how internal physiological rhythms from the heart, lungs, and stomach dynamically shape our perceptual experience and cognitive functions. The authors synthesize evidence showing that bodily cycles, such as the cardiac and respiratory phases, create fluctuating windows of sensory sensitivity where the brain must balance resources between internal signals and external demands. Beyond detailing these biological mechanisms, the text critiques the current reliance on WEIRD populations and passive laboratory settings, arguing for a significant shift toward ecological validity. To modernize the field, the researchers propose the eSENSE framework, which advocates for participant diversity, the use of wearable technologies, and the implementation of active sensing paradigms that mirror real-world behavior. Ultimately, the work redefines perception as an embodied process governed by a continuous dialogue between the body’s rhythmic signals and the environment.
+
+Link: https://doi.org/10.1016/j.neuroimage.2025.121650
 
 ### Music perception (Deutsch, 2007)
 
@@ -74,6 +82,8 @@ This research challenges the traditional view of continuous perception by provid
 
 This scientific paper explores the brain-mind connection by integrating two specialized frameworks: Neurophenomenology, which provides a method for linking first-person experience with third-person brain data, and Spatiotemporal Neuroscience, which identifies space and time as the fundamental bridge between the two. The authors propose that neural activity and subjective experience share a "common currency" of underlying dynamics, meaning they operate using analogous rhythms, scales, and structures. By applying this integrated approach to the self, the text illustrates how a healthy mind maintains a nested topography of bodily and mental layers, whereas conditions like depression represent a "speed disorder" of topographic disorganization and abnormal slowness. Ultimately, the research aims to show how practices like meditation can reorganize these internal dynamics to restore balance, providing a more comprehensive, non-reductive understanding of how our biological brain produces our lived reality.
 
+Link: https://doi.org/10.1016/j.neubiorev.2025.106139
+
 ### Coupled Oscillators and Biological Synchronization (Strogatz & Stewart, 1993)
 
 This article explores the fascinating phenomenon of coupled oscillators, where individual systems with rhythmic behaviors influence one another to create a unified collective pattern. Using examples ranging from Huygens’s pendulum clocks to the synchronized flashing of fireflies, the authors illustrate how mathematics can decode the way living and non-living entities find a common beat. The text highlights key concepts like limit-cycle oscillators, which maintain a steady rhythm despite disturbances, and symmetry breaking, which explains why different connections lead to diverse patterns like the various gaits of animals. Ultimately, the authors reveal a hidden unity in nature, demonstrating that the same mathematical principles governing biological synchronization also apply to the complex physics of plasmas and phase transitions.
@@ -81,6 +91,8 @@ This article explores the fascinating phenomenon of coupled oscillators, where i
 ### What binds us? Inter-brain neural synchronization and  its implications for theories of human consciousness (Valencia & Froese, 2020)
 
 This research article explores the phenomenon of inter-brain neural synchronization, where the electrical rhythms of multiple people align during meaningful social contact. The authors argue that since large-scale brain activity is the foundation of individual awareness, these functional links across different nervous systems suggest that human consciousness can extend beyond the private mind into a shared, collective space. By reviewing evidence from hyperscanning studies, the text demonstrates that this biological coupling occurs during cooperation and correlates with subjective feelings of social connectedness and self-other merging. Ultimately, the work challenges traditional individualist views by proposing that our most intimate experiences are not trapped within separate heads, but are constitutively social and interactive in nature.
+
+Link: https://doi.org/10.1093/nc/niaa010
 
 ### Embodiment of intersubjective time: relational dynamics as attractors in the temporal coordination of interpersonal behaviors and experiences (Laroche et al., 2014)
 
@@ -93,6 +105,8 @@ This research investigates the complex relationship between the quantum and clas
 ### Multilevel rhythms in multimodal communication (Pouw et al., 2021)
 
 This review article presents an integrative overview of how animal and human communication rely on the coordination of multiple senses and body movements. The authors argue that communicative rhythms are not isolated to a single channel but emerge from the intersection of neural, bodily, and social levels, each contributing unique temporal stabilities. By examining everything from brain oscillations and biomechanical constraints to the quasi-rhythmic structure of conversational turn-taking, the text moves beyond traditional single-modality studies. Ultimately, the paper serves as a call for a multiscale investigation to identify how these different levels connect to form the complex, emergent patterns seen in natural interactions.
+
+Link: https://doi.org/10.2307/27070472
 
 ### The Ecology of Entrainment: Foundations of Coordinated Rhythmic Movement (Phillips-Silver et al., 2010)
 

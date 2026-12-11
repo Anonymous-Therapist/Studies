@@ -16,7 +16,7 @@ Ways of identifying a model or agent from its behaviour or outputs, and of quant
 - Agent Behavior Maps: Locating Agents by What They Would Do, Without Running Them (Fujikawa et al., 2026) — in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
 - Every Model Leaves a Trace: Multi-Resolution LLM Fingerprinting (Modarres et al., 2026) — in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
 - Measuring Behavioural Signatures of Large Language Models through Psychometric Profiling (Sha et al., 2026) — in [AI Psychology](AI%20Psychology.md)
-- SIMILARITY OF NEURAL NETWORK MODELS: A SURVEY OF FUNCTIONAL AND REPRESENTATIONAL (Klabunde et al., 2025) — in [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md)
+- Similarity of Neural Network Models: A Survey of Functional and Representational Similarity (Klabunde et al., 2025) — in [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md)
 - Representations in vision and language converge in a shared, multidimensional space of perceived similarities (Simkova et al., 2025) — in [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md)
 
 ## Does it stay the same? Consistency and stability of persona, identity and values in AI
@@ -31,7 +31,7 @@ Tests of whether a model's personality, persona or values hold steady across tim
 - Do LLMs Have Distinct and Consistent Personality? TRAIT: Personality Testset designed for LLMs with Psychometrics (Lee et al., 2025) — in [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md)
 - Rethinking Psychometric Evaluation of LLMs: When and Why Self-Reports Predict Behavior (Kocielnik et al., 2026) — in [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md)
 - Identity as Attractor: Geometric Evidence for Persistent Agent Architecture in LLM Activation Space (Vasilenko, 2026) — in [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md)
-- DO LLMS HAVE CONSISTENT VALUES? (Rozen et al., 2025) — in [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md)
+- Do LLMs Have Consistent Values? (Rozen et al., 2025) — in [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md)
 - Measuring Values in Large Language Models (Dovera et al., 2026) — in [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md)
 - PersoBench: Benchmarking Personalized Response Generation in Large Language Models (Afzoon et al., 2026) — in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
 
@@ -46,7 +46,7 @@ Human work on behavioural consistency, personality stability and identity across
 - Advancing Identity Theory: Examining the Relationship between Activated Identities and Behavior in Different Social Contexts (Carter, 2013) — in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
 - Personality Stability and Change: A Meta-Analysis of Longitudinal Studies (Bleidorn et al., 2022) — in [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md)
 - The Relational-Interdependent Self-Construal, Self-Concept Consistency, and Well-Being (Cross et al., 2003) — in [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md)
-- Multiple social identities: a cognitive consistency model on identity integration (Rotha et al., 2025) — in [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md)
+- Multiple social identities: a cognitive consistency model on identity integration (Roth et al., 2025) — in [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md)
 - Iterative Micro-Identity Content Analysis: Studying Identity Development within and across Real-Time Interactions (Gmelin & Kunnen, 2021) — in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
 
 ## Methods for comparing trajectories, conversations and text over time
@@ -62,7 +62,7 @@ Analysis tools that can be borrowed: dynamic time warping, recurrence analysis, 
 - State Space Grids: Analyzing Dynamics across Development (Hollenstein, 2007) — in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
 - Change point detection in text data (Preis & Schwaar, 2025) — in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
 - Changepoint Analysis of Topic Proportions in Temporal Text Data (Bose, 2021) — in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
-- Statistically Significant Detection of Linguistic Change (Kulkarni et al. 2014) — in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
+- Statistically Significant Detection of Linguistic Change (Kulkarni et al., 2014) — in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
 - A method for semantic textual similarity on long texts (Zatarain et al., 2025) — in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
 - Representing Sudden Shifts in Intensive Dyadic Interaction Data Using Differential Equation Models with Regime Switching (Chow et al., 2020) — in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
 - Measurement and Analysis of Situation as a Context Variable: A Feasibility Study using EMA and Network Modeling (Kohl et al., 2026) — in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
@@ -80,7 +80,7 @@ Mathematical tools for describing how a system settles, shifts and returns to a 
 - Detecting Metastable Basins in High Dimensions via Marginal Trajectory Distribution Discrimination (Jones-McCormick, 2026) — in [Dynamical Systems](Dynamical%20Systems.md)
 - Multistability and unpredictability (Daza et al., 2024) — in [Dynamical Systems](Dynamical%20Systems.md)
 - An Analysis of Behavioral Attractor Dynamics (Montebelli et al., 2007) — in [Dynamical Systems](Dynamical%20Systems.md)
-- An approach for characterizing coupling in dynamical systems (Janjarasjitta & Loparob, 2008) — in [Dynamical Systems](Dynamical%20Systems.md)
+- An approach for characterizing coupling in dynamical systems (Janjarasjitt & Loparo, 2008) — in [Dynamical Systems](Dynamical%20Systems.md)
 - Position: Why a Dynamical Systems Perspective is Needed to Advance Time Series Modeling (Durstewitz et al., 2026) — in [Dynamical Systems](Dynamical%20Systems.md)
 - Numerical analysis of dynamical systems (Humphries, 1993) — in [Dynamical Systems](Dynamical%20Systems.md)
 
@@ -114,6 +114,22 @@ How these constructs are defined and measured in humans and in human-AI research
 - Measuring machine companionship experiences: Scale development and validation for AI companions (Banks, 2026) — in [Human-AI Relationships](Human-AI%20Relationships.md)
 - A critical narrative synthesis of psychological correlates, measurement, and reported findings on conversational AI engagement and dependence-related constructs (Yan, 2026) — in [Human-AI Relationships](Human-AI%20Relationships.md)
 
+## Measuring presence and telepresence
+
+Foundational frameworks for defining and measuring subjective and objective presence in mediated environments.
+
+- A Quantitative Measure of Telepresence (Schloerb, 1995) — in [Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md)
+- Presence: Concept, determinants and measurement (Ijsselsteijn et al., 2000) — in [Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md)
+
+## Measuring introspection, interoception, and self-report
+
+Multi-dimensional and dual-channel frameworks for measuring internal-state access when verbal self-reports and underlying signals can dissociate.
+
+- Towards a comprehensive assessment of interoception in a multi-dimensional framework (Suksasilp & Garfinkel, 2022) — in [Human-Consciousness](Human-Consciousness.md)
+- The Words Say No, the Color Goes Silent (Nowicki, 2026) — in [Introspection](Introspection.md)
+
+> **Curator note:** Paired intentionally: Suksasilp & Garfinkel (2022) show that neural signals, attention, objective accuracy, and verbal self-report routinely dissociate in human interoception, providing a useful measurement baseline alongside dual-channel AI self-report audits like Nowicki (2026).
+
 ## Interpretability Measurements
 
 Instruments and measurements used specifically when researching artificial intelligence.
@@ -125,7 +141,7 @@ Instruments and measurements used specifically when researching artificial intel
 - Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small (Wang et al., 2022) - [Interpretability](Interpretability.md)
 - Probing Classifiers: Promises, Shortcomings, and Advances (Belinkov, 2021) - [Interpretability](Interpretability.md)
 - Hallucination Neurons and Where to Find Them: An Investigation into the existence of Hallucination Neurons (Cavus et al., 2026) - [Interpretability](Interpretability.md)
-- Identifying and Controlling Important Neurons in Neural Machine Translation (Bau et al. 2018) - [Interpretability](Interpretability.md)
+- Identifying and Controlling Important Neurons in Neural Machine Translation (Bau et al., 2018) - [Interpretability](Interpretability.md)
 - Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability (Geiger et al., 2023) - [Interpretability](Interpretability.md)
 - Faithfulness Metrics Don't Measure Faithfulness: A Meta-Evaluation with Ground Truth (Gur-Arieh et al., 2026) - [Interpretability](Interpretability.md) and [Latent-Hidden](Latent-Hidden.md)
 - Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations (Fraser-Taliente et al., 2026) - [Interpretability](Interpretability.md)
@@ -138,11 +154,11 @@ Instruments and measurements used specifically when researching artificial intel
 - Discovering Latent Knowledge in Language Models Without Supervision (Burns et al., 2024) – [Latent-Hidden](Latent-Hidden.md)
 - Mechanistically Eliciting Latent Behaviors in Language Models (Mack et al., 2026) – [Latent-Hidden](Latent-Hidden.md)
 - Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models (Ghandeharioun et al., 2024) – [Latent-Hidden](Latent-Hidden.md)
-- Future Lens: Anticipating Subsequent Tokens from a Single Hidden State (Pal et al., 2023) - – [Latent-Hidden](Latent-Hidden.md)
+- Future Lens: Anticipating Subsequent Tokens from a Single Hidden State (Pal et al., 2023) – [Latent-Hidden](Latent-Hidden.md)
 - Hallucination Detection in LLMs Using Spectral Features of Attention Maps (Binkowski et al., 2025) – [Hallucinations](Hallucinations.md)
-- Utility Engineering: Analyzing and Controlling Emergent Value Systems in Ais (Mazeika et al., 2025) – [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md)
-- Persistent Topological Features in Large Language Models (Gardinazzi et al., 2024) – [Models Similarities and Differences](Models%20Similarities%20and%20Differences.md)
-- Persona vectors: monitoring and controlling character traits in language models – [Persona-Identity (AI)]( Persona-Identity%20(AI).md)
+- Utility Engineering: Analyzing and Controlling Emergent Value Systems in AIs (Mazeika et al., 2025) – [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md)
+- Persistent Topological Features in Large Language Models (Gardinazzi et al., 2024) – [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md)
+- Persona vectors: monitoring and controlling character traits in language models – [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md)
 
 
 

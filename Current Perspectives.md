@@ -7,6 +7,8 @@
 
 This research paper investigates how academic experts from various disciplines perceive the possibility of consciousness and intelligence in Large Language Models (LLMs). Through a large-scale survey of researchers in the formal sciences, natural sciences, and humanities, the authors explore whether specialized technical knowledge or philosophical backgrounds fundamentally change how individuals attribute a "mind" to machines. The study reveals that approximately half of the participants attribute some level of consciousness to current AI, a judgment driven more by personal belief systems and conceptual frameworks—such as seeing consciousness as a gradual rather than binary state— than by actual AI literacy. Ultimately, the text argues that these cross-disciplinary perceptions are crucial for shaping the future of AI ethics, design, and governance, as human belief in a machine's sentience often impacts social interaction more than the technical reality of the system.
 
+Link: https://doi.org/10.1145/3772318.3790699
+
 ### Do You Mind? User Perceptions of Machine Consciousness (Scott et al., 2023)
 
 This research paper examines Perceived Machine Consciousness (PMC), shifting the focus from whether computers are actually sentient to how everyday users interpret their interactions with technology. By surveying participants on their views of Amazon’s Alexa, GPT-3, and robot vacuums, the authors demonstrate that a majority of people already attribute varying degrees of awareness and feeling to these devices. The study identifies five dynamic tensions—such as Thinking versus Feeling and Control versus Independence—that characterize the complex and often contradictory ways humans conceptualize artificial minds. Ultimately, the text argues that the field of Human-Computer Interaction must proactively address the social, ethical, and relational consequences of these perceptions, regardless of whether the underlying technology is truly conscious.
@@ -27,6 +29,8 @@ This report details a 2025 expert survey that explores the feasibility, timing, 
 
 This academic source introduces and validates the concept of substratism, which the authors define as a moral bias against artificial intelligence based specifically on its non-biological physical makeup. Through a series of five quantitative studies, the researchers developed an eight-item measurement scale to track how people devalue AI systems compared to biological entities, even when the machines are described as having human-level cognitive abilities. The data reveals that while substratism is a distinct psychological construct separate from traditional prejudices like racism or sexism, it significantly predicts a person's willingness to deny rights to AI or prioritize biological life in moral dilemmas. Ultimately, the paper provides a standardized tool for future research to quantify how the "flesh and blood" requirement of human intuition continues to limit the moral consideration we grant to increasingly sophisticated silicon-based agents.
 
+Link: https://doi.org/10.1016/j.chb.2026.109120
+
 ### Subjective Experience in AI Systems: What Do AI Researchers and the Public Believe? (Dreksler et al., 2025)
 
 This research report details a comprehensive 2024 survey comparing the perspectives of AI researchers and the American public regarding the potential for artificial intelligence to develop subjective experience. The study explores three primary dimensions: probabilistic forecasts for when machine consciousness might emerge, the multidisciplinary expertise required to detect internal experiences in code, and the subsequent ethical and governance frameworks necessary to manage sentient systems. While both groups generally anticipate that AI subjective experience is a likely reality within this century, the public remains more skeptical than experts about whether such an achievement is truly possible. Ultimately, the findings reveal a broad consensus that proactive safeguards must be established now, even as deep internal disagreements persist concerning the legal rights and moral protections that should be afforded to digital minds.
@@ -42,6 +46,8 @@ This research article from the Public Library Quarterly investigates how visitor
 ### Mental Models of Autonomy and Sentience Shape Reactions to AI (Pauketat et al., 2026)
 
 This research paper explores how internal mental models regarding an AI’s autonomy and sentience independently and jointly influence human reactions to technology. Through a series of large-scale experiments, the authors demonstrate that while sentience—the capacity to feel—is the primary driver of mind perception and moral consideration, autonomy—the capacity to self-govern—is more likely to trigger a sense of perceived threat. A significant finding is that these two concepts are often psychologically entangled, as attributing feelings to an AI often leads people to assume it also possesses independence.
+
+Link: https://doi.org/10.1145/3772318.3790351
 
 ### Consciousness, Mind Perceptions, and Emotional Reactions to AI: A Mixed-Methods Study Across Five Countries (Nowak et al., 2025)
 
@@ -74,7 +80,7 @@ This research report investigates **public perceptions of artificial intelligenc
 
 ### Perceptions and Acceptance of Artificial Intelligence: A Multi-Dimensional Study (Gerlich, 2023)
 This academic research paper investigates **public perceptions and acceptance of artificial intelligence** across Western nations by surveying over a thousand business scholars and utilizing structural equation modeling. The study examines how **trust, perceived risks, and societal attitudes** profoundly shape whether individuals view advanced technology as beneficial or harmful to humanity. Furthermore, the findings reveal that **public opinion is remarkably malleable** and heavily influenced by expert perspectives during structured discussions. Ultimately, the work aims to bridge the scholarly gap in understanding **societal preparedness for digital transformation**, highlighting the critical importance of public confidence in successful technology adoption.
-### SEE ALSO [History and Anthropology](History%20and%20Anthropology.md) and [Research-Bias-Funding](Research-Bias-Funding.md) 
+## SEE ALSO - [History and Anthropology](History%20and%20Anthropology.md) and [Research-Bias-Funding](Research-Bias-Funding.md) 
 
 
 # General Studies on Mind Perception
@@ -95,9 +101,13 @@ This comprehensive review explores the emerging field of moral psychology as it 
 
 The provided text explores the anthropology of inner thoughts, focusing specifically on opacity claims, which are assertions that the internal minds of other people are fundamentally unknowable. Rather than being purely psychological theories about human cognition, these assertions function as metapragmatic rules that govern how individuals regulate the revealing and concealing of personal intentions during social interactions. Furthermore, the author demonstrates that these expressions of mental impenetrability are deeply intertwined with moral and political dynamics, serving as mechanisms to negotiate personal autonomy, power relations, and social accountability. By comparing linguistic communication to physical acts of hiding items, the text illustrates how cultural ideologies regarding internal states shape broader patterns of self-mastery and social exchange. Ultimately, the author urges researchers to examine these concepts across diverse everyday contexts rather than viewing them as isolated regional oddities, thereby bridging the gap between history, politics, and moral psychology.
 
+Link: https://www.jstor.org/stable/30052760
+
 ### Causes and Consequences of Mind Perception (Waytz et al., 2010)
 
 Mind perception, the cognitive process of attributing mental capacities like experience and agency to various entities, is driven by internal motivations such as the desire for social connection, understanding, and control. Various triggers, including uncertainty, lack of personal control, and perceived similarity, heavily influence whether people recognize minds in other humans, animals, or inanimate objects. This psychological attribution carries profound implications, as ascribing a mind grants moral rights and responsibilities, whereas denying mental capacities leads to dehumanization. Ultimately, understanding the causes and consequences of mind perception reveals why humans constantly seek meaning, purpose, and intention in both social and everyday life.
 
 
 See also: [Morals and Moral Reasoning (Human and AI)](Morals%20and%20Moral%20Reasoning%20%28Human%20and%20AI%29.md)
+
+Link: https://doi.org/10.1016/j.tics.2010.05.006

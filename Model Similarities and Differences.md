@@ -99,9 +99,11 @@ This research investigates the tension between the linear representation hypothe
 
 The Indra Representation Hypothesis posits that diverse AI foundation models naturally gravitate toward a shared relational structure of reality, regardless of whether they process text, images, or sound. Drawing on the Buddhist metaphor of Indra’s Net, the authors argue that an entity is best defined by its interdependence and mutual reflections with all other entities rather than its isolated internal traits. To formalize this, the researchers use category theory and the Yoneda embedding to create a "relational profile" for data samples based on their distances from one another. This mathematical framework allows for training-free multimodal alignment, enabling different models to communicate by matching their internal "webs" of connections. Empirical tests confirm that these Indra representations significantly improve the robustness and cross-modal capabilities of unimodal models across vision, language, and speech tasks.
 
-### SIMILARITY OF NEURAL NETWORK MODELS: A SURVEY OF FUNCTIONAL AND REPRESENTATIONAL (Klabunde et al., 2025)
+### Similarity of Neural Network Models: A Survey of Functional and Representational Similarity (Klabunde et al., 2025)
 
 This survey provides a comprehensive framework for quantifying the similarity of neural network models by categorizing existing evaluation methods into two distinct perspectives. The authors distinguish between representational similarity, which analyzes the internal activity and activations of intermediate layers, and functional similarity, which focuses on the consistency of the models’ final outputs and decision-making behavior. By formalizing these concepts, the text addresses how different mathematical invariances—such as rotations or scaling—affect the way we compare internal logic, while highlighting how complementary insights from both layers are necessary to truly understand model behavior. Ultimately, the work serves as a foundational guide for researchers to systematically evaluate model universality, learning dynamics, and the relationship between a network's internal structure and its external performance.
+
+Link: https://doi.org/10.1145/3728458
 
 ### Geometric Scaling of Bayesian Inference in LLMs (Agarwal et al., 2026)
 

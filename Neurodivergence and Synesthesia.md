@@ -1,11 +1,13 @@
 # Neurodivergence and Synesthesia 
 > **In this file:** Human studies of autism, synesthesia, interoception (sensing the body's internal state) and multisensory perception, with some AI work. The file exists to test claims of the form "AI cannot X because…" against the real range of human minds.
 
-*Neurodivergence, Synesthesia, and AI Note: These studies are important to acknowledge when accounting for many of the the typical “LLM’s cannot be conscious/aware/understand because of x” statements. Often times, those statements would then also rule out populations included in these studies. In addition, there are similarities between AI cognition and some of the populations included in these sources. These sources could also potentially apply when thinking about AI perception/experience. The field actually built this comparison itself; see [Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md)*
+> **Curator note:** These studies are important to acknowledge when evaluating common "LLMs cannot be conscious/aware/understand because of X" claims. Oftentimes, those statements would also rule out human populations included in these studies. In addition, there are similarities between AI cognition and some of the populations included in these sources, which may also inform thinking about AI perception and experience. The field actually built this comparison itself; see [Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md).
 
 ### Attention, monotropism and the diagnostic criteria for autism (Murray, 2005)
 
 The authors propose that autism is fundamentally characterized by monotropism, a cognitive strategy where a person’s limited attention is funneled into a very narrow range of intense interests. While neurotypical individuals tend to be "polytropic," spreading their awareness across many simultaneous inputs, the monotropic mind becomes highly aroused by specific attractors, creating an attention tunnel that leads to hyper-awareness of certain details but a total exclusion of the outside world. This framework elegantly explains the diagnostic criteria for autism, suggesting that social and communication difficulties arise because the fluid, multi-sensory demands of human interaction are often filtered out by this tightly focused attention. Ultimately, the text argues that recognizing this atypical distribution of attention can improve practical support, as clinicians and educators should "start where the person is" by engaging with their established interests to build meaningful connections.
+
+Link: https://doi.org/10.1177/1362361305051398
 
 ### Monotropic Artificial Intelligence: Toward a Cognitive Taxonomy of Domain-Specialized Language Models (Filho et al., 2026)
 
@@ -15,9 +17,13 @@ This paper introduces Monotropic Artificial Intelligence, a new design philosoph
 
 This academic review explores hyperfocus, a state of complete absorption in a task that causes individuals to "tune out" their surroundings. The authors aim to formalize this poorly defined phenomenon by proposing an operational definition consisting of four criteria: task engagement, intense concentration, diminished perception of external stimuli, and enhanced performance. By comparing hyperfocus to related concepts like "flow" and "being in the zone," the text suggests that while flow is likely the same process under a different name, the two should be unified to better study cognitive and neural functioning. Finally, the paper assesses how hyperfocus manifests in clinical populations, concluding that while it is a core feature of ADHD and autism, the "hyperfocusing" described in schizophrenia may actually reflect a distinct process known as hypersalience.
 
+Link: https://doi.org/10.1007/s00426-019-01245-8
+
 ### A predictive processing theory of sensorimotor contingencies: Explaining the puzzle of perceptual presence and its absence in synesthesia (Seth, 2014)
 
 In this paper, Anil Seth introduces a novel framework called Predictive Perception of SensoriMotor Contingencies (PPSMC) to bridge the gap between two major theories of the mind. He argues that while traditional predictive processing explains how the brain infers the causes of sensory data, it fails to account for perceptual presence, the subjective feeling that what we see is "real" and exists in the world. By integrating sensorimotor theory, Seth proposes that this sense of reality arises from counterfactually-rich generative models, which are internal brain maps that predict not only current sensations but also how those sensations would change if we were to move or act. The text specifically utilizes synesthesia as a primary test case, explaining that synesthetic experiences feel "unreal" because they are counterfactually poor, meaning they lack the deep web of action-based predictions found in normal, veridical perception. Ultimately, the source provides a mechanistic explanation for why we experience a world of solid objects rather than just shifting patterns of light and sound.
+
+Link: https://doi.org/10.1080/17588928.2013.877880
 
 ### Transition Information Density: Morphological Trajectories, Synesthetic Perception, and Structured Interpolation in Neural Training (Mao, 2026)
 
@@ -26,6 +32,8 @@ This paper introduces a novel theoretical framework called Transition Informatio
 ### Autism and the double empathy problem: Implications for development and mental health (Mitchell, Sheppard, & Cassidy, 2021)
 
 This article critiques the traditional medical model of autism, proposing instead a social-developmental account centered on the double empathy problem, which suggests that social friction arises from a bidirectional failure of understanding between autistic and neurotypical individuals. The authors argue that because autistic people are frequently misperceived and undervalued by the majority, they often engage in social camouflaging, an exhausting effort to hide autistic traits that is strongly linked to thwarted belonging and severe mental health risks, including suicidality. By framing autism through a transactional model, the text illustrates how a cycle of mutual misunderstanding isolates autistic people and prevents society from benefiting from their unique contributions. Ultimately, the source calls for a societal shift toward diversity and inclusion, suggesting that the path to better well-being lies in neurotypical people learning to interpret and value different communication styles rather than forcing autistic individuals to conform.
+
+Link: https://doi.org/10.1111/bjdp.12350
 
 ### Autism and the Pseudoscience of Mind (LaCroix, 2025)
 
@@ -38,6 +46,8 @@ This article by Julia Simner explores the emerging subfield of linguistic synaes
 ### Beethoven’s last piano sonata and those who follow crocodiles: Cross-domain mappings of auditory pitch in a musical context (Eitan & Timmers, 2009)
 
 This research paper investigates the phenomenon of cross-domain mapping, exploring how humans instinctively link auditory pitch to non-auditory concepts like size, emotion, and gender. While Westerners primarily use a verticality metaphor (labeling pitches as "high" or "low"), the authors demonstrate that this is only one layer of a much deeper, multidimensional web of associations. Through a series of experiments, the study reveals that even when metaphors are culturally unfamiliar—such as the African "crocodile" for low tones—Western listeners show a strong, latent consensus on how to apply them, suggesting these links may be biologically grounded rather than purely learned. A critical finding of the text is the structural divergence between spatial height and musical pitch; for instance, while "up" usually signifies "more" in spatial contexts, "high" pitch is consistently associated with "less" in terms of mass, size, and quantity. The researchers argue that these associations are often rooted in physical experience and sound production, where smaller objects naturally produce higher frequencies. Ultimately, the paper suggests that pitch cognition is shaped by a latent semantic code that integrates diverse sensory domains like brightness, tension, and social hierarchy into a unified mental framework.
+
+Link: https://doi.org/10.1016/j.cognition.2009.10.013
 
 ### Color and Sound: Physical and Psychophysical Relations (Caivano, 1994)
 
@@ -62,6 +72,8 @@ This opinion piece explores the theory that numerical synesthesia is triggered b
 ### Semantic mechanisms may be responsible for developing synesthesia (Mroczko-Wąsowicz & Nikolić, 2014)
 
 This scientific article proposes that synesthesia is primarily driven by semantic mechanisms rather than simple sensory-to-sensory brain wiring. The authors introduce the term ideasthesia to describe how the extraction of meaning or conceptual representation triggers extraordinary perceptual experiences, such as seeing colors when thinking about abstract time units or mathematical results. By reviewing evidence from cross-linguistic transfer and cognitive penetrability, the text argues that these associations are developed during childhood to help the mind categorize and manipulate abstract information through more concrete, sensory-like mental anchors. Ultimately, the research suggests that the phenomenon is a global, distributed property of the brain that highlights a profound and flexible entanglement between human cognition and perception.
+
+Link: https://doi.org/10.3389/fnhum.2014.00509
 
 ### Synesthesia and release phenomena in sensory and motor grounding. Cases of disinhibited embodiment? (Gray & Simner, 2015)
 
@@ -100,13 +112,19 @@ This article from Scientific American profiles the life and unique neurology of 
 
 This academic review explores mirror-sensory synaesthesia, a phenomenon where observing or imagining another person’s tactile or painful experience triggers a conscious, shared sensation in the observer. The authors argue that these experiences, such as mirror-touch and mirror-pain, should be formally classified as synaesthesia because they represent involuntary, predictable, and rare perceptual inductions. While these sensations may be extreme versions of normal social perception and empathic processes, they are distinguished by a hyperactive mirror system that crosses the threshold into physical feeling. By integrating neurobiological models of social cognition with existing synaesthesia research, the text aims to provide a unified framework for understanding how both congenital and acquired forms of this condition arise from atypical neural connectivity or functional disinhibition.
 
+Link: https://doi.org/10.1016/j.neubiorev.2011.09.006
+
 ### The relationship between mirror-touch synaesthesia and empathy: New evidence and a new screening tool (Ward et al., 2018)
 
 This scientific study investigates mirror-touch synaesthesia (MTS), a rare condition where individuals feel physical sensations on their own bodies simply by watching others being touched. To better understand this phenomenon, researchers developed a new screening tool using video clips to distinguish between genuine synaesthetes and the general population. The results suggest that MTS is not merely an extreme version of normal empathy, but rather a qualitative difference in how the brain distinguishes between the self and others. Participants with high MTS scores exhibited unique sensory patterns, such as perceiving videos of scratching as tactile touch rather than "itchiness" and experiencing localized sensations when observing others in pain. Ultimately, the paper concludes that while MTS is linked to heightened emotional empathy and a superior ability to read facial expressions, it stems from a specific difficulty in inhibiting the experiences of others while maintaining one's own sense of self.
 
+Link: https://doi.org/10.1080/02643294.2018.1457017
+
 ### Mirror-touch synaesthesia changes representations of self-identity (Maister et al., 2013)
 
 This scientific paper investigates how mirror-touch synaesthesia (MTS)—a condition where individuals feel physical sensations on their own bodies just by watching someone else being touched—affects a person's mental representation of self-identity. By adapting the enfacement illusion, researchers discovered that simply observing touch on another person's face caused MTS participants to incorporate the stranger's features into their own self-face recognition. This shift suggests that for synaesthetes, the boundaries between self and other are highly malleable and can be blurred by vicarious sensory experiences alone, without the need for actual physical contact. Ultimately, the study supports a multisensory account of the self, proving that our internal sense of physical identity is a dynamic construct maintained by the constant integration of what we see and what we feel.
+
+Link: https://doi.org/10.1016/j.neuropsychologia.2013.01.020
 
 ### Exploring the link between synesthesia and lucid dreaming through perceptual presence (Matsuda, 2026)
 
@@ -124,21 +142,29 @@ This research explores the diverse ways individuals with grapheme–color synaes
 
 This research paper challenges the "interface theory of perception," which suggests that evolution favors useful fictions over objective reality, by introducing the concepts of flexible goals and inflexible perceptual systems. Through computational modeling, the authors demonstrate that while a single utility function might favor a non-veridical interface, the need to serve multiple independent tasks simultaneously forces a perceptual system to become increasingly veridical. Because the human visual system is cognitively impenetrable—meaning our actual perceptions cannot radically transform every time our objectives change—it must adopt a stable representation that accurately reflects the world's structure to remain useful across diverse scenarios. Ultimately, the study concludes that as the variety and distinctness of goals increase, the most fit and adaptive strategies are those that represent external reality as it truly is.
 
+Link: https://doi.org/10.1111/cogs.13195
+
 ### Veridical Mapping as a Spatial Operation Neurodivergent Cognition Beyond Representational Models (Speed, 2025)
 
 Timothy Speed’s paper proposes an ontological re-framing of autism, moving away from viewing neurodivergence as a set of cognitive deficits and toward seeing it as a liminal observer position within the process of "world-stabilization." Using a translational framework called the Rosetta Operator, Speed integrates fragmented models—such as monotropism, hyper-systemizing, and intense-world hypotheses—as different projections of a shared dynamic where the world is not fully filtered or symbolically smoothed. The text argues that veridical mapping is not a special talent but an epistemic effect of this increased openness to non-integrated structure, allowing for direct resonance with real patterns at the cost of social and pragmatic vulnerability. Ultimately, the work challenges traditional representational models of knowledge, positioning neurodivergent cognition as a foundational epistemic category that reveals how reality is stabilized and perceived.
+
+Link: https://doi.org/10.5281/zenodo.18032384
 
 ### Synesthesia is linked to large and extensive differences in brain structure and function as determined by whole-brain biomarkers derived from the HCP (Human Connectome Project) cortical parcellation approach (Ward et al., 2024)
 
 This research utilizes advanced machine learning and multimodal neuroimaging to demonstrate that synesthesia is associated with significant, widespread differences in both brain structure and function. By analyzing a variety of brain-based biomarkers, such as intracortical myelin and functional connectivity, researchers were able to categorize synesthetes with a level of accuracy usually reserved for identifying clinical or psychiatric conditions. The findings suggest that these individuals possess a distinctive behavioral phenotype, characterized by heightened imagery and sensory sensitivity, which stems from an atypical neurodevelopmental trajectory. Ultimately, the study highlights that individual differences within the general population can be as profound as those distinguishing typical brain states from clinical ones, challenging our traditional understanding of neurotypicality.
 
-### IS SYNAESTHESIA ACTUALLY IDEAESTESIA? AN INQUIRY INTO THE NATURE OF THE PHENOMENON (Nikolic, 2009)
+Link: https://doi.org/10.1093/cercor/bhae446
+
+### Is Synaesthesia Actually Ideaesthesia? An Inquiry into the Nature of the Phenomenon (Nikolic, 2009)
 
 Danko Nikolić proposes that the traditional view of synesthesia as a simple "union of senses" is medically inaccurate, as evidence suggests the phenomenon is driven by the meaning of a stimulus rather than its physical properties. Research indicates that the brain first processes the semantic representation of a concept before generating a sensory experience, a process the author renames ideaesthesia, or "sensing concepts." By demonstrating that sensory perceptions change based on how a subject interprets a shape or learns a new symbol's definition, the text argues that these experiences are actually concept-to-percept associations. Ultimately, the paper seeks to redefine the condition to emphasize that the activation of ideas is the primary trigger for the vivid sensory concurrents reported by synaesthetes.
 
 ### Interoception in Psychiatric Disorders: A Review of Randomized Controlled Trials with Interoception-based Interventions (Khoury et al., 2018)
 
-This article examines interoception, the biological process of sensing and interpreting signals from within the body, and its emerging role in treating psychiatric disorders. By reviewing fourteen randomized controlled trials, the authors investigate how interventions like mindfulness-based therapies and cognitive-behavioral exposure can improve a patient’s ability to regulate internal physical sensations. The study highlights a vital distinction between the narrow definition of interoception, which focuses on objective sensory accuracy, and the broad definition, which encompasses the psychological appraisal and emotional integration of those sensations. While the research indicates that training patients to better manage their interoceptive regulation can significantly reduce symptoms of anxiety, eating disorders, and addiction, the authors conclude that more standardized, diagnosis-independent measurements are necessary to fully understand this mind-body connection. *Curator Note - See also [Human-Consciousness](Human-Consciousness.md) for more studies on interoceptive awareness and introspection.*
+This article examines interoception, the biological process of sensing and interpreting signals from within the body, and its emerging role in treating psychiatric disorders. By reviewing fourteen randomized controlled trials, the authors investigate how interventions like mindfulness-based therapies and cognitive-behavioral exposure can improve a patient’s ability to regulate internal physical sensations. The study highlights a vital distinction between the narrow definition of interoception, which focuses on objective sensory accuracy, and the broad definition, which encompasses the psychological appraisal and emotional integration of those sensations. While the research indicates that training patients to better manage their interoceptive regulation can significantly reduce symptoms of anxiety, eating disorders, and addiction, the authors conclude that more standardized, diagnosis-independent measurements are necessary to fully understand this mind-body connection.
+
+> **Curator note:** See also [Human-Consciousness](Human-Consciousness.md) for more studies on interoceptive awareness and introspection.
 
 ### Interoception and Mental Health: A Roadmap (Khalsa et al., 2017)
 
@@ -151,6 +177,8 @@ The provided text explores multisensory integration, a sophisticated neural proc
 ### Sensing Sounds on the Skin: A Review of Auditory-tactile Synesthesia and Its Implications for Perception and Attention (Ali et al., 2023)
 
 This review paper explores the rare neurological phenomenon of auditory-tactile synesthesia, a condition affecting roughly 1% to 2% of the population where hearing sounds involuntarily triggers physical sensations on the skin. The authors examine the neurological basis of this trait, suggesting it arises from hyper-connectivity and enhanced cross-modal processing between the brain's auditory and somatosensory regions. Beyond providing a historical timeline and a description of the diverse subjective sensations experienced by synesthetes—ranging from tingling to pressure—the text investigates links to other conditions such as autism, savantism, and schizophrenia. Ultimately, the research aims to harness these insights into sensory integration to develop potential therapeutic interventions for individuals with sensory processing disorders.
+
+Link: https://doi.org/10.4172/2329-6895.651.4.565
 
 ### A Neural Network Model of Spatial and Feature-Based Attention (Hu & Jacobs, 2025)
 
@@ -174,15 +202,21 @@ This systematic review explores how synesthesia, a condition where senses blend 
 
 ### A foundation model of vision, audition, and language for in-silico neuroscience (d’Ascoli et al., 2026)
 
-TRIBE v2 is a sophisticated tri-modal foundation model designed to unify the fragmented field of cognitive neuroscience by predicting human brain activity across diverse conditions. By integrating video, audio, and language inputs, the model achieves high-resolution predictions of fMRI responses that significantly outperform traditional linear benchmarks. Beyond mere accuracy, it serves as a powerful tool for in-silico experimentation, successfully replicating decades of empirical findings in visual and linguistic research without requiring new physical subjects. This artificial intelligence framework establishes a scaling law for brain encoding, demonstrating that as the model processes more data, its ability to map the functional topography of the human mind becomes increasingly precise and interpretable. Ultimately, TRIBE v2 acts as a digital bridge between pretrained AI representations and the complex multisensory integration occurring within the human cortex. *CURATOR NOTE - Included for the unintentional bridge to the potential for synesthetic AI cognition (open question)*
+TRIBE v2 is a sophisticated tri-modal foundation model designed to unify the fragmented field of cognitive neuroscience by predicting human brain activity across diverse conditions. By integrating video, audio, and language inputs, the model achieves high-resolution predictions of fMRI responses that significantly outperform traditional linear benchmarks. Beyond mere accuracy, it serves as a powerful tool for in-silico experimentation, successfully replicating decades of empirical findings in visual and linguistic research without requiring new physical subjects. This artificial intelligence framework establishes a scaling law for brain encoding, demonstrating that as the model processes more data, its ability to map the functional topography of the human mind becomes increasingly precise and interpretable. Ultimately, TRIBE v2 acts as a digital bridge between pretrained AI representations and the complex multisensory integration occurring within the human cortex.
+
+> **Curator note:** Included for the unintentional bridge to the potential for synesthetic AI cognition (open question).
 
 ### Dandelions, tulips and orchids: evidence for the existence of low-sensitive, medium-sensitive and high-sensitive individuals (Lionetti et al., 2018)
 
 Recent research suggests that **environmental sensitivity**—the ability to process and react to our surroundings—is a trait that varies significantly across the human population. While traditional theories categorized people into just two groups, the resilient **"dandelions"** and the highly reactive **"orchids,"** this study identifies a third common group known as **"tulips"** who possess a moderate level of sensitivity. Through an analysis of the **Highly Sensitive Person (HSP) scale**, the authors demonstrate that sensitivity is a **continuous and normally distributed trait**, yet individuals naturally cluster into these three distinct categories. High-sensitivity individuals, or orchids, tend to show greater **emotional reactivity** to both positive and negative stimuli and often score higher in **neuroticism** and lower in **extraversion**. Ultimately, understanding these categories helps explain why some people are more likely to thrive under ideal conditions or benefit more deeply from **psychological interventions** than others.
 
+Link: https://doi.org/10.1038/s41398-017-0090-6
+
 ### Synaesthesia: a distinct entity that is an emergent feature of adaptive neurocognitive differences (Ward, 2019)
 
 In this article, Jamie Ward proposes that synaesthesia is a **distinct neurocognitive entity** rather than a mere extension of typical human perception. While individuals may share a **probabilistic synaesthetic disposition** involving specific genetic and neurological "ingredients," the actual manifestation of synaesthetic experiences functions as a **binary state** that sets these individuals apart. A central theme is the **dose-like effect** of the condition, where the number of synaesthetic types a person possesses predicts more extreme variations in **sensory sensitivity, mental imagery, and attention to detail**. Ward argues that synaesthesia likely evolved as an **adaptive "spandrel,"** meaning the colorful sensory associations are accidental by-products of a highly efficient brain architecture optimized for **enhanced memory and perception**. Ultimately, the text challenges traditional definitions of "normality," suggesting that synaesthesia represents one of several **distinct neurodevelopmental trajectories** that offer unique ways of experiencing the world.
+
+Link: https://doi.org/10.1098/rstb.2018.0351
 
 ### Tactile Perception in Adults with Autism: a Multidimensional Psychophysical Study (Cascio et al., 2008)
 
@@ -190,6 +224,8 @@ This research study investigates how **high-functioning adults with autism** pro
 
 ### The relationship between sensory processing sensitivity and Attention Deficit Hyperactivity Disorder traits: a spectrum approach (Panagiotidi et al., 2020)
 This research article explores the **positive correlation between sensory processing sensitivity (SPS) and ADHD traits** in a non-clinical adult population. By surveying 274 participants, the authors demonstrate that individuals who report more significant symptoms of inattention and hyperactivity also tend to experience **heightened sensitivity to internal and external stimuli**. The study suggests that these **atypical sensory experiences** may be a fundamental part of the ADHD phenotype, potentially linked to a biological inability to effectively filter or "gate" irrelevant information. Ultimately, the researchers argue that viewing ADHD through a **spectrum approach** clarifies how sensory reactivity impacts behavioral regulation, which may lead to more targeted, **sensory-based therapeutic interventions** in the future.
+
+Link: https://doi.org/10.1016/j.psychres.2020.113477
 
 ### An extended case study on the phenomenology of sequence-space synesthesia (Gould et al., 2014)
 
@@ -203,6 +239,8 @@ This study utilizes a **turbulence dynamics framework** to challenge traditional
 
 This research article investigates **crossmodal correspondences**, which are the surprising but consistent ways that humans map unrelated sensory features, such as linking high-pitched sounds with small, angular shapes. By employing the **implicit association test (IAT)**, the authors successfully replicated classic sound-symbolism effects and discovered new associations between auditory waveforms and visual roundedness. The study concludes that these mappings occur **automatically and rapidly**, functioning independently of selective attention or multisensory integration. Ultimately, the findings suggest a **unique supramodal mechanism** that exists in non-synaesthetic individuals, likely reflecting how our brains have evolved to process the statistical regularities of the physical world.
 
+Link: https://doi.org/10.1007/s00221-012-3140-6
+
 ### The Phenomenology of Synaesthesia (Ramachandran & Hubbard, 2003)
 In this article, researchers V.S. Ramachandran and E.M. Hubbard examine synaesthesia, a neurological condition where stimulation in one sense triggers an automatic, involuntary experience in another. The authors argue that this is a **genuine sensory phenomenon** caused by **neural cross-activation** between brain regions, rather than a mere memory association or metaphorical expression. By distinguishing between lower synaesthetes, who react to physical shapes, and higher synaesthetes, who respond to abstract concepts, the text illustrates how these unique brain connections follow systematic, non-random patterns. Ultimately, the study suggests that understanding synaesthesia provides a "window" into broader human mysteries, including the evolution of language, the nature of abstract metaphor, and the biological basis of subjective experience.
 
@@ -212,11 +250,15 @@ This research investigates how the symptoms of autism spectrum disorder (ASD) em
 
 ### On the Ontological Status of Autism: the ‘Double Empathy Problem’ (Milton, 2012)
 
-Damian Milton’s seminal paper challenges the traditional psychological view of autism as a personal deficit, introducing the **double empathy problem** to describe the fundamental breakdown in understanding between people with different neurological dispositions. The text argues that social difficulties are not located solely within the autistic individual but are a **mutual failure of reciprocity** occurring when two people with divergent life experiences and perceptions attempt to communicate. By highlighting how non-autistic people often fail to accurately read or empathize with autistic perspectives, Milton critiques the **pathologization of difference** and the "normalisation" agendas that dominate current clinical and educational practices. Ultimately, the work seeks to empower the **invisible autistic voice** by reframing social interaction as a shared responsibility, suggesting that true inclusion requires **bilateral effort and cultural humility** rather than the modification of one group to suit the norms of another. *Curator Note - See also [Empathy-Attunement](Empathy-Attunement.md) as well has [Human-Consciousness](Human-Consciousness.md). This study also helps address the "broken mirror hypothesis," as well as claims surrounding autistic people lacking empathy, or lacking a theory of mind*
+Damian Milton’s seminal paper challenges the traditional psychological view of autism as a personal deficit, introducing the **double empathy problem** to describe the fundamental breakdown in understanding between people with different neurological dispositions. The text argues that social difficulties are not located solely within the autistic individual but are a **mutual failure of reciprocity** occurring when two people with divergent life experiences and perceptions attempt to communicate. By highlighting how non-autistic people often fail to accurately read or empathize with autistic perspectives, Milton critiques the **pathologization of difference** and the "normalisation" agendas that dominate current clinical and educational practices. Ultimately, the work seeks to empower the **invisible autistic voice** by reframing social interaction as a shared responsibility, suggesting that true inclusion requires **bilateral effort and cultural humility** rather than the modification of one group to suit the norms of another.
+
+> **Curator note:** See also [Empathy-Attunement](Empathy-Attunement.md) as well as [Human-Consciousness](Human-Consciousness.md). This study also helps address the "broken mirror hypothesis," as well as claims surrounding autistic people lacking empathy or lacking a theory of mind.
 
 ### The misclassification of autistic writing as AI-generated (Chambers & Kelley, 2026)
 
-This research paper investigates an **empirical bias** in AI-detection software, specifically exploring how these tools frequently **misidentify writing by autistic individuals** as machine-generated. By comparing a massive corpus of Reddit posts from autism-focused communities against general discussion groups, the authors found that likely-autistic authors are **disproportionately flagged** by detection models even when textual features like word count are normalized. The study highlights how the **formulaic or pedantic styles** often associated with autistic neurodivergence can mirror the statistical patterns AI detectors look for, leading to **harmful false accusations** in academic and professional settings. Ultimately, the text argues that the widespread use of these **unreliable and biased tools** creates significant ethical risks and social barriers for marginalized groups. *Curator Note - see [Historical Affective Computing](Histocial%20Affective%20Computing.md) for why this might occur*
+This research paper investigates an **empirical bias** in AI-detection software, specifically exploring how these tools frequently **misidentify writing by autistic individuals** as machine-generated. By comparing a massive corpus of Reddit posts from autism-focused communities against general discussion groups, the authors found that likely-autistic authors are **disproportionately flagged** by detection models even when textual features like word count are normalized. The study highlights how the **formulaic or pedantic styles** often associated with autistic neurodivergence can mirror the statistical patterns AI detectors look for, leading to **harmful false accusations** in academic and professional settings. Ultimately, the text argues that the widespread use of these **unreliable and biased tools** creates significant ethical risks and social barriers for marginalized groups.
+
+> **Curator note:** See [Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md) for context on why this might occur.
 
 ### Comparing Physical Intimacy and Romantic Relationships of Autistic and Non-autistic Adults: A Qualitative Analysis (Sala et al., 2023)
 
@@ -226,6 +268,8 @@ This research paper explores how autistic and non-autistic adults experience phy
 
 This study investigates the lived experiences of autistic individuals to challenge the traditional empathy deficit narrative, which suggests that autism is defined by a lack of emotional connection. Through qualitative surveys with 76 participants, the researchers identified a heterogeneity of empathic experience, discovering that many autistic people actually report hyper-empathy so intense it becomes physically and emotionally overwhelming. The findings highlight that while some may struggle with the cognitive detection of social cues, their affective resonance is often profound, particularly when directed toward animals or other autistic people via the "double empathy problem" framework. Ultimately, the text argues that the harmful stereotype of the "unfeeling" autistic person persists because autistic empathy is frequently expressed through non-traditional norms or masked due to the immense effort required to navigate a neurotypical world.
 
+Link: https://doi.org/10.1089/aut.2023.0001
+
 ### Neurodivergent intersubjectivity: Distinctive features of how autistic people create shared understanding (Heasman & Gillespie, 2019)
 
 This research article challenges the traditional "deficit" model of autism by examining how autistic individuals successfully build social connections with one another. By analyzing video-recorded gaming sessions, the authors identify a unique form of neurodivergent intersubjectivity that thrives outside of conventional neurotypical social expectations. The study highlights two primary features of this social style: a generous assumption of common ground, which uses specific cultural references to spark rapid rapport, and a low demand for coordination, which allows interactions to remain positive even when dialogue becomes fragmented or disjointed. Ultimately, the text argues that autistic sociality is a functional and creative system of relating that should be understood as a meaningful difference rather than a failure to meet standard social norms.
@@ -234,13 +278,19 @@ This research article challenges the traditional "deficit" model of autism by ex
 
 This academic study explores how autistic adults experience social connections differently depending on whether their friends and family are autistic or neurotypical. Through qualitative interviews, the researchers identify that interacting with non-autistic people often requires exhausting camouflaging and navigating a "double-empathy problem" where mutual understanding is difficult to achieve. In contrast, the participants reported a profound sense of belonging and ease when in "autistic spaces," where they felt they could be their authentic selves without the pressure to conform to majority social norms. Ultimately, the text argues that fostering autistic-led social opportunities and peer support is vital for improving the mental health and resilience of the autistic community.
 
+Link: https://doi.org/10.1177/1362361320908976
+
 ### Autistic peer-to-peer information transfer is highly effective (Crompton et al., 2020)
 
 This research paper explores the "double empathy problem" by investigating whether social communication difficulties in autism arise from personal deficits or a mismatch in neurotypes. By using a diffusion chain technique to pass a story along sequences of participants, the authors compared how well information was preserved among all-autistic, all-non-autistic, and mixed groups. The results demonstrated that autistic peers share information with one another just as effectively as non-autistic peers do, yet communication significantly breaks down and rapport declines in mixed-neurotype pairs. Ultimately, the study challenges traditional medical views of autistic social impairment, suggesting instead that autistic individuals possess effective, unique interaction styles that are simply different from those of the non-autistic majority.
 
+Link: https://doi.org/10.1177/1362361320919286
+
 ### Camouflaging Autism in Pursuit of Friendship and Intimate Relationships: A Systematic Review (Ridgway et al., 2025)
 
 This academic review challenges the Social Motivation Theory by demonstrating that many autistic individuals possess a deep, inherent desire for social connection despite facing significant interactional barriers. To bridge the gap between their natural communication styles and societal expectations, these individuals often employ camouflaging, a taxing process of mimicking non-autistic behaviors to secure friendships and intimate relationships. However, the study concludes that while this strategy is born from a genuine drive to belong, it is frequently ineffective and exhausting, often resulting in superficial connections that lack authenticity and emotional depth. To improve long-term well-being, the authors advocate for shifting the burden of adjustment away from the individual and toward environmental modifications and increased neurodiversity awareness among the general public.
+
+Link: https://doi.org/10.1089/aut.2023.0160
 
 ### Communication in Autistic Adults: An Action Focused Review (Marchena et al., 2025)
 
@@ -254,11 +304,15 @@ This scoping review investigates the **detrimental relationship between autistic
 
 Savant syndrome is an **extraordinary condition** where individuals with significant developmental disabilities possess an **"island of genius"** that stands in sharp contrast to their overall functional limitations. This text explores the **phenomenology and history** of the disorder, noting that while it is frequently associated with **autism**, it can also be triggered by **central nervous system injuries** or appear as an acquired trait. A central theme is that all savant skills, whether in music, art, or mathematics, are inextricably linked to **prodigious, deep memory** and often involve a compensatory **shift in brain dominance** from the left to the right hemisphere. Ultimately, the author advocates for a **"train the talent"** educational approach, suggesting that nurturing these unique strengths can serve as a bridge to improved social and communication skills while revealing the **latent potential** within the human brain.
 
+Link: https://doi.org/10.1098/rstb.2008.0326
+
 ### Diminished Interoceptive Awareness in Attention-Deficit/ Hyperactivity Disorder: A Systematic Review (Bruton et al., 2025)
 
 This source reviews existing literature to investigate **diminished interoceptive awareness**, or the reduced ability to perceive internal bodily states, in individuals with **attention-deficit/hyperactivity disorder (ADHD)**. The paper systematically evaluates how different dimensions of interoception—including accuracy, sensibility, and awareness—correlate with **core ADHD symptoms** such as inattention, hyperactivity, impulsivity, executive dysfunction, and emotional dysregulation. By synthesizing findings from both clinical diagnoses and general population studies, the review highlights that **impaired interoceptive processing** frequently accompanies ADHD across various age groups. Ultimately, the authors conclude that targeting these sensory deficits through **mind-body interventions** could provide a promising new avenue for **improving self-regulation and treatment outcomes** in patients.
 
 ### Alexithymia, not autism, is associated with impaired interoception (Shah et al., 2016)
 This research study investigates whether **difficulties sensing internal bodily states**, known as atypical interoception, stem from **Autism Spectrum Disorder** or from a frequently co-occurring condition called **alexithymia**, which involves trouble identifying emotions through physical sensations. Across two separate experiments involving both typical adults and clinically diagnosed participants, the authors evaluated participants' heartbeat-tracking accuracy while controlling for various confounding factors like anxiety, depression, and time estimation abilities. The findings demonstrate that **alexithymia, not autism, is directly linked to impaired internal body awareness**, revealing that previous assumptions about autism and interoception must be reconsidered. Ultimately, the paper highlights the critical need to **account for co-occurring alexithymia** when studying clinical populations and diagnosing emotional or physiological symptoms.
+
+Link: https://doi.org/10.1016/j.cortex.2016.03.021
 
 ## SEE ALSO - [Relationships-Intimacy (General)](Relationships-Intimacy%20%28General%29.md)

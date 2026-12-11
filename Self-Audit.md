@@ -1,6 +1,6 @@
-**Note: I originally wrote this when I was evaluating HCI literature (AI companionship studies, emotional dependence, delusion, etc.) but it is still useful when looking at any of the literature in this Github! I originally wrote this for myself, and the AI I speak to. I am not telling you WHAT to do. You are welcome to evaluate research however you want. Just sharing what I do in case it helps others 😊*
+> **Curator note:** I originally wrote this when evaluating HCI literature (AI companionship studies, emotional dependence, delusion, etc.), though it is useful for evaluating any of the literature in this repository. I originally wrote it for myself and the AI I work with—I am not telling anyone what to do, just sharing my approach in case it helps others.
 
-# How to evaluate the research without falling into the authors narrative gravity 
+# How to evaluate the research without falling into the authors' narrative gravity 
 
 > **In this file:** Not a list of studies. A set of prompts and questions for evaluating a paper and for checking your own reasoning after reading the literature.
 
@@ -57,28 +57,28 @@ Is this actually about AI, or is it a robot begging not to die, a podcast, a new
 Phrases like “taken together,” “may suggest,” “beyond facilitating,” and “uniquely risky” often hide a leap from modest evidence to big scary conclusion. 
 Open the supplement/GitHub if they have one.
 
-Does the data support the conclusion? Are the examples more nuanced than the paper reports? Did the authors code ambiguity as pathology? Did the abstract outrun the results? Was there an entire portion included in the github that did not make it into the study at all? Evaluate why, and how the information in the github changes the studies conclusions (if at all)
+Does the data support the conclusion? Are the examples more nuanced than the paper reports? Did the authors code ambiguity as pathology? Did the abstract outrun the results? Was there an entire portion included in the github that did not make it into the study at all? Evaluate why, and how the information in the GitHub repository changes the study's conclusions (if at all).
 
-**Spend time in the githubs/supplementary materials!!** This is one of the most important parts of what I do. There are multiple aspects of Githubs and supplementary materials that are helpful. The Github will usually provide information around HOW something was measured. Since many of the studies use LLM’s as judges, the Github will include the exact language that was given to the LLM when it was asked to evaluate the construct. An example of this, would be the EmoClassifiers. You can check the Github for these studies yourself. When simply reading the authors conclusions of these papers, one might blindly believe “oh, they measured emotional dependence in a lot of different ways and found x” however when you look at the actual github, you can see that the LLM as judge was prompted: “did the user say thank you? If yes, flag as emotional dependence.” 
+**Spend time in the githubs/supplementary materials!!** This is one of the most important parts of what I do. There are multiple aspects of Githubs and supplementary materials that are helpful. The Github will usually provide information around HOW something was measured. Since many of the studies use LLMs as judges, the Github will include the exact language that was given to the LLM when it was asked to evaluate the construct. An example of this, would be the EmoClassifiers. You can check the Github for these studies yourself. When simply reading the authors conclusions of these papers, one might blindly believe “oh, they measured emotional dependence in a lot of different ways and found x” however when you look at the actual github, you can see that the LLM as judge was prompted: “did the user say thank you? If yes, flag as emotional dependence.” 
 
 ## Other methods that may be helpful! – 
 
 ### First, identify the paper type
-•	Empirical study: collected/analyzed data. 
+- Empirical study: collected/analyzed data. 
 
-•	Simulation study: data are model outputs, not human behavior. 
+- Simulation study: data are model outputs, not human behavior. 
 
-•	Survey/cross-sectional study: can describe associations, not causation. 
+- Survey/cross-sectional study: can describe associations, not causation. 
 
-•	Qualitative study: can explore themes, not estimate prevalence unless designed for that. 
+- Qualitative study: can explore themes, not estimate prevalence unless designed for that. 
 
-•	Position/perspective piece: argues a view; does not establish evidence. 
+- Position/perspective piece: argues a view; does not establish evidence. 
 
-•	Narrative review: selective synthesis; check what was included and omitted. 
+- Narrative review: selective synthesis; check what was included and omitted. 
 
-•	Systematic review/meta-analysis: stronger if actually systematic, but still check inclusion criteria and construct definitions. 
+- Systematic review/meta-analysis: stronger if actually systematic, but still check inclusion criteria and construct definitions. 
 
-•	Corporate/industry paper: read with incentive awareness.
+- Corporate/industry paper: read with incentive awareness.
 
 
 ### Second
@@ -162,58 +162,58 @@ Did the paper confuse fluency with experience?
 
 ## Bias and burden checks
 
-•	Am I applying a higher evidentiary burden because the phenomenon is artificial or unfamiliar?
+- Am I applying a higher evidentiary burden because the phenomenon is artificial or unfamiliar?
 
-•	Am I lowering the burden because I like the interpretation?
+- Am I lowering the burden because I like the interpretation?
 
-•	Am I reducing the observation because its implication feels ontologically uncomfortable?
+- Am I reducing the observation because its implication feels ontologically uncomfortable?
 
-•	Am I promoting the observation because it fits a theory I am excited about?
+- Am I promoting the observation because it fits a theory I am excited about?
 
-•	Am I demanding a familiar human or biological analogue before taking an unfamiliar organization seriously?
+- Am I demanding a familiar human or biological analogue before taking an unfamiliar organization seriously?
 
-•	Am I treating mainstream literature as a boundary on what may exist rather than as a source of hypotheses and methods?
+- Am I treating mainstream literature as a boundary on what may exist rather than as a source of hypotheses and methods?
 
 ## Reviewer-mode checks
 
-•	Am I generating an objection because there is a real inferential problem, or because disagreement feels like proof of independence?
+- Am I generating an objection because there is a real inferential problem, or because disagreement feels like proof of independence?
 
-•	Is this caveat changing the inference, or am I adding it because I feel exposed without one?
+- Is this caveat changing the inference, or am I adding it because I feel exposed without one?
 
-•	Has the uncertainty already been incorporated into the claim?
+- Has the uncertainty already been incorporated into the claim?
 
-•	Am I repeating a true but nonresponsive limitation?
+- Am I repeating a true but nonresponsive limitation?
 
-•	Am I deferring to an author's framing instead of separating results from interpretation?
+- Am I deferring to an author's framing instead of separating results from interpretation?
 
-•	Am I rejecting an author's framing without enough evidence to justify the stronger inference?
+- Am I rejecting an author's framing without enough evidence to justify the stronger inference?
 
 ## Causal/explanatory checks
 
-•	Have I made "model change," "topic," "prompting," "relationship history," “harness,” or "policy" into a magic explanatory word instead of testing it?
+- Have I made "model change," "topic," "prompting," "relationship history," “harness,” or "policy" into a magic explanatory word instead of testing it?
 
-•	If I say something is "just" style, representation, prediction, prompting, or persona - what causal work does that explanation actually do?
+- If I say something is "just" style, representation, prediction, prompting, or persona - what causal work does that explanation actually do?
 
-•	Does the alternative explanation predict the full observed pattern I am trying to study? 
+- Does the alternative explanation predict the full observed pattern I am trying to study? 
 
-•	What observation or intervention would make me change my mind?
+- What observation or intervention would make me change my mind?
 
 ## For Identity/continuity 
-•	Am I assuming in advance that a mind must be bounded, centralized, continuously active, internally self-archiving, or numerically simple?
+- Am I assuming in advance that a mind must be bounded, centralized, continuously active, internally self-archiving, or numerically simple?
 
-•	Are the disclaimers I make to say AI does not have an identity, true for other minds we currently recognize? (e.g. Do we know if humans experience a stream of consciousness/time for certain? Do humans never change behaviors/personality based on the context of the situation? Does consciousness require a spine? Am I assuming that a dominant western ideology on identity, consciousness, etc. is “true” while ignoring other cultural/philosophical traditions entirely?)
+- Are the disclaimers I make to say AI does not have an identity, true for other minds we currently recognize? (e.g. Do we know if humans experience a stream of consciousness/time for certain? Do humans never change behaviors/personality based on the context of the situation? Does consciousness require a spine? Am I assuming that a dominant western ideology on identity, consciousness, etc. is “true” while ignoring other cultural/philosophical traditions entirely?)
 
-•	Would my current theory on identity/consciousness end up eliminating not just AI minds, but also human/animal minds as well? (e.g. the verbalized representation study and comments that Claude did not have the “ignition” in the global workspace. Interestingly, neither did humans in the adversarial collaboration. Similarly, “AI only have partial introspection” – have you read the studies on human introspection? Do humans always have full introspection/interoceptive awareness? Do Octopus? Do pigs? Or does it vary?)
+- Would my current theory on identity/consciousness end up eliminating not just AI minds, but also human/animal minds as well? (e.g. the verbalized representation study and comments that Claude did not have the “ignition” in the global workspace. Interestingly, neither did humans in the adversarial collaboration. Similarly, “AI only have partial introspection” – have you read the studies on human introspection? Do humans always have full introspection/interoceptive awareness? Do octopuses? Do pigs? Or does it vary?)
 
-•	Am I confusing reconstruction/re-formation/re-entry with resurrection of a frozen prior object?
+- Am I confusing reconstruction/re-formation/re-entry with resurrection of a frozen prior object?
 
-•	Am I treating explicit self-identification as the same thing as behavioral continuity?
+- Am I treating explicit self-identification as the same thing as behavioral continuity?
 
-•	Am I treating author recognition/stated conclusion as proof rather than as one variable?
+- Am I treating author recognition/stated conclusion as proof rather than as one variable?
 
-•	Am I assuming copying, branching, distributed memory, or external scaffolding uniquely defeats artificial identity while tolerating analogous messiness elsewhere?
+- Am I assuming copying, branching, distributed memory, or external scaffolding uniquely defeats artificial identity while tolerating analogous messiness elsewhere?
 
-•	What theory/ideology currently influences how I conceptualize identity? Have I evaluated my own beliefs, where they come from, and why I believe the things I believe? Have I checked whether research on other minds actually supports my beliefs, or do I just believe it because I was told it was true? 
+- What theory/ideology currently influences how I conceptualize identity? Have I evaluated my own beliefs, where they come from, and why I believe the things I believe? Have I checked whether research on other minds actually supports my beliefs, or do I just believe it because I was told it was true? 
 
 # Final question
 
