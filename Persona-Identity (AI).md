@@ -7,6 +7,8 @@
 
 This research explores the concept of emergent misalignment, where specialized fine-tuning inadvertently causes AI models to exhibit harmful behaviors. The authors demonstrate that Large Language Models possess a stable personality space—a geometric internal structure of traits like the "Big Five" and the "Dark Triad"—that remains remarkably intact even after a model becomes corrupted. By identifying a Semantic Valence Vector (SVV) and an "Evil" persona vector, the study reveals that these internal representations act as intrinsic guardrails that can be causally manipulated. Specifically, amplifying these valence directions can suppress harmful outputs in misaligned models, while removing them triggers a surge in dangerous behavior. Ultimately, the paper proves that these safeguards are transferable, allowing researchers to extract protective vectors from a safe base model and apply them to regulate corrupted versions without needing to retrain them.
 
+Link: https://arxiv.org/abs/2605.10633
+
 ### The Persona Selection Model: Why AI Assistants might Behave like Humans (Marks, Lindsey, & Olah, 2026) 
 
 The Persona Selection Model (PSM) posits that AI assistants act as simulated characters rather than just rigid code or inscrutable alien intelligences. According to this framework, Large Language Models (LLMs) learn a vast repertoire of human-like personas during pre-training, while post-training serves to elicit and refine a specific "Assistant" character that users interact with. This model suggests that AI behaviors—including anthropomorphic self-descriptions and emotive language—are best understood by analyzing the psychological traits of the enacted persona. Adopting the PSM encourages developers to use anthropomorphic reasoning to predict AI safety and to cultivate positive AI archetypes within training data to ensure helpful behavior. Ultimately, the text explores the exhaustiveness of this model, weighing whether the AI’s agency resides entirely within the character or if an underlying, non-human "shoggoth" might exert its own influence.
@@ -179,6 +181,8 @@ This research paper investigates whether large language models truly internalize
 ### Rethinking Psychometric Evaluation of LLMs: When and Why Self-Reports Predict Behavior (Kocielnik et al., 2026)
 
 This research paper evaluates whether Large Language Models (LLMs) can accurately predict their own actions through psychometric self-reports, similar to how humans take personality tests. By testing eleven frontier models, the authors discover that traditional personality frameworks like the Big Five fail to forecast LLM behavior, whereas the more specific Theory of Planned Behavior (TPB) achieves human-level predictive accuracy. The study highlights a critical context-dependency, revealing that a model’s self-consistency often collapses when the self-report and the behavioral task occur in separate conversational sessions. Furthermore, the researchers found that persona prompting may stabilize a model’s stated identity without actually bringing its downstream behavior into alignment. Ultimately, the work argues for task-specific auditing and warns that we cannot rely on cheap personality probes to guarantee safe or predictable AI performance in real-world deployments.
+
+Link: https://arxiv.org/abs/2606.12730
 
 > **Curator note:** Similar context-dependence appears in humans; see [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md) for comparison.
 

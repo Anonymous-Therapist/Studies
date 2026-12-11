@@ -6,6 +6,9 @@
 ### Action Selection and Mental Transformation Based on a Chain of Forward Models (Hoffmann et al., 2004)
 This study investigates how **concatenated forward models** can empower an autonomous robot to perform **goal-directed action planning** and **spatial mental transformations** without relying on external teachers or memory. By training a neural network on visual and motor data gathered through random exploration, the system learns to **anticipate sensory changes** resulting from specific movement commands over multiple time steps. The researchers successfully apply this chained architecture to two primary tasks: optimizing motor sequences to reach specific spatial targets and internally simulating rotations to **judge spatial positioning**, such as determining whether the robot rests at the center of a circle. Furthermore, the paper provides theoretical and experimental analyses demonstrating that **prediction errors accumulate linearly** rather than exponentially, a phenomenon aided by the constraints of a low-dimensional sensory manifold.
 
+Link: https://www.semanticscholar.org/paper/52e3626220f9674feb0b7fdf6a030de8e6cfb78a
+Published version (DOI): https://doi.org/10.7551/mitpress/3122.003.0026
+
 ### Detailed balance in large language model-driven agents (Yang Song et al., 2025) 
 
 This research paper introduces a novel theoretical framework to understand Large Language Model (LLM) agents by applying the least action principle from classical physics to their decision-making processes. By analyzing state transitions as a Markov process, the authors discovered that these AI systems naturally follow a detailed balance condition, suggesting their macroscopic behavior mirrors that of physical systems in equilibrium. The study posits that LLMs do not merely follow rigid rules but instead move toward states that minimize an underlying potential function, which quantifies the "quality" or goal-closeness of a given state. Through experiments with various models like GPT-5 and Claude-4, the researchers demonstrate that this macroscopic physical law allows for a predictable, quantifiable science of AI dynamics that remains consistent across different model architectures. Ultimately, this work seeks to move the field of AI agents from heuristic engineering toward a rigorous branch of statistical physics.
@@ -33,6 +36,8 @@ This paper investigates whether internal states in large language models can be 
 ### Emotional Preferences as Goal-Priority Regulation (Liu et al., 2026)
 
 This research introduces a novel computational framework where emergent emotional preference acts as a state-dependent regulator for artificial agents facing competing objectives. By decoupling the system into a pretrained inner multi-objective controller and an outer preference generator, the agent learns to autonomously adjust the priority of goals like energy, safety, or achievement to satisfy a high-level survival task. This architecture treats "emotions" not as simple labels, but as functional mechanisms that dynamically reorganize behavioral priorities based on environmental context. Empirical results demonstrate that this approach achieves contextual priority switching and outperforms fixed-preference strategies, providing a bridge between psychological goal-directed theories of emotion and reinforcement learning. Furthermore, the authors provide a mathematical characterization of the optimality gap, proving that the agent's performance is fundamentally limited by the representational richness of its internal behavioral repertoire.
+
+Link: https://arxiv.org/html/2608.27072v1
 
 ### An Investigation of Model-Free Planning (Guez et al., 2019)
 

@@ -31,7 +31,6 @@ To read a summary, open the linked home file and search for the title.
 
 - Valence Lens: An Internal Valence Signal That Scales When Self-Report Does Not (Singh & Shukla, 2026)
 - Let's Not Be Rude to AI: Eliciting and Probing AI Discomfort and Distress (Singh et al., 2026)
-- What shape is anger when nothing has a body? (Guicheney, 2026)
 - Emotion Interpretability Across Large Language Models (Tessera et al., 2026)
 
 ## In [Introspection](Introspection.md)

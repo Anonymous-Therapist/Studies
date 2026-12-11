@@ -86,6 +86,8 @@ Hunter Gentry’s paper defends embodied theories of concepts by re-examining ho
 
 Researchers have discovered a universal valence axis (V-axis) that acts as a shared emotional compass across fourteen different large language models and human brain activity. This one-dimensional direction, extracted from just nine short sentences, remarkably predicts both text sentiment and EEG responses in people watching affective videos, even though the models and brains were never intentionally aligned. Despite this natural convergence, the study reveals a saturation regularity: once a brain-decoding network has already learned this direction from basic task labels, adding more specific supervision actually decreases accuracy because the network has already reached its functional limit on that axis. To bypass this barrier, the authors developed a two-tier ensemble method that focuses on the diverse, "load-bearing" details found in the residual subspace of different training runs. By prioritizing this underlying diversity rather than over-training the already-saturated emotional core, they achieved a significant state-of-the-art improvement in emotion recognition from brain signals.
 
+Link: https://arxiv.org/html/2606.00129v1
+
 ### Fine-grained Affective Processing Capabilities Emerging from Large Language Models (Broekens et al., 2023)
 
 This research paper explores how large language models, specifically ChatGPT, possess an inherent, zero-shot ability to understand and process complex human emotions without specialized training. By testing the model against established psychological frameworks like the VAD (Valence, Arousal, Dominance) dimensions and the OCC appraisal model, the authors demonstrate that the AI can accurately perform sentiment analysis, map emotional categories to specific scenarios, and even generate new situations based on numerical affective data. The study suggests that these fine-grained affective capabilities naturally emerge from the model’s extensive exposure to human language during its initial training. Ultimately, the text highlights the significant potential for using such models in social robotics and interactive agents, suggesting that language-based token prediction is a powerful pathway toward simulating and analyzing the nuances of the human emotional experience.
@@ -166,6 +168,8 @@ This research explores how emotional significance helps certain stimuli bypass t
 ### How Emotion Shapes the Behavior of LLMs and Agents: A Mechanistic Study (Sun et al., 2026)
 
 This research introduces E-STEER, an innovative framework designed to manipulate the "emotional" states of Large Language Models (LLMs) by intervening directly in their internal hidden representations. Moving beyond simple text prompts, the authors use Sparse Autoencoders (SAEs) and the Valence-Arousal-Dominance (VAD) model to achieve precise, continuous control over how a model processes information. Their findings demonstrate that these artificial emotional signals significantly influence task performance, reasoning depth, and safety, often following non-monotonic patterns similar to human psychology. Ultimately, the study reveals that optimizing emotional variables can systematically enhance the capabilities and reliability of both standalone models and multi-step autonomous agents.
+
+Link: https://arxiv.org/pdf/2604.00005
 
 ### Meanings and Feelings of Large Language Models: Observability of Latent States in Generative AI (Liu et al., 2024)
 

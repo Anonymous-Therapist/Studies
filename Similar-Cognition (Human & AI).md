@@ -30,6 +30,8 @@ This research paper investigates the fundamental differences between how artific
 
 Researchers have discovered a universal valence axis (V-axis) that acts as a shared emotional compass across fourteen different large language models and human brain activity. This one-dimensional direction, extracted from just nine short sentences, remarkably predicts both text sentiment and EEG responses in people watching affective videos, even though the models and brains were never intentionally aligned. Despite this natural convergence, the study reveals a saturation regularity: once a brain-decoding network has already learned this direction from basic task labels, adding more specific supervision actually decreases accuracy because the network has already reached its functional limit on that axis. To bypass this barrier, the authors developed a two-tier ensemble method that focuses on the diverse, "load-bearing" details found in the residual subspace of different training runs. By prioritizing this underlying diversity rather than over-training the already-saturated emotional core, they achieved a significant state-of-the-art improvement in emotion recognition from brain signals.
 
+Link: https://arxiv.org/html/2606.00129v1
+
 > **Curator note:** See [Emotions](Emotions.md) and [Emotion-Valence-Attention](Emotion-Valence-Attention.md) for more.
 
 ### Parallel hierarchical encoding of linguistic representations in the human auditory cortex and recurrent automatic speech recognition systems (Keshishian et al., 2025)
