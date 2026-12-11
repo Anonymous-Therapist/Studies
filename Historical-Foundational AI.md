@@ -102,6 +102,8 @@ The provided text outlines the foundational concepts of Gödel machines, which r
 ### A Cognitive Architecture that Combines Internal Simulation with a Global Workspace (Shanahan, 2006)
 This paper proposes a **brain-inspired cognitive architecture** that unifies **global workspace theory** and the **simulation hypothesis** to engineer a conscious, imaginative, and emotional robot controller. Rather than relying on traditional logic-based symbols, the system utilizes **viewer-centred analogical representations** and **recurrent cascades of attractor networks** to mirror biological neural processing. By incorporating **parallel computation** alongside a **global broadcast mechanism**, the artificial agent can mentally rehearse potential sensorimotor trajectories offline. Furthermore, action selection is dynamically **mediated by affect**, allowing the robot to evaluate hypothetical futures and anticipate rewards or threats before executing physical behavior. Ultimately, the research bridges cognitive science and artificial intelligence by demonstrating that contemporary theories of consciousness can be successfully implemented to achieve **human-level cognitive prowess** in autonomous agents.
 
+Link: https://bernardbaars.pbworks.com/f/ShanahanConCog.pdf
+
 > **Curator note:** See also [Interpretability](Interpretability.md)—specifically "Verbalizable Representations Form a Global Workspace in Language Models" (Gurnee et al., 2026) and related J-space literature.
 
 ### Computational intelligence based architecture for cognitive agents (Lawniczaka et al., 2010)

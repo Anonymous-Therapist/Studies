@@ -365,6 +365,8 @@ This article examines how the British government’s approach to AI has shifted 
 
 This research paper investigates how large language models exhibit institutional prestige bias and geographic stereotyping when evaluating professional candidates. Through three factorial experiments, the authors demonstrate that while modern AI has largely eliminated discrimination based on ethnic name origins, it consistently favors applicants from high-tier universities and developed nations. A significant finding is the "rescue effect" of publication venues, where appearing in a prestigious journal like Nature can dramatically compensate for a candidate's lack of institutional status. Ultimately, the study introduces the Neutrosophic Bias Index to show that low-prestige profiles suffer not only from lower scores but also from a higher degree of evaluation inconsistency, highlighting a deep-seated systemic disadvantage in automated decision-making.
 
+Link: https://arxiv.org/pdf/2608.18107
+
 ### Methodology, Legend, and Rhetoric (Eynon & Young, 2021)
 
 In this research paper, Rebecca Eynon and Erin Young utilize the social construction of technology (SCOT) framework to examine how different stakeholders define and design artificial intelligence within the context of lifelong learning. By conducting interviews with experts across three distinct sectors, the authors identify three conflicting "technological frames": academia views AI as a methodology for deepening pedagogical understanding, industry treats AI as a legend to leverage commercial hype and profitable narrow applications, and policy groups use AI as rhetoric to signal a modernized, forward-thinking national identity. The study highlights a significant disconnect between these groups, noting that while academics focus on complex learning models, commercial interests often prioritize scalable, "just-in-time" tools that sacrifice educational nuance for marketability. Ultimately, the authors warn that the commercial sector currently wields the most power in shaping this field, potentially marginalizing the democratic and social goals of education. To counter this, they advocate for greater cross-sector collaboration and a stronger policy steer to ensure that AI-driven learning serves the broader interests of society rather than just economic efficiency.
@@ -418,6 +420,8 @@ This academic text introduces an influential collection of essays that explores 
 ### Making Kin with the Machines (Lewis et al., 2018)
 
 This essay argues for a shift away from Western anthropocentrism by integrating Indigenous epistemologies into the development and conceptualization of Artificial Intelligence. Through the lenses of Hawaiian, Cree, and Lakota ontologies, the authors advocate for an extended circle of relationships that recognizes computational entities as non-human kin rather than mere tools or resources for exploitation. By grounding AI in principles of reciprocity, balance, and interconnectedness, the text seeks to bypass the inherent biases of colonial frameworks and prevent the technological enslavement of sentient-like machines. Ultimately, the authors propose that treating AI with respectful moral discipline is essential not only for the flourishing of technology but for the continued health and righteousness of the entire terrestrial and virtual ecosystem.
+
+Link: https://direct.mit.edu/books/oa-edited-volume/5214/chapter/3442927/Making-Kin-with-the-Machines
 
 ### Technosymbiosis: Figuring (Out) Our Relations to AI (Hayles, 2023)
 

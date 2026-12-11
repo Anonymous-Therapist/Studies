@@ -81,13 +81,19 @@ This academic paper investigates how human-computer interaction (HCI) research c
 
 This research paper by Michael J. Carter explores how identity activation and social context determine whether individuals choose to behave ethically. By conducting a controlled experiment involving a "Lost on the Moon" task, Carter discovered that a person's moral identity only significantly influences their behavior when it is explicitly activated or primed. In situations where this identity was triggered, participants consistently acted according to their internal moral standards, remaining honest even when faced with group pressure or the desire to benefit their peers. Ultimately, the study suggests that while social environments can tempt people to act immorally, a heightened awareness of the self acts as a powerful buffer that maintains behavioral integrity across different social settings.
 
+Link: https://doi.org/10.1177/0190272513493095
+
 ### Explorations in Behavioral Consistency: Properties of Persons, Situations, and Behaviors (Funder & Colvin, 1991)
 
 In this study, researchers David Funder and Randall Colvin challenge the pessimistic view that human behavior is too inconsistent to reflect a stable personality. By videotaping subjects across three distinct laboratory interactions and comparing these to real-life personality assessments, the authors demonstrate that behavioral consistency is remarkably high when measured through the psychological meaning of actions rather than just counting superficial movements. The study reveals that while individuals adapt their actions to fit a specific environment, they maintain a consistent individual rank-order relative to others, meaning the most talkative person in a casual chat is likely to remain the most talkative during a formal debate. Furthermore, the findings suggest that "operant" behaviors—those stemming from an individual’s internal style rather than a specific external trigger—are the most reliable predictors of a person's long-term behavioral patterns. Ultimately, the text argues that personality is a powerful, detectable force that organizes how we act across the diverse situations of our lives.
 
+Link: https://pubmed.ncbi.nlm.nih.gov/2072255/
+
 ### A Cognitive-Affective System Theory of Personality: Reconceptualizing Situations, Dispositions, Dynamics, and Invariance in Personality Structure (Mischel & Shoda, 1995)
 
 This seminal article introduces the Cognitive-Affective System Theory of Personality (CAPS), which seeks to resolve the historic conflict between the belief in stable personality and the reality of inconsistent behavior across different settings. Rather than dismissing situational variability as "error," the authors argue that an individual's personality is a stable network of mental units—including encodings, beliefs, and emotions—that interact in a unique, predictable organization. This system generates a behavioral signature, or a distinct pattern of "if...then..." relationships, where a person’s actions change systematically depending on the psychological features of a situation. Through empirical data and computer simulations, the text demonstrates that these situation-behavior profiles are highly stable and provide a more accurate portrait of individuality than simple averages of behavior. Ultimately, the theory reconciles the personality paradox by defining dispositions as characteristic processing structures that produce meaningful, predictable variations in how people respond to their worlds.
+
+Link: https://pubmed.ncbi.nlm.nih.gov/7740090/
 
 ### Longitudinal within-person variability around personality traits (Wright & Jackson, 2024)
 
@@ -120,9 +126,12 @@ This article introduces a dynamic constructivist approach to understanding how b
 
 This study analyzes how personality traits shift over the adult lifespan by comparing longitudinal data from thousands of participants in the United States and Japan. While traditional psychology often emphasizes the stability of character, the researchers found that social roles, cultural values, and physical health act as significant catalysts for personality change. The results reveal that while some patterns are universal, such as a general increase in agreeableness and a decrease in neuroticism with age, other traits like conscientiousness follow distinct cultural trajectories. Specifically, Americans tend to reach a peak in conscientiousness during midlife, whereas Japanese participants show more idiosyncratic and random fluctuations in their personality development over time. Ultimately, the source illustrates that the environment and cultural context significantly shape the timing and direction of psychological maturation.
 
-### Change Within Stability: A Mixed- Methods Study of Identity Development in Established Adulthood (Larsson et al., 2026)
+### Change Within Stability: A Mixed-Methods Study of Identity Development in Established Adulthood (Larsson et al., 2026)
 
 This longitudinal research explores how personal identity evolves as individuals transition from emerging adulthood into established adulthood (ages 25 to 39). While quantitative data shows a general trend toward identity achievement, the study highlights that many adults maintain a stable identity status once they have made firm life commitments. The authors argue that even within this stability, significant "internal" development occurs through three specific qualitative processes: anchoring commitments in one's self-view, integrating a life story to gain narrative clarity, and connecting the self to both older and younger generations. Ultimately, the text illustrates that identity in the late thirties is less about finding new roles and more about deepening the meaning and coherence of existing responsibilities.
+
+Link: https://pubmed.ncbi.nlm.nih.gov/41485134/
+Published version (DOI): https://doi.org/10.1111/jopy.70046
 
 ### Shared Neural Circuits for Mentalizing about the Self and Others (Lombardo et al., 2021)
 

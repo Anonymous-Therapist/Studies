@@ -175,6 +175,8 @@ Link: https://arxiv.org/pdf/2603.25112
 ### Metacognitive Closure and Consciousness in Large Language Models (Yoshizawa & Mogi, 2026)
 The provided text explores the intimate connection between metacognition and phenomenal consciousness, suggesting that the inherent difficulty in defining subjective experience stems from how our minds monitor themselves. To bridge gaps in existing consciousness research, the authors introduce the concept of metacognitive closure, which adapts the idea of cognitive limitations to describe why individuals possess diverse and competing perspectives on awareness that are difficult to objectively evaluate or share. This framework helps explain enduring disagreements over whether large language models can possess consciousness, while also shedding light on broader psychological phenomena such as cognitive biases and self-assessment failures. Ultimately, the text aims to streamline traditional debates surrounding the hard problem of consciousness by framing them as manifestations of general metacognitive constraints present in both natural and artificial minds.
 
+Link: https://ojs.aaai.org/index.php/AAAI-SS/article/view/42569
+
 
 
 # Perception/Sensory/Grounding
