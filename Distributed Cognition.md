@@ -50,15 +50,23 @@ In this scholarly article, Richard Heersmink argues that personal identity is an
 
 Link: https://doi.org/10.1007/S11229-016-1102-4
 
+> **Curator note:** Key bridge for [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md) (*Voice Under Scaffold*, *Identity as Trajectory*, *The Coral Theory*) and [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md) — directly undercuts the assumption that external memory scaffolds disqualify personal continuity by showing that human personal identity is already scaffolded by external archives and relational webs.
+
 ### Functional and comparative assessments of the octopus learning and memory system (Hochner, 2010)
 
 Binyamin Hochner’s review investigates the vertical lobe (VL) system of the octopus, positioning it as a sophisticated model for understanding how complex behaviors and memories are managed by neural circuits. By examining the anatomical organization of the octopus brain, the author reveals that despite their invertebrate origins, these animals possess a massive number of neurons and a "matrix-like" connectivity that mirrors the mammalian hippocampus. A central theme of the text is the presence of long-term potentiation (LTP), a vertebrate-like synaptic plasticity that serves as the cellular foundation for acquiring long-term memories in the octopus. The research also utilizes a comparative evolutionary approach, highlighting how different species, such as insects with their mushroom bodies, have arrived at similar convergent solutions for processing information through "sparse coding." Ultimately, the text demonstrates that the octopus uses its unique vertical lobe to regulate learning rates and bridge the gap between short-term and long-term memory storage.
+
+Link: https://storage.imrpress.com/imr/journal/FBS/article/495380/1752777660777.pdf
 
 ### Gradients of Sentience and Ethical Obligations: The Octopus, the Human, and the Robot (Chen, 2019)
 
 In this interdisciplinary thesis, Jamie Taylor Chen explores the ethical implications of sentience across the biological and artificial spectrum, moving from humans to animals and eventually to machines. By analyzing utilitarian, Aristotelian, and Kantian frameworks, the author demonstrates that the capacity for subjective experience serves as the fundamental boundary for moral concern and legal protection. The text utilizes the octopuses’ unique evolutionary path to argue for a transformative view of consciousness, suggesting that feeling and awareness exist in complex gradients rather than as a simple binary. Ultimately, the work advocates for epistemic humility as technology advances, proposing that if robots like the SpotMini can demonstrate sophisticated, valenced interactions, we must seriously reexamine our moral obligations toward non-biological entities.
 
-### Octopus arm movements under constrained conditions: adaptation, modification and plasticity of motor primitives (Richteret al., 2014)
+Link: https://dash.harvard.edu/entities/publication/2d581b53-de97-4483-bc7b-d413504f5334
+
+> **Curator note:** See also [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md) and [Comparative Cognition](Comparative%20Cognition.md) on gradient vs. binary models of sentience and moral obligation.
+
+### Octopus arm movements under constrained conditions: adaptation, modification and plasticity of motor primitives (Richter et al., 2014)
 
 This research article investigates the adaptability and motor control of the common octopus when its highly flexible arms are subject to a physical constraint. By requiring octopuses to reach and fetch through a narrow hole in a transparent box, the authors observed how the animals modified their stereotypical motor primitives, such as wave-like bend propagation and jointed fetching. The study reveals that octopuses possess a flexible motor system capable of instantaneous adjustment, though the animals appeared to switch between existing movement strategies rather than developing new ones through learning. Ultimately, the findings suggest that the octopus uses sensory feedback to gather environmental information, which is then integrated into a feed-forward control model to execute goal-directed actions in novel situations.
 
@@ -70,15 +78,21 @@ This article challenges the long-standing assumption that consciousness is exclu
 
 Link: https://doi.org/10.1098/rsta.2025.0082
 
+> **Curator note:** See also [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md) and [Comparative Cognition](Comparative%20Cognition.md) on substrate-independent theories of consciousness beyond biological brains.
+
 ### Cognition all the way down 2.0: neuroscience beyond neurons in the diverse intelligence era (Chis-Ciure & Levin, 2025)
 
 This paper presents a formal framework for understanding biological intelligence as a measurable degree of search efficiency within various problem spaces. By moving beyond brain-centered definitions, the authors argue that all living systems—from single cells to complex tissues—display "cognition" by using agentic policies to navigate high-dimensional landscapes of information and energy far more effectively than a random search. They introduce a mathematical metric, K, which quantifies how many orders of magnitude of effort an organism saves when solving problems like amoeboid chemotaxis or planarian regeneration. Ultimately, the text seeks to resolve the "cognition wars" by providing a substrate-agnostic lexicon that treats intelligence as a scale-free capacity to tame combinatorial explosions across the entire tree of life.
 
 Link: https://doi.org/10.1007/s11229-025-05319-6
 
+> **Curator note:** See also [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md), [Comparative Cognition](Comparative%20Cognition.md), and [Self-Organizing](Self-Organizing.md) on scale-free, substrate-agnostic cognition.
+
 ### Mutualistic networks: moving closer to a predictive theory (Valdovinos, 2019)
 
 This review synthesizes two decades of scientific progress to establish a predictive theory for the complex structure and dynamics of mutualistic networks, such as plant-pollinator systems. Valdovinos argues that while traditional Lotka–Volterra models offer mathematical convenience, newer consumer-resource frameworks provide superior realism by incorporating biological mechanisms like adaptive foraging and the depletion of floral rewards. The text explains how network topology, specifically nestedness and connectance, influences species persistence and ecosystem stability in the face of environmental threats. Ultimately, the source serves as a roadmap for integrating theoretical modeling with empirical data to anticipate how global environmental changes will impact the vital ecosystem services that sustain biodiversity and human food security.
+
+Link: https://onlinelibrary.wiley.com/doi/abs/10.1111/ele.13279
 
 ### Beyond Single-Mindedness: A Figure-Ground Reversal for the Cognitive Sciences (Dingemanse et al., 2023)
 
@@ -86,32 +100,52 @@ This article advocates for a radical shift in the cognitive sciences, proposing 
 
 Link: https://doi.org/10.1111/cogs.13230
 
+> **Curator note:** See also [Epistemology-of-Mind-and-Cognitive-Difference](Epistemology-of-Mind-and-Cognitive-Difference.md) and [Human-AI Relationships](Human-AI%20Relationships.md) on interactive, co-constituted cognition.
+
 ### Mycelium as dynamic simplicial complexes: a topological framework for fungal computation (Schumann, 2026)
 
 This research paper presents a groundbreaking topological framework for understanding fungal intelligence by modeling mycelium as a dynamic simplicial complex. The author proposes that the physical structure of a fungal network acts as a biological computing substrate where logical reasoning is physically manifested through the flow of cytoplasm between hyphal compartments. By applying the principles of Gödel’s incompleteness theorem to this biological model, the text argues that the complex loops found in fungal networks enable non-monotonic inference, allowing fungi to solve problems that are mathematically undecidable for standard algorithms. Ultimately, the paper suggests that these sophisticated, self-organizing networks represent a form of biological proto-consciousness rooted in the unique causal geometry of the organism's architecture.
+
+Link: https://www.tandfonline.com/doi/full/10.1080/17445760.2026.2643889
 
 ### Ecological memory and relocation decisions in fungal mycelial networks: responses to quantity and location of new resources (Fukasawa et al., 2020)
 
 This research investigates the non-neural intelligence of cord-forming fungi, specifically focusing on how they make relocation decisions and store spatial memory. By observing the network-forming fungus Phanerochaete velutina in soil microcosms, the authors discovered that the decision to completely abandon an old food source is triggered by a specific resource size threshold of new wood rather than a relative comparison of volumes. Furthermore, the study provides novel evidence of somatic memory, as the fungi demonstrated a significant preference for regrowing in the direction of previously discovered resources even after their physical connections were severed. These findings suggest that fungal networks possess a primitive form of cognitive ability that allows them to optimize nutrient cycling and foraging strategies across the forest floor.
 
+Link: https://pubmed.ncbi.nlm.nih.gov/31628441/
+
 ### Slime mold uses an externalized spatial “memory” to navigate in complex environments (Reid et al., 2012)
 
 Research into the brainless slime mold Physarum polycephalum reveals that it utilizes a form of externalized spatial memory to navigate complex landscapes. By depositing a trail of translucent extracellular slime as it moves, the organism marks where it has already been and effectively avoids explored territory to find food more efficiently. This simple chemical feedback mechanism allows the unicellular protist to solve the U-shaped trap problem, a classic navigational challenge that typically stymies systems relying only on immediate sensory gradients. The study suggests that such nonneuronal memory systems may have served as the evolutionary precursors to the sophisticated internal memories found in higher organisms.
+
+Link: https://www.pnas.org/doi/10.1073/pnas.1215037109
 
 ### Fungal States of Minds (Adamatzky et al., 2022)
 
 This research explores the hypothesis that fungi possess a form of basal consciousness and intelligence, challenging the traditional view that such traits require a central nervous system. The authors provide evidence of neuron-like electrical activity within fungal networks, where complex "spike trains" appear to function as a fungal language used for long-distance communication and information processing. Beyond these internal signals, fungi exhibit sophisticated cognitive behaviors, including learning, memory, and the ability to distinguish between "self" and "non-self" when interacting with their environment. By documenting how fungal activity reacts to general anesthetics much like human neural patterns, the text argues that the expansive mycelium acts as a sentient membrane capable of collective decision-making. Ultimately, the source serves to broaden the scientific definition of mind, suggesting that informational processing and awareness are fundamental properties of life that extend far beyond the animal kingdom.
 
+Link: https://www.biorxiv.org/content/10.1101/2022.04.03.486900v1.full.pdf
+
 ### Sensorimotor control of robots mediated by electrophysiological measurements of fungal mycelia (Mishra et al., 2024)
 
 This research details the creation of biohybrid robots whose movements are controlled by the electrical signals generated by living fungal mycelia. Traditionally challenging issues like environmental sensitivity and short life span in biohybrid systems are mitigated by using robust and easy-to-culture fungal components as the "brain." The scientists developed a shielded interface and a Central Pattern Generator-inspired control architecture to translate the mycelia's action potential-like spiking voltages into commands that successfully direct the locomotion of both soft-legged and hard-wheeled robots. Furthermore, the mycelia’s sensitivity to UV light stimulation was leveraged to dynamically alter the robots' gaits and trajectories, demonstrating a novel form of biological sensing for robotic feedback.
+
+Link: https://www.science.org/doi/10.1126/scirobotics.adk8019
 
 ### Factual Retrieval in LLMs Is a Redundant, Distributed and Non-Contiguous Process (Hochman et al., 2026) 
 
 This research explores how large language models retrieve facts by mapping the attribute-computation path, which is the specific sequence of layers required to transform an entity representation into a correct answer. By using a novel iterative patching protocol, the authors demonstrate that factual recall is a redundant and distributed process rather than a localized one, often skipping layers in a non-contiguous fashion. The study reveals that models contain multiple functionally equivalent paths for the same information, suggesting that knowledge is not stored in a single spot but is spread across the network in a complex, overlapping web. Ultimately, this work provides a new lens for understanding why editing model knowledge is so difficult, as facts are built through various necessary stages rather than residing in a single, isolated layer.
 
+Link: https://arxiv.org/pdf/2606.21345
+
+> **Curator note:** See also [Interpretability](Interpretability.md), [Residual Stream](Residual%20Stream.md), and [Emotions](Emotions.md) (*Do Language Models Feel the Sentiment?*) on why single-location ablation fails when computation is distributed across redundant paths.
+
 ### Basal cognition: shifting the center of gravity (again) (Lyon & Cheng, 2023)
 
 The provided editorial redefines the scope of intelligence by arguing that cognition is a biological necessity for all living organisms rather than a rare trait restricted to creatures with complex brains. The authors propose a framework called basal cognition, which examines information processing, sensory mechanisms, and decision-making in simple life forms like bacteria, single-celled eukaryotes, and plants. By studying these evolutionarily ancient models, researchers can connect the dots across the entire spectrum of life to understand how basic survival behaviors scale up into sophisticated mental processes. Ultimately, the text introduces a special journal collection aimed at shifting the center of gravity in cognitive science away from human-centric and computer-based models toward a broader, biologically grounded understanding of the mind.
 
-## SEE ALSO - [Other](Other.md)
+Link: https://link.springer.com/article/10.1007/s10071-023-01832-8
+
+> **Curator note:** See also [Comparative Cognition](Comparative%20Cognition.md) and [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md) on basal cognition and non-human-centric definitions of mind.
+
+## SEE ALSO - [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md), [Comparative Cognition](Comparative%20Cognition.md), [Epistemology-of-Mind-and-Cognitive-Difference](Epistemology-of-Mind-and-Cognitive-Difference.md), [Human-AI Relationships](Human-AI%20Relationships.md), [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md), [Interpretability](Interpretability.md), [Multi-Agent](Multi-Agent.md), [Other](Other.md), [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md), [Self-Organizing](Self-Organizing.md)

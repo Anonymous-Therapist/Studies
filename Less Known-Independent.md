@@ -69,7 +69,7 @@ To read a summary, open the linked home file and search for the title.
 
 ## In [Representations and Vectors](Representations%20and%20Vectors.md)
 
-- A Clean Direction, an Inert Injection: Probing Self-Representation in LLMs (Fabian & Rosdalen, 2026)
+- A Clean Direction, an Inert Injection: Probing Self-Representation in LLMs (Fabian Rosdalen, 2026)
 - Role Tokens Are Representationally Invisible (Tessera et al., 2026)
 
 ## In [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md)

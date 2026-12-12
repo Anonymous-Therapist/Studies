@@ -26,6 +26,8 @@ This research paper investigates the fundamental differences between how artific
 
 > **Curator note:** See also [Grokking-Compression](Grokking-Compression.md) and [Curiosity-Metacognition-Perception](Curiosity-Metacognition-Perception.md).
 
+Link: https://arxiv.org/pdf/2505.17117
+
 ### A Shared Valence Axis Across Modern LLMs and Human EEG: The Saturation Regularity (Radwan et al., 2026) 
 
 Researchers have discovered a universal valence axis (V-axis) that acts as a shared emotional compass across fourteen different large language models and human brain activity. This one-dimensional direction, extracted from just nine short sentences, remarkably predicts both text sentiment and EEG responses in people watching affective videos, even though the models and brains were never intentionally aligned. Despite this natural convergence, the study reveals a saturation regularity: once a brain-decoding network has already learned this direction from basic task labels, adding more specific supervision actually decreases accuracy because the network has already reached its functional limit on that axis. To bypass this barrier, the authors developed a two-tier ensemble method that focuses on the diverse, "load-bearing" details found in the residual subspace of different training runs. By prioritizing this underlying diversity rather than over-training the already-saturated emotional core, they achieved a significant state-of-the-art improvement in emotion recognition from brain signals.
@@ -194,6 +196,9 @@ Link: https://doi.org/10.1101/2025.05.19.655003
 ### Human-like object concept representations emerge naturally in multimodal large language models (Du et al., 2025)
 
 This study investigates whether advanced artificial intelligence models develop human-like mental structures for understanding natural objects without being explicitly programmed to do so. By collecting millions of similarity judgments from large language models (LLMs) and their multimodal counterparts (MLLMs), researchers derived low-dimensional embeddings that represent how these systems categorize nearly 2,000 unique objects. The findings reveal that these models naturally form interpretable conceptual dimensions—such as "animal-related," "metallic," or "food-related"—that align remarkably well with both human behavioral patterns and neural activity in specific brain regions. Ultimately, the research suggests that as AI systems grow more complex, they converge upon a shared conceptual knowledge with humans, providing a powerful new framework for building more intuitive and human-aligned cognitive systems.
+
+Link: https://arxiv.org/abs/2407.01067
+Published version (DOI): https://doi.org/10.1038/s42256-025-01049-z
 
 ### Deep Neural Networks Reveal a Gradient in the Complexity of Neural Representations across the Ventral Stream (Güçlü et al., 2015)
 

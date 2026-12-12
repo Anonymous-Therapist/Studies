@@ -11,6 +11,8 @@ This research investigates whether neural networks consistently rediscover the s
 
 This paper argues that Large Language Models (LLMs) transcend mere statistical mimicry by developing internal structures that mirror human-like understanding. The authors propose a tiered framework to synthesize findings from mechanistic interpretability, the field that reverse-engineers a model's internal computations. At the base, conceptual understanding arises as models form "features" to unify diverse manifestations of the same entity. The second tier, state-of-the-world understanding, occurs when models learn contingent factual connections and maintain dynamic world models to track changing external states. Finally, principled understanding is achieved when models discover compact, generalizable circuits—such as the Fourier algorithm for modular addition—that allow them to replace rote memorization with underlying logic. Ultimately, the text suggests that while LLMs still use shallow heuristics, they possess a hierarchical organization capable of the genuine cognitive achievement of unification.
 
+Link: https://arxiv.org/abs/2507.08017
+
 ### When Models Manipulate Manifolds: The Geometry of a Counting Task (Gurnee et al., 2025) 
 
 This research explores how language models perform spatial tasks, specifically predicting linebreaks in fixed-width text, by developing specialized internal perceptions of character counts. The authors demonstrate that the model represents scalar values, like position and line width, on one-dimensional feature manifolds that are elegantly curved and "rippled" to optimize resolution within low-dimensional subspaces. By analyzing Claude 3.5 Haiku, they reveal a sophisticated mechanical process where attention heads "twist" these geometric manifolds to compare current character counts against line limits, effectively sensing the document's boundaries. Ultimately, the study suggests a duality between discrete features and continuous geometry, providing a blueprint for understanding how neural networks transform raw sensory input into complex, structured reasoning.
@@ -30,6 +32,8 @@ The provided text establishes a robust theoretical framework that connects causa
 ### Layer by Layer: Uncovering Hidden Representations in Language Models (Skean et al., 2025)
 
 This paper investigates the internal mechanics of large language models by conducting a layer-wise analysis of how they process information. Through a unified framework of information-theoretic, geometric, and invariance metrics, the authors demonstrate that intermediate layers often produce more effective representations for downstream tasks than the final layer. This phenomenon occurs because mid-depth layers strike an optimal balance between information compression and the preservation of essential semantic signals, whereas final layers may become overly specialized to the model's specific pretraining objective. The study covers diverse architectures, including transformers and state-space models, and suggests that these hidden layers are an underutilized resource for building more robust and accurate AI applications.
+
+Link: https://arxiv.org/abs/2502.02013
 
 ### The Residual Stream Is All You Need: On the Redundancy of the KV Cache in Transformer Inference (Qasim et al., 2026)
 
@@ -237,6 +241,8 @@ This research paper introduces a novel neutrosophic audit protocol that measures
 
 ### Deep Latents, Long Memory: Latent persistence explains temporal correlations in transformer activations (Cagnetta & Acevedo, 2026)
 Language models process textual information by translating words into internal hidden states, and a central goal of modern artificial intelligence is to understand how these representations change and persist across different neural layers. The research explores this phenomenon by analyzing temporal correlations in transformer activations, demonstrating that early layers primarily manage local syntactic patterns while deeper layers capture abstract concepts and long-range semantic dependencies. To study these mechanisms precisely, scientists utilize controlled synthetic structures like the Random Hierarchy Model, which allows them to track how hierarchical information is progressively encoded and maintained over sequence length. Furthermore, empirical interventions using sparse autoencoders reveal that specific latent features maintain long-term persistence across various large language models, providing a unifying framework to decode internal information processing.
+
+Link: https://arxiv.org/abs/2611.18089
 
 ### Silent Dissent: LLM Agents That Yield to the Majority Still Represent Their Original Premise (Ni & Zou, 2026)
 
