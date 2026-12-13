@@ -95,6 +95,10 @@ To read a summary, open the linked home file and search for the title.
 
 - Relational Context and Protective Friction: How Longitudinal History Changes the Specificity and Persistence of Model Pushback (Moore, Vale, & Woods, 2026)
 
+## In [In-Context Learning](In-Context%20Learning.md)
+
+- In-Context Reorganization in Large Language Models (Bruyn, 2026)
+
 ## In [Latent-Hidden](Latent-Hidden.md)
 
 - Curved Inference II: Sleeper Agent Geometry - Extending Interpretability Beyond Probes (Manson, 2025)
