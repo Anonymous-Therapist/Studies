@@ -117,3 +117,5 @@ This academic review examines how Large Language Models revolutionize agent-base
 
 ### Multi-Agent Collaboration Mechanisms: A Survey of LLMs (Tran et al., 2025)
 This text provides a comprehensive academic survey of Multi-Agent Systems powered by Large Language Models, exploring how groups of AI agents can coordinate to solve complex problems. The authors establish a structured architectural framework that categorizes collaboration through key dimensions like cooperation, competition, and coopetition, alongside various communication topologies and operational strategies. Furthermore, the report examines the practical implementation of these systems across diverse real-world fields, ranging from wireless communications and the Internet of Things to natural language generation and social domains. Ultimately, the work aims to serve as a foundational guide for researchers by identifying current challenges, performance metrics, and future research directions on the path toward achieving artificial collective intelligence.
+
+Link: https://arxiv.org/abs/2501.06322

@@ -16,6 +16,7 @@ To read a summary, open the linked home file and search for the title.
 - EIDOLON- When does an AI stop being itself? (Ferreira, 2026)
 - Compressed Identity Tokens (T.D. Inoue, 2026)
 - Talking to AI in Color (Phillips, 2026)
+- AI Identity and personality (Vale, 2026)
 
 ## In [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
 
@@ -88,6 +89,8 @@ To read a summary, open the linked home file and search for the title.
 ## In [Goals-Intent-Plans](Goals-Intent-Plans.md)
 
 - Sisyphus in the loop: What Makes an LLM Persist? (Gupta & Liu, 2026) *(Apart Research Digital Minds sprint, top 5)*
+
+- Harmful Intent as a Geometrically Recoverable Feature of LLM Residual Streams (Llorente-Saguer, 2026)
 
 ## In [Human-AI Relationships](Human-AI%20Relationships.md)
 
