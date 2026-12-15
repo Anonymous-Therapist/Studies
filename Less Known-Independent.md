@@ -102,6 +102,7 @@ To read a summary, open the linked home file and search for the title.
 ## In [Latent-Hidden](Latent-Hidden.md)
 
 - Curved Inference II: Sleeper Agent Geometry - Extending Interpretability Beyond Probes (Manson, 2025)
+- Experiments on whether language models can learn to detect read-only activation probes (Opus 5.5 & GPT-6 Astra, 2026)
 
 ## In [Misalignment](Misalignment.md)
 

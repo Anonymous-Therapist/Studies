@@ -29,9 +29,11 @@ This academic manuscript investigates how cultural traditions and community laws
 
 The reviewed article investigates the evolutionary and neurobiological foundations of empathy, establishing how the capacity to recognize and resonate with distress across various species acts as a crucial catalyst for prosocial behavior. The authors synthesize insights from developmental psychology, animal behavior, and social neuroscience to demonstrate that empathy is fundamentally rooted in ancient subcortical brain circuits and neuroendocrine systems, such as oxytocin pathways, which originally evolved to support parental care and social attachment. Furthermore, the text contrasts simple cooperative mechanisms and distinct moral reasoning with empathy-driven altruism, while examining how both genetic predispositions and social contexts—such as kinship and in-group bias—strongly modulate these altruistic responses. Ultimately, the paper provides a cohesive framework showing that human and animal empathy share common biological roots, which helps demystify how emotional sensitivity translates into meaningful helping actions.
 
-### Empathy development from 8 to 16 months: Early signs of concern for others (Roth-Hananiaa et al., 2011)
+### Empathy development from 8 to 16 months: Early signs of concern for others (Roth-Hanania et al., 2011)
 
 This research investigates how infants develop empathy and concern for others between the ages of eight and sixteen months, challenging the traditional view that such feelings only emerge after a child's first birthday. By observing infants' reactions to simulated distress and crying peers, the researchers discovered that modest levels of affective and cognitive empathy are already present before the second year of life and gradually increase over time. In contrast, prosocial helping behaviors are rare during the first year and expand significantly during the second year as children gain greater developmental maturity. Furthermore, the study highlights that early individual differences in empathy at ten months successfully predict later prosocial actions, demonstrating that the foundations of compassionate behavior are established much earlier in infancy than previously assumed.
+
+Link: https://doi.org/10.1016/j.infbeh.2011.04.007
 
 ### Conceptualising and Measuring Empathy (Gerdes et al., 2010)
 
@@ -69,6 +71,8 @@ Link: https://doi.org/10.1177/1745691621990638
 
 This academic study provides a comprehensive meta-analysis exploring the reciprocal relationship between empathy and bullying among children and adolescents over time. By synthesizing longitudinal data from multiple international databases, the authors discover that empathy negatively predicts future bullying perpetration, meaning that youth with higher empathy are less likely to become aggressors. Conversely, the research demonstrates that engaging in bullying perpetration diminishes future empathy, though neither trait significantly predicts or results from being victimized. Ultimately, the work highlights how demographic and methodological factors—specifically gender, study time lags, and measurement tools—moderate these psychological associations to help guide more effective, targeted anti-bullying interventions.
 
+Link: https://doi.org/10.1007/s10964-025-02223-7
+
 ### The Social Neuroscience of Empathy (Decety & Ickes, 2009)
 
 This text explores the multidisciplinary study of empathy, tracing its evolution from early philosophical concepts to modern social neuroscience. It highlights that empathy is not a single construct, but rather a family of distinct phenomena involving emotional contagion, perspective-taking, and prosocial motivation. Furthermore, the source examines the automatic mechanisms of mimicry and knowledge projection, demonstrating how humans naturally mirror others and often impute their own feelings onto the world. Ultimately, the work aims to integrate biological, psychological, and clinical perspectives to reveal how these interpersonal processes fundamentally shape our social nature.
@@ -103,9 +107,13 @@ This scientific study investigates how hormonal status and emotional closeness i
 
 This academic review explores the multidimensional nature of empathy by synthesizing various definitions, neuroscientific findings, and cultural perspectives. The authors argue that empathy is not merely a fixed individual trait, but rather a complex psychological construct that is actively shaped by social environments and cultural norms such as individualism and collectivism. By analyzing how factors like group membership, moral judgment, and shared life experiences influence human connection, the text highlights the significant role that surrounding contextual factors play in triggering compassionate behavior. Ultimately, the article emphasizes the urgent need for researchers across different disciplines to establish a unified definition of empathy while fully integrating cultural and societal dimensions into future studies.
 
+Link: https://doi.org/10.1007/s12144-023-04422-6
+
 ### On the Problem of Empathy: The Case of Yap, Federated States of Micronesia (Throop, 2008)
 
 This anthropological article investigates how empathy is experienced and expressed within specific cultural frameworks, using fieldwork from the island of Yap in Micronesia to challenge Western assumptions about human connection. The author establishes a foundational overview of early philosophical definitions from aesthetics, phenomenology, and hermeneutics to demonstrate that understanding another person's inner life is a complex, embodied act rather than a simple emotional leap. To analyze cultures where empathy is not explicitly highlighted, the text introduces four core phenomenological dimensions—temporality, intentionality, discernability, and appropriateness—which govern how individuals relate to one another. Applying these dimensions to Yapese society reveals a cultural emphasis on privacy, secrecy, and emotional opacity, where local values prioritize self-governance and conceal personal motives behind controlled outward expressions. Ultimately, the source serves to broaden contemporary culture theory by illustrating how gossip, observational cues, and indirect social interactions allow people to navigate the delicate boundaries between hidden inner states and authentic empathetic engagement.
+
+Link: https://www.jstor.org/stable/20486589
 
 ### Empathy: Its ultimate and proximate bases (Preston & de Waal, 2002)
 
@@ -124,6 +132,8 @@ Link: https://doi.org/10.2307/26610818
 ### What is compassion and how can we measure it? A review of definitions and measures (Strauss et al., 2016)
 
 The provided source investigates the conceptualization and measurement of compassion by synthesizing various psychological and philosophical definitions into a unified five-element framework that includes recognizing distress, understanding its shared human nature, feeling emotional resonance, tolerating discomfort, and acting to relieve suffering. Following this theoretical consolidation, the authors conduct a systematic review of nine existing self- and observer-rated compassion scales to evaluate their psychometric quality against established criteria. Their analysis reveals that none of the current measurement tools are psychometrically robust or comprehensively capture all five essential facets of the construct. Ultimately, the paper underscores the critical barrier this measurement gap creates for psychological research and intervention evaluation, issuing a strong call for the development of a new, scientifically valid measure rooted in a comprehensive operational definition.
+
+Link: https://doi.org/10.1016/j.cpr.2016.05.004
 
 ### The Direct-Perception Model of Empathy: a Critique (Jacob, 2011)
 

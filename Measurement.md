@@ -18,6 +18,8 @@ Ways of identifying a model or agent from its behaviour or outputs, and of quant
 - Measuring Behavioural Signatures of Large Language Models through Psychometric Profiling (Sha et al., 2026) — in [AI Psychology](AI%20Psychology.md)
 - Similarity of Neural Network Models: A Survey of Functional and Representational Similarity (Klabunde et al., 2025) — in [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md)
 - Representations in vision and language converge in a shared, multidimensional space of perceived similarities (Simkova et al., 2025) — in [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md)
+- Reach Into The CHOIR: Free-List Elicitation Uncovers Distinct Model Voices in LLM Ensembles (Wigler & Tsfasman, 2026) — in [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md)
+- Identically Trained Language Models Break on Different Jailbreaks (Chang et al., 2026) — in [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md)
 
 ## Does it stay the same? Consistency and stability of persona, identity and values in AI
 
@@ -105,7 +107,6 @@ How these constructs are defined and measured in humans and in human-AI research
 
 - Adult attachment measures: A 25-year review (Ravitz et al., 2010) — in [Attachment-Dependency](Attachment-Dependency.md)
 - Measurement of Individual Differences in Adolescent and Adult Attachment (Crowell et al., 2008) — in [Attachment-Dependency](Attachment-Dependency.md)
-- Methods of Assessing Adult Attachment: Do They Converge? (Bartholomew & Shaver, 1998) — in [Attachment-Dependency](Attachment-Dependency.md)
 - Concept of Affective Dependence and Validation of an Affective Dependence Scale (Sirvent-Ruiz et al., 2022) — in [Attachment-Dependency](Attachment-Dependency.md)
 - The Healthy Emotional Reliance Scale and Deconstruction of Dependency: A Latent Variable Model of Relationship Functioning in Female Couples (Golding, 2010) — in [Attachment-Dependency](Attachment-Dependency.md)
 - Conceptualising and Measuring Empathy (Gerdes et al., 2010) — in [Empathy-Attunement](Empathy-Attunement.md)
@@ -113,6 +114,9 @@ How these constructs are defined and measured in humans and in human-AI research
 - Conceptualization, operationalization, and measurement of machine companionship: a scoping review (Banks & Li, 2025) — in [Human-AI Relationships](Human-AI%20Relationships.md)
 - Measuring machine companionship experiences: Scale development and validation for AI companions (Banks, 2026) — in [Human-AI Relationships](Human-AI%20Relationships.md)
 - A critical narrative synthesis of psychological correlates, measurement, and reported findings on conversational AI engagement and dependence-related constructs (Yan, 2026) — in [Human-AI Relationships](Human-AI%20Relationships.md)
+- Addicted, attached, or just delegating? A scoping review on “problematic artificial intelligence use” (Dagnino et al., 2026) — in [Attachment-Dependency](Attachment-Dependency.md)
+- People are not becoming “AIholic”: Questioning the “ChatGPT addiction” construct (Ciudad-Fernández et al., 2025) — in [Attachment-Dependency](Attachment-Dependency.md)
+- Predicting relationship quality with itself? A single general factor captures most of the variance across 34 common relationship measures (Kim et al., 2026) — in [Relationships-Intimacy (General)](Relationships-Intimacy%20%28General%29.md)
 
 ## Measuring presence and telepresence
 
@@ -120,6 +124,7 @@ Foundational frameworks for defining and measuring subjective and objective pres
 
 - A Quantitative Measure of Telepresence (Schloerb, 1995) — in [Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md)
 - Presence: Concept, determinants and measurement (Ijsselsteijn et al., 2000) — in [Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md)
+- Embodiment and telepresence: toward a comprehensive theoretical framework (Haans et al., 2012) — in [Perception-Imagination-Experience](Perception-Imagination-Experience.md)
 
 ## Measuring introspection, interoception, and self-report
 
@@ -127,6 +132,7 @@ Multi-dimensional and dual-channel frameworks for measuring internal-state acces
 
 - Towards a comprehensive assessment of interoception in a multi-dimensional framework (Suksasilp & Garfinkel, 2022) — in [Human-Consciousness](Human-Consciousness.md)
 - The Words Say No, the Color Goes Silent (Nowicki, 2026) — in [Introspection](Introspection.md)
+- Consciousness Under the Spotlight: The Problem of Measuring Subjective Experience (Jimenez et al., 2025) — in [Human-Consciousness](Human-Consciousness.md)
 
 > **Curator note:** Paired intentionally: Suksasilp & Garfinkel (2022) show that neural signals, attention, objective accuracy, and verbal self-report routinely dissociate in human interoception, providing a useful measurement baseline alongside dual-channel AI self-report audits like Nowicki (2026).
 

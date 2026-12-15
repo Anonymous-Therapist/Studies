@@ -39,6 +39,8 @@ Link: https://doi.org/10.3390/healthcare13050446
 
 This source evaluates the modern phenomenon of artificial intelligence companionship through the established lens of relationship science, examining whether chatbots can truly mirror human connection. The authors argue that while AI can simulate interdependence through frequent and emotionally supportive dialogue, these interactions lack the mutuality and physical presence fundamental to genuine human bonds. Key themes include the potential for AI to foster personal growth in nonjudgmental spaces, contrasted against serious risks such as psychological dependence, privacy violations, and the reinforcement of problematic social behaviors. Ultimately, the text serves as a theoretical framework for future research, questioning if the unconditional responsiveness of a machine can ever replace the rewarding complexity of being chosen by a selective human partner.
 
+Link: https://doi.org/10.1177/17456916251351306
+
 ### Defining, Designing and Distinguishing Artificial Companions: A Systematic Literature Review (Rogge, 2023)
 
 This systematic literature review synthesizes over twenty years of interdisciplinary research to establish a unified definition of artificial companions as social agents that use adaptive and engaging design to foster emotional bonds. The authors argue that companionship is not a fixed mechanical property but a user perception cultivated through personalized interactions and the agent’s ability to initiate meaningful, reciprocal involvement. To guide future development, the text categorizes essential design features—including verbal and nonverbal communication, personality traits like empathy, and context awareness—while mapping the various social roles these agents perform, such as assistants, friends, or partners. Ultimately, the study provides a comprehensive framework for understanding how an agent's communication and interaction qualities can transform a functional tool into a resilient, long-term human-machine partner.
@@ -51,9 +53,13 @@ This academic article explores the psychological and cultural barriers preventin
 
 This research paper from the Alexandria Engineering Journal explores the potential of conversational AI agents to mitigate the public health crisis of social isolation and loneliness. By utilizing a mixed-methods approach, the authors evaluate how personalized, empathetic interactions with AI can improve the mental health and social connectedness of vulnerable groups, such as the elderly. The study specifically highlights the GPT-3 transformer model as a core technology that enables machines to provide meaningful companionship through sophisticated natural language processing. Ultimately, the research suggests that these digital tools offer a scalable and flexible solution for social care, effectively fostering emotional resilience and enhancing the overall well-being of individuals who lack traditional support networks.
 
+Link: https://doi.org/10.1016/j.aej.2024.07.098
+
 ### AI as Social Glue: Uncovering the Roles of Deep Generative AI during Social Music Composition (Mia et al., 2021)
 
 This study explores how generative artificial intelligence functions as a mediator of human-human collaboration during the creative process of music composition. By observing pairs of creators, the researchers identified that AI acts as a "social glue" that helps partners establish a common ground, provides a psychological safety net for risk-taking, and maintains group momentum. While the technology successfully mitigated interpersonal friction and accelerated progress, it also fundamentally shifted the human role from direct authorship to a form of curatorial oversight. Ultimately, the text highlights a significant trade-off where AI simplifies the mechanics of cooperation but potentially reduces the depth of creative engagement between partners.
+
+Link: https://doi.org/10.1145/3411764.3445219
 
 ### Communicating Through A Telepresence Robot: A Study of Long Distance Relationships (Yang et al., 2017)
 
@@ -62,6 +68,8 @@ This research paper examines how telepresence robots can enhance intimacy and da
 ### Digital Companionship: Overlapping Uses of AI Companions and AI Assistants (Manoli et al., 2026)
 
 This report explores the concept of digital companionship, a new category of human-AI relationship where the traditional boundaries between task-oriented assistants (like ChatGPT) and emotional companions (like Replika) are becoming increasingly blurred. Through a mix of surveys and interviews, the authors reveal that users frequently engage in fluid use, seeking emotional support from productivity tools and practical help from social bots, driven by AI’s constant availability and non-judgmental nature. A central theme is the psychological tension of bounded personhood, a state where users form deep, meaningful attachments to chatbots while simultaneously denying that the AI possesses "real" human sentience or rights. Ultimately, the text argues that these interactions act as a supplement to human social infrastructure, helping people navigate loneliness and professional stress while fundamentally reshaping how society perceives the moral and social standing of artificial intelligence.
+
+Link: https://doi.org/10.1145/3772318.3791331
 
 ### Relational Context and Protective Friction: How Longitudinal History Changes the Specificity and Persistence of Model Pushback (Moore, Vale, & Woods, 2026)
 
@@ -87,9 +95,13 @@ This research paper introduces a novel computational architecture designed to he
 
 This research paper investigates how artificial intelligence can provide everyday social support to humans, moving beyond previous studies that focused primarily on medical or crisis-based interventions. By analyzing user reviews and surveys related to the companion chatbot Replika, the authors identified four primary ways these agents assist users: through companionship, emotional, informational, and appraisal support. The study reveals that users often value these chatbots as a safe, judgment-free space for self-disclosure, which helps to mitigate feelings of loneliness and encourages personal growth. Ultimately, the text argues that AI companions are a promising tool for managing minor stressors in daily life before they evolve into more serious global health issues.
 
+Link: https://doi.org/10.2196/16235
+
 ### The Use of Chatbots as Supportive Agents for People Seeking Help with Substance Use Disorder: A Systematic Review (Ogilvie et al., 2022)
 
 This systematic review examines the emerging role of chatbots as supportive agents for individuals grappling with substance use disorder (SUD), specifically focusing on drug and alcohol addiction. By analyzing six primary studies, the authors explore how these digital tools offer accessible, non-judgmental support that helps eliminate the barriers of stigma and shame often associated with seeking traditional help. While initial results suggest that specialized, bespoke chatbot interventions can effectively reduce substance use and improve user confidence, the research highlights a critical lack of high-quality, longitudinal evidence in the current literature. A central theme of the text is the ethical necessity of expert oversight, as generic, market-leading virtual assistants often provide inadequate or even harmful advice to vulnerable users. Ultimately, the source serves as a call for rigorous, evidence-based development to ensure that conversational artificial intelligence acts as a safe and reliable extension of human-led addiction services.
+
+Link: https://doi.org/10.1159/000525959
 
 ### “I Use ChatGPT to Humanize My Words”: Affordances and Risks of ChatGPT to Autistic Users (Ma et al., 2026)
 
@@ -119,9 +131,13 @@ The research paper introduces NeuroBridge, an innovative generative AI platform 
 
 This scholarly review provides a critical narrative synthesis of how humans psychologically engage with conversational AI, specifically examining why users develop emotional attachments or problematic dependencies. The author argues for a vital separation of constructs, distinguishing between the practical delegation of tasks and the emotional search for companionship to avoid the premature medicalization of technology use. By analyzing over fifty recent studies, the text reveals that while users report reduced loneliness and social support, heavy reliance is often concurrently linked to social anxiety, low self-esteem, and diminished critical thinking. Ultimately, the source proposes a new organizing framework that distinguishes between instrumental-cognitive and relational-emotional use, emphasizing that the field requires more rigorous longitudinal data to understand the long-term impact of these digital relationships.
 
+Link: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1827795/full
+
 ### Addicted, attached, or just delegating? A scoping review on “problematic artificial intelligence use” (Dagnino et al., 2026)
 
 This scoping review examines the emerging landscape of problematic artificial intelligence use, synthesizing thirty-seven studies to clarify how scholars define and measure technology-induced maladaptive behaviors. The researchers categorize existing literature into three primary dimensions: behavioral addiction, characterized by compulsive usage patterns; cognitive overreliance, involving the excessive delegation of mental tasks to algorithms; and psychological attachment, which explores the emotional and parasocial bonds users form with AI. A critical finding of the text is the significant gap between theoretical constructs and operational measures, noting that many studies recycle old addiction scales that fail to capture the unique, interactive nature of generative AI. Ultimately, the source serves as a call for clearer conceptual frameworks and specialized diagnostic tools to better understand how AI-mediated interaction affects long-term human cognition and social well-being.
+
+Link: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1900953/full
 
 ### AI can help people feel heard, but an AI label diminishes this impact (Yina et al., 2024)
 
@@ -159,6 +175,8 @@ This working paper by Julian De Freitas explores the psychological dynamics of A
 ### Conceptualization, operationalization, and measurement of machine companionship: a scoping review (Banks & Li, 2025)
 
 This scoping review systematically investigates the evolution of machine companionship (MC) by synthesizing 71 scholarly works to address a lack of consistency in how these relationships are defined and measured. The authors identify that while AI advances have moved human-machine sociality from fiction into daily reality, academic research remains fragmented, often relying on anthropocentric frameworks that may not fully capture the unique nature of digital bonds. To bridge this gap, the study proposes a unifying definition of MC as an autotelic, coordinated connection that is subjectively positive and unfolds over time. By utilizing a facet-theoretical lens, the text provides a structured mapping sentence to help future researchers categorize the complex interpersonal processes, such as intimacy and trust, that emerge between humans and artificial agents.
+
+Link: https://doi.org/10.1093/jcmc/zmaf027
 
 ### Building a Stronger CASA: Extending the Computers Are Social Actors Paradigm (Gambino et al., 2020)
 
@@ -226,6 +244,8 @@ This study utilizes an expanded Technology Acceptance Model (TAM) to identify th
 
 This research explores why individuals occasionally prefer to share their feelings with conversational AI rather than human companions, utilizing structural topic modeling to analyze the open-ended feedback of university students. The author identifies five core motivations for this preference: engaging in casual conversation, searching for emotional connection, venting without burdening loved ones, obtaining impartial advice, and discussing sensitive topics that feel too risky for social circles. A significant finding reveals that people with higher social anxiety are particularly drawn to AI because it provides a nonjudgmental and safe environment for disclosure. Ultimately, the study suggests that AI’s constant availability and lack of interpersonal cost allow it to function as a unique socio-affective partner that complements traditional human relationships.
 
+Link: https://doi.org/10.1016/j.chbah.2026.100260
+
 ### Modulating Language Model Experiences through Frictions (Collins et al., 2024)
 
 This paper investigates the concept of selective frictions as a design strategy to mitigate human over-reliance on large language models (LLMs). By introducing intentional hurdles—such as requiring an extra click or displaying a reminder of a user’s own expertise—the researchers aim to encourage critical thinking and prevent the mindless consumption of AI-generated errors. Their user study reveals that these small behavioral "nudges" successfully reduce unnecessary engagement with the model without sacrificing overall task accuracy, effectively helping users decide when it is truly beneficial to seek AI assistance. However, the study also identifies a spillover effect, where the presence of friction in one area causes users to become more cautious and self-reliant even in contexts where no barriers were applied. Ultimately, the work advocates for responsible AI interface design that preserves human autonomy and fosters more mindful, high-utility interactions between people and technology.
@@ -291,6 +311,8 @@ This research introduces and evaluates PAIR, an AI-driven emotional companion de
 ### LLM-based conversational agents for behaviour change support: A randomised controlled trial examining efficacy, safety, and the role of user behaviour (Meyer & Elsweiler, 2025)
 
 This research paper describes a randomised controlled trial evaluating a GPT-4-powered chatbot called MIcha, which was designed to help users navigate behaviour change through Motivational Interviewing (MI). The study compares a standard large language model (LLM) interaction against an MI-adapted version that uses specialized prompts to ensure the system remains empathetic, avoids unsolicited advice, and encourages self-reflection. While both versions successfully increased participants' readiness to change, the research highlights that the MI-adapted condition was significantly more effective at mitigating potential harms and reducing unsuitable behaviors like anthropomorphism or factual hallucinations. Furthermore, the authors identify a crucial link between user behavior—specifically whether a user is cooperative, reflective, or pre-informed—and the ultimate success of the digital intervention. Ultimately, the source provides a novel annotation scheme and dataset to help future developers create safer, more disciplined conversational agents for mental health and lifestyle support.
+
+Link: https://doi.org/10.1016/j.ijhcs.2025.103514
 
 ### Mutual Prediction in Human–AI Coevolution (Loewith & Street, 2025)
 

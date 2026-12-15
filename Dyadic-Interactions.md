@@ -24,6 +24,8 @@ This paper introduces Cognitive Trajectory Modeling (CTM), a theoretical framewo
 
 This study investigates how the human brain processes time perception and the sense of agency during voluntary movement using virtual reality. Through a series of experiments, researchers discovered that sensorimotor coupling—the match between our intended actions and the visual feedback we receive—is a primary driver of how we experience the duration of events. When visual feedback was delayed or shown as a pre-recorded movement, participants felt less in control and perceived time as being compressed, whereas synchronous feedback led to longer perceived durations. Interestingly, these effects remained consistent whether participants viewed the action from a first-person or third-person perspective, suggesting that the brain uses a shared predictive system to monitor both its own actions and the reactions of others. Ultimately, the findings indicate that our subjective experience of time and self-control arises from domain-general predictive computations rather than mechanisms strictly limited to self-representation.
 
+Link: https://online.ucpress.edu/collabra/article/12/1/164266/218627/Sensorimotor-Coupling-Modulates-Perceived-Time-and
+
 > **Curator note:** See also [Human-Consciousness](Human-Consciousness.md) for more studies on time perception, and [Rhythm-Oscillations](Rhythm-Oscillations.md) as well as [Resonance-Entrainment](Resonance-Entrainment.md) for more studies regarding this topic.
 
 ### A developmental and relational framework for Human-AI ethical interaction (Hammons, 2026)
@@ -43,6 +45,8 @@ This paper introduces the concept of psychological coupling, a framework that vi
 ### Chaotic itinerancy within the coupled dynamics between a physical body and neural oscillator networks (Park et al., 2017)
 
 This research investigates how diverse animal behaviors and spontaneous transitions, known as chaotic itinerancy, emerge from the complex interaction between a physical body and a neural network. Using a snake-like robot controlled by various nonlinear oscillator networks, the authors simulate how "wired" anatomical structures influence the resulting movement patterns. By analyzing information networks—the statistical flow of data between neurons—the study identifies distinct relationships between the topological properties of a network and the duration of specific behaviors. The experimental results reveal that factors such as sensor ratios and network types (like small-world or scale-free) determine whether a motion becomes a stable behavioral attractor or an unstable transition. Ultimately, this work provides a framework for understanding how embodiment and neural connectivity allow a system to spontaneously explore a wide repertoire of movements.
+
+Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0182518
 
 ### Riding Brainwaves in LLM Space: Understanding Activation Patterns Using Individual Neural Signatures (Subramanian et al., 2026)
 
@@ -91,6 +95,8 @@ Link: https://doi.org/10.2307/27070475
 ### Embodiment of intersubjective time: relational dynamics as attractors in the temporal coordination of interpersonal behaviors and experiences (Laroche et al., 2014)
 
 This theoretical paper explores how individuals achieve the experience of "sharing a moment" through the embodiment of intersubjective time. Integrating phenomenology with dynamical systems theory, the authors argue that human time is not a linear, objective sequence but a multiscale, fractal process where past retentions and future anticipations constantly shape the present. When two people interact, their individual biological and behavioral rhythms become attracted to one another, creating a shared dynamical landscape that possesses its own autonomy. The text concludes that "being together" is an inter-enactive process where partners co-regulate their relational timing, allowing a common temporal background to emerge that coordinates both their physical actions and their inner lived experiences.
+
+Link: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.01180/full
 
 ### Grounding in Communication (Clark & Brennan, 1991)
 The provided text explores grounding, which is the collaborative process participants use to establish a mutual belief that a message has been sufficiently understood for the conversation to move forward. The authors explain that successful communication requires more than merely speaking and listening; it demands continuous coordination through positive and negative evidence, such as back-channel acknowledgments, relevant next turns, and unbroken attention. Furthermore, the specific techniques people use to ground information are shaped by their immediate conversational purpose—such as clarifying object references or ensuring verbatim accuracy—as well as the constraints and costs imposed by different communication media, which ultimately drive speakers to minimize their overall effort.

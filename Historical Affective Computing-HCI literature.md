@@ -66,6 +66,8 @@ This paper argues that modern educational technology must move beyond purely cog
 
 Dr. Cynthia Breazeal explores the hypothesis that humans will intuitively engage with machines through natural social conduct if the robots can effectively mirror familiar human cues. By utilizing the anthropomorphic robot Kismet, the research demonstrates how humans rely on a robot’s facial expressions and body posture to gauge affective intent and regulate the pace of a conversation. The study highlights a phenomenon called entrainment, where human participants subconsciously adapt their own behavior and emotional responses to match the robot's perceived state and technical limitations. Ultimately, the paper concludes that expressive robotic interfaces are vital for successful interaction, as they provide the necessary feedback for users to navigate social exchanges with untrained autonomous systems.
 
+Link: https://groups.csail.mit.edu/lbr/mars/pubs/ijrr.pdf
+
 ### Combining Embodied Models and Empirical Research for Understanding the Development of Shared Attention (Fasel et al., 2002)
 
 Researchers propose that shared attention—the ability to coordinate focus with another person—is not an innate modular faculty, but rather an emergent behavior resulting from basic learning mechanisms and motivational biases. By applying a dynamic systems approach, the authors argue that infants develop this social intelligence through contingent interactions in a structured environment where a caregiver’s gaze reliably predicts interesting stimuli. To validate this theory, the study integrates observational data from human infants with embodied robotic models, allowing scientists to test how specific computational parameters might facilitate or hinder social development. This multidisciplinary framework ultimately seeks to understand developmental disorders by exploring how atypical contingency learning may lead to the social deficits characteristic of autism.
@@ -81,6 +83,8 @@ This research explores prosodic adaptation, the phenomenon where humans subconsc
 ### In Search of Resonant Human Computer Interaction: Building and Testing Aesthetic Installations (Hummels et al., 2003)
 
 This paper investigates resonance in human-computer interaction, a concept where the perceptual-motor, cognitive, and emotional skills of a user harmonize with a product to create a meaningful personal experience. Through the development of interactive installations like ISH and Coppia Espressiva, the researchers move beyond traditional productivity goals to explore how tangible interfaces can foster creativity and intimacy. Their findings suggest that while clear mapping and user control are vital for usability, true resonance often requires a holistic design approach that accommodates a diversity of human needs and interaction styles. Ultimately, the authors argue that the future of design lies in building integral solutions that respect the user as a whole, transforming technology into a pathway for individual expression.
+
+Link: https://rauterberg.employee.id.tue.nl/conferences/INTERACT2003/INTERACT2003-p399.pdf
 
 ### Toward sociable robots (Breazeal, 2003)
 

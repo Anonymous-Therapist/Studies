@@ -75,9 +75,11 @@ This research explores the behavioral alignment between humans and large reasoni
 
 Link: https://arxiv.org/pdf/2609.01867
 
-### Tensor Product Representation Probes Reveal Shared Structure Across Linear Directions (Lee at al., 2026) 
+### Tensor Product Representation Probes Reveal Shared Structure Across Linear Directions (Lee et al., 2026)
 
 This research challenges the linear representation hypothesis by demonstrating that internal model concepts, while linearly decodable, actually possess a deeper compositional structure. By analyzing OthelloGPT, the authors show that a Tensor Product Representation (TPR) probe can factorize the model's board-state activations into distinct role (square) and filler (color) embeddings. These TPR probes not only achieve near-perfect accuracy with fewer parameters than standard linear probes but also reveal a board-aligned geometry and maintain causal validity through intervention experiments. Ultimately, the study suggests that the simple linear directions often found in language models may be lower-dimensional projections of more complex, structured underlying representations.
+
+Link: https://arxiv.org/abs/2605.09967
 
 ### The Pull from Beneath the Surface (The AI Psychologist, 2026)
 

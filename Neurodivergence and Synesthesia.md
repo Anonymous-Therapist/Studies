@@ -264,6 +264,8 @@ This research paper investigates an **empirical bias** in AI-detection software,
 
 This research paper explores how autistic and non-autistic adults experience physical intimacy, challenging historical myths that suggest neurodivergent individuals lack interest in romance. Through qualitative analysis, the authors identify that while both groups value physical affection as a tool for bonding and comfort, autistic participants often navigate unique challenges related to sensory processing sensitivities that can make touch overwhelming. The study highlights a significant diversity in sexual orientation and gender identity within the autistic community, including a higher prevalence of asexuality and non-heterosexual attraction. Ultimately, the text advocates for tailored clinical support and explicit communication to help autistic individuals manage their sensory needs while fostering healthy, fulfilling intimate relationships.
 
+Link: https://doi.org/10.1007/s10803-023-06109-0
+
 ### Autistic People’s Experience of Empathy and the Autistic Empathy Deficit Narrative (Kimber et al., 2023)
 
 This study investigates the lived experiences of autistic individuals to challenge the traditional empathy deficit narrative, which suggests that autism is defined by a lack of emotional connection. Through qualitative surveys with 76 participants, the researchers identified a heterogeneity of empathic experience, discovering that many autistic people actually report hyper-empathy so intense it becomes physically and emotionally overwhelming. The findings highlight that while some may struggle with the cognitive detection of social cues, their affective resonance is often profound, particularly when directed toward animals or other autistic people via the "double empathy problem" framework. Ultimately, the text argues that the harmful stereotype of the "unfeeling" autistic person persists because autistic empathy is frequently expressed through non-traditional norms or masked due to the immense effort required to navigate a neurotypical world.
@@ -273,6 +275,8 @@ Link: https://doi.org/10.1089/aut.2023.0001
 ### Neurodivergent intersubjectivity: Distinctive features of how autistic people create shared understanding (Heasman & Gillespie, 2019)
 
 This research article challenges the traditional "deficit" model of autism by examining how autistic individuals successfully build social connections with one another. By analyzing video-recorded gaming sessions, the authors identify a unique form of neurodivergent intersubjectivity that thrives outside of conventional neurotypical social expectations. The study highlights two primary features of this social style: a generous assumption of common ground, which uses specific cultural references to spark rapid rapport, and a low demand for coordination, which allows interactions to remain positive even when dialogue becomes fragmented or disjointed. Ultimately, the text argues that autistic sociality is a functional and creative system of relating that should be understood as a meaningful difference rather than a failure to meet standard social norms.
+
+Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6512057/
 
 ### ‘I never realised everybody felt as happy as I do when I am around autistic people’: A thematic analysis of autistic adults’ relationships with autistic and neurotypical friends and family (Crompton et al., 2020)
 
