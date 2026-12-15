@@ -119,6 +119,10 @@ To read a summary, open the linked home file and search for the title.
 
 - How Information Flows Through Transformers — Anima Labs (2025)
 
+## In [Other](Other.md)
+
+- Curved Inference (Manson, 2026)
+
 ## In [Tokens-KV Caches](Tokens-KV%20Caches.md)
 
 - KV Cache / RoPE / Rolling Context — a thread — Anima Labs (2026)

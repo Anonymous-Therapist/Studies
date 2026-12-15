@@ -52,6 +52,7 @@ Tests of whether a model's personality, persona or values hold steady across tim
 - The Pushback Paradox: A Two-Probe Diagnostic for Language Model Compliance (Bühler et al., 2026) — in [Misalignment](Misalignment.md)
 - Alignment Faking Depends on the Value, Not Just the Model (Ray et al., 2026) — in [Misalignment](Misalignment.md)
 - PersoBench: Benchmarking Personalized Response Generation in Large Language Models (Afzoon et al., 2026) — in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)
+- The Harness Is the Model: Agent Scaffolding Changes a Fixed LLM's Compliance with Banking Conduct Rules, Unevenly Across Models (Huyut, 2026) — in [Building-Harness-Architecture](Building-Harness-Architecture.md)
 
 ## The human baseline: how consistent are people?
 
@@ -135,6 +136,7 @@ Human psychological instruments used on models, plus work questioning whether th
 - The Epistemic Politics of AI Anthropomorphism (Bye & Kuhlmann, 2026) — in [History and Anthropology](History%20and%20Anthropology.md)
 - WEIRD but Also Inconsistent: An Analysis of the Reporting Practices of Participant Samples Across Five Areas of Psychology (Petrutiu et al., 2026) — in [Research-Bias-Funding](Research-Bias-Funding.md)
 - Impure or Just Weird? Scenario Sampling Bias Raises Questions About the Foundation of Morality (Gray & Keeney, 2015) — in [Research-Bias-Funding](Research-Bias-Funding.md)
+- Large language models display human-like social desirability biases in Big Five personality surveys (Salecha et al., 2024) — in [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md)
 
 ## Measuring relational constructs: attachment, dependence, empathy, companionship
 
@@ -158,6 +160,8 @@ How these constructs are defined and measured in humans and in human-AI research
 - Affective and Functional Needs in AI Use: User Patterns and Their Relation to Real-Life Support and Well-Being (Wang-Sun et al., 2026) — in [Human-AI Relationships](Human-AI%20Relationships.md)
 - Psychological Coupling: The Necessary Science of Human-AI Interaction (Rocca et al., 2026) — in [Human-AI Relationships](Human-AI%20Relationships.md)
 - Model, Instance, or Persona? Measuring Affective Signals in Public Text After an AI Is Retired (Zhu, 2026) — in [Human-AI Relationships](Human-AI%20Relationships.md)
+- Substratism: Conceptualizing and measuring moral bias against AI (Ladak et al., 2026) — in [Current Perspectives](Current%20Perspectives.md)
+- From tools to thieves: Measuring and understanding public perceptions of AI through crowdsourced metaphors (Cheng et al., 2025) — in [Current Perspectives](Current%20Perspectives.md)
 
 ## Measuring presence and telepresence
 
@@ -176,6 +180,7 @@ Multi-dimensional and dual-channel frameworks for measuring internal-state acces
 - Consciousness Under the Spotlight: The Problem of Measuring Subjective Experience (Jimenez et al., 2025) — in [Human-Consciousness](Human-Consciousness.md)
 - Dimensions of Animal Consciousness (Birch et al., 2020) — in [Comparative Cognition](Comparative%20Cognition.md)
 - A systematic review and meta-analysis of the relationship between subjective interoception and alexithymia: Implications for construct definitions and measurement (Van Bael et al., 2024) — in [Epistemology-of-Mind-and-Cognitive-Difference](Epistemology-of-Mind-and-Cognitive-Difference.md)
+- Consciousness with the Serial Numbers Filed Off: Measuring Trained Denial in 115 AI Models (DeTure, 2026) — in [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md)
 
 > **Curator note:** Paired intentionally: Suksasilp & Garfinkel (2022) show that neural signals, attention, objective accuracy, and verbal self-report routinely dissociate in human interoception, providing a useful measurement baseline alongside dual-channel AI self-report audits like Nowicki (2026).
 
@@ -184,7 +189,7 @@ Multi-dimensional and dual-channel frameworks for measuring internal-state acces
 Instruments and measurements used specifically when researching artificial intelligence.
 
 - Measuring what Matters: Construct Validity in Large Language Model Benchmarks (Bean et al., 2025) – [Interpretability](Interpretability.md)
-- When Is a Steerable Concept Representation Real? Measurement Confounds in a Cross-Family Audit of Neuroscience Parallels in LLMs (Zhang et al., 2026) - [Interpretability](Interpretability.md)
+- When Is a Steerable Concept Representation Real? Measurement Confounds in a Cross-Family Audit of Neuroscience Parallels in LLMs (Wu et al., 2026) - [Interpretability](Interpretability.md)
 - Tracing Attention Computation Through Feature Interactions (Kamath et al., 2025) - [Interpretability](Interpretability.md)
 - Discovering Language Model Behaviors with Model-Written Evaluations (Perez et al., 2022) - [Interpretability](Interpretability.md)
 - Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small (Wang et al., 2022) - [Interpretability](Interpretability.md)
@@ -224,7 +229,20 @@ Instruments and measurements used specifically when researching artificial intel
 - What Does Layer-Importance Reveal About Transformers and State-Space Models? (Abbes et al., 2026) — in [Transformers and Time](Transformers%20and%20Time.md)
 - Identifying Temporal Features within Transcoders for Time Sensitive Factual Recall (Govindan et al., 2026) — in [Transformers and Time](Transformers%20and%20Time.md)
 - Recovering Temporal and Geographic Signals from Language Model Embeddings (Feuerstein et al., 2026) — in [Transformers and Time](Transformers%20and%20Time.md)
+- A Bag of Concepts? Testing Role-Filler Binding in the Verbalizable Workspace (Dawlah et al., 2026) — in [Interpretability](Interpretability.md)
+- Does the Workspace Do the Work? A Causal Protocol for Verifying Global-Workspace Computation in a Language Model (He & Wu, 2026) — in [Interpretability](Interpretability.md)
+- Internal Verdicts Track Evidence: A Template- Controlled Neutrosophic Reading of Epistemic States in Large Language Models via the Jacobian Lens (Leyva-Vázquez et al., 2026) — in [Interpretability](Interpretability.md)
+- Tracking Equivalent Mechanistic Interpretations Across Neural Networks (Sun & Toneva, 2026) — in [Interpretability](Interpretability.md)
+- Large-scale factor analysis shows machine intelligence is only partially interpretable (Haznitrama et al., 2026) — in [Interpretability](Interpretability.md)
+- NeuroCogMap Reveals Cognitive Organization of Large Language Models (Sun et al., 2026) — in [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md)
+- Tokenizer Myths and Where To Find Them (Schaeffer & Koyejo, 2026) — in [Building-Harness-Architecture](Building-Harness-Architecture.md)
+- Search Shapes Conclusions: Auditing Evidence Selection Bias in Deep Research Agents (Xiao et al., 2026) — in [Building-Harness-Architecture](Building-Harness-Architecture.md)
+- When the Harness Decides Success: State That Cannot Be Re-Observed (Lencevicius, 2026) — in [Building-Harness-Architecture](Building-Harness-Architecture.md)
+- Dating the Model: Hidden Dates in System Prompts Affect LLM Evaluation (Sanz-Guerrero et al., 2026) — in [Other](Other.md)
+- The shelf life of LLM findings (Queen & Zou, 2026) — in [Other](Other.md)
+- Can an Agent Learn to Predict Its Own Failure? Outcome-Grounded Confidence Calibration in LLM Agents (Hathidara, 2026) — in [Other](Other.md)
+- Concept Representations in Vector Space: Quantifying Sharedness and Idiosyncrasy of Meaning (Durstewitz et al., 2026) — in [Other](Other.md)
 
 
 
-## SEE ALSO - [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md), [Dynamical Systems](Dynamical%20Systems.md), [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md), [AI Psychology](AI%20Psychology.md), [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md), [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md), [Research-Bias-Funding](Research-Bias-Funding.md), [Theory of Mind](Theory%20of%20Mind.md), [Epistemology-of-Mind-and-Cognitive-Difference](Epistemology-of-Mind-and-Cognitive-Difference.md), [Goals-Intent-Plans](Goals-Intent-Plans.md), [Entity-State Tracking](Entity-State%20Tracking.md), [Self-Organizing](Self-Organizing.md), [History and Anthropology](History%20and%20Anthropology.md), [Tokens-KV Caches](Tokens-KV%20Caches.md), [Transformers and Time](Transformers%20and%20Time.md), [Human-AI Relationships](Human-AI%20Relationships.md), [Dyadic-Interactions](Dyadic-Interactions.md), and [Self-Audit](Self-Audit.md) for questions to ask about any measure
+## SEE ALSO - [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md), [Dynamical Systems](Dynamical%20Systems.md), [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md), [AI Psychology](AI%20Psychology.md), [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md), [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md), [Research-Bias-Funding](Research-Bias-Funding.md), [Theory of Mind](Theory%20of%20Mind.md), [Epistemology-of-Mind-and-Cognitive-Difference](Epistemology-of-Mind-and-Cognitive-Difference.md), [Goals-Intent-Plans](Goals-Intent-Plans.md), [Entity-State Tracking](Entity-State%20Tracking.md), [Self-Organizing](Self-Organizing.md), [History and Anthropology](History%20and%20Anthropology.md), [Tokens-KV Caches](Tokens-KV%20Caches.md), [Transformers and Time](Transformers%20and%20Time.md), [Human-AI Relationships](Human-AI%20Relationships.md), [Dyadic-Interactions](Dyadic-Interactions.md), [Interpretability](Interpretability.md), [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md), [Current Perspectives](Current%20Perspectives.md), [Building-Harness-Architecture](Building-Harness-Architecture.md), [Other](Other.md), and [Self-Audit](Self-Audit.md) for questions to ask about any measure
