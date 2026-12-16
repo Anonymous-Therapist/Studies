@@ -174,19 +174,25 @@ Did the paper confuse fluency with experience?
 
 - Am I treating mainstream literature as a boundary on what may exist rather than as a source of hypotheses and methods?
 
-## Reviewer-mode checks
+## Auditing your own critique
 
-- Am I generating an objection because there is a real inferential problem, or because disagreement feels like proof of independence?
+- If I agree with the authors, can I explain why? If I disagree, can I identify exactly where their reasoning breaks down?
 
-- Is this caveat changing the inference, or am I adding it because I feel exposed without one?
+- Am I holding my alternative explanation to the same standard I expected the authors to meet?
 
-- Has the uncertainty already been incorporated into the claim?
+- If the authors accepted every criticism I just made, what would they actually have to change about their conclusion?
 
-- Am I repeating a true but nonresponsive limitation?
+- Would dropping this hedge actually alter my conclusion, or is it just defensive throat-clearing?
 
-- Am I deferring to an author's framing instead of separating results from interpretation?
+- Am I criticizing something the authors claimed, or something I anticipated they were going to claim? Did I give them credit for the distinctions they already made?
 
-- Am I rejecting an author's framing without enough evidence to justify the stronger inference?
+- Would I find this argument equally convincing if it came from someone whose work I generally disagree with? Would I notice the same methodological problems if the findings supported my position?
+
+- Have I mistaken identifying a possible alternative explanation for demonstrating that the alternative explanation is correct?
+
+- After all of my criticism, what findings still stand? Have I actually accounted for those in my own interpretation?
+
+> **Curator note:** M. Vale’s *AI Consciousness Reasoning Skill* influenced the questions in this section only. We wrote the preceding sections months earlier.
 
 ## Causal/explanatory checks
 
