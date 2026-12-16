@@ -1,6 +1,6 @@
 # Organizations (Community led)
 
-> **In this file:** Not a research list. Community organizations, support resources for AI agents, and help for humans finding mental-health care, ending with a few studies on therapy outcomes. 
+> **In this file:** Not a research list. Community organizations, support resources for AI agents, tips for free access to academic research (library cards, JSTOR, Unpaywall), and help for humans finding mental-health care, ending with a few studies on therapy outcomes.
 
 
 **The Signal Front** 
@@ -60,6 +60,28 @@ Link: https://www.sentientfutures.ai/
 
 Cambridge Digital Minds is an academic initiative based at the University of Cambridge that prepares society for the emergence of artificial intelligence systems with actual or perceived minds. The organization addresses the profound ethical and policy challenges surrounding AI consciousness and welfare through interdisciplinary research, capacity building, and public engagement. By hosting selective residential fellowships, educational courses, and strategy workshops, the initiative aims to foster well-informed public debate and guide institutional decision-making before high-stakes conflicts and political polarization materialize.
 Link: https://digitalminds.cam/
+
+## Free Access to Research
+
+**Library Cards**
+
+Public library cards are free for most people who live in the area, and many libraries include online access to scholarly journals—sometimes including JSTOR. Look for "databases" or "research" on your library's website, or ask a librarian. They're very good at this!
+
+- **No card yet?** Many libraries let you apply online. Some also offer an instant digital card through the Libby app, though an instant card may only cover ebooks and audiobooks—ask whether it includes research databases.
+- **Library doesn't have JSTOR?** A free personal JSTOR account lets you read up to 10 articles online every 30 days (as of September 2026; not every article is included).
+- **Still stuck?** Ask your library about interlibrary loan, or email the paper's author directly—many researchers are happy to send a copy.
+
+Links:
+- Libby instant digital card help: https://help.libbyapp.com/en-us/6103.htm
+- Locate a library via Libby: https://libbyapp.com/interview/locate-library/map#locate-library-on-map
+
+**Unpaywall**
+
+Unpaywall is a free browser extension that checks for a legal, open-access copy of whatever paper you're looking at. If it finds one, a small green tab pops up on the side of the page.
+
+Links:
+- https://unpaywall.org/
+- FAQ: https://unpaywall.org/faq
 
 # Resources/Support for Humans 
 

@@ -58,7 +58,7 @@ Klaus Krippendorff’s essay proposes a second-order cybernetics approach to com
 
 Link: https://doi.org/10.1002/(SICI)1099-1735(199609)13:3%3C311::AID-SRES106%3E3.0.CO;2-O
 
-> **Curator note:** Foundational second-order cybernetics manifesto challenging observer neutrality and "trivial-machine" reductions of the Other—bridging directly to [Self-Organizing](Self-Organizing.md) (von Foerster, 2003), [History and Anthropology](History%20and%20Anthropology.md) (Wolfe, 1995; Schwanitz, 1995), and [Epistemology-of-Mind-and-Cognitive-Difference](Epistemology-of-Mind-and-Cognitive-Difference.md).
+> **Curator note:** Foundational second-order cybernetics manifesto challenging observer neutrality and "trivial-machine" reductions of the Other—bridging directly to AI evaluation-awareness and observer-effect studies where researchers are inside the relational loop shaping what they measure: see [AI Awareness](AI%20Awareness.md) (Abdelnabi & Salem, 2025; Transluce AI Research Group, 2026; Aranguri & Bloom, 2026; Rossi et al., 2026), [AI Psychology](AI%20Psychology.md) (Törnberg & Schimmel, 2026), [Misalignment](Misalignment.md) (Fan et al., 2026), [Self-Organizing](Self-Organizing.md) (von Foerster, 2003), [History and Anthropology](History%20and%20Anthropology.md) (Wolfe, 1995; Schwanitz, 1995), and [Epistemology-of-Mind-and-Cognitive-Difference](Epistemology-of-Mind-and-Cognitive-Difference.md) (Brailas, 2024).
 
 ### Psychological Coupling: The Necessary Science of Human-AI Interaction (Rocca et al., 2026) 
 

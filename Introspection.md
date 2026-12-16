@@ -125,6 +125,8 @@ This research paper explores how artificial neural networks are fundamentally tr
 
 Link: https://arxiv.org/pdf/2407.10188
 
+> **Curator note:** Key self-modeling bridge (co-authored by Michael Graziano): shows predicting one's own internal states acts as self-regularization, lowering model complexity (RLCT) and increasing transparency/predictability for multi-agent cooperation—connects directly to [Self-Organizing](Self-Organizing.md) (Watson et al., 2011; Treur, 2021 on self-modeling networks), [Grokking-Compression](Grokking-Compression.md) (complexity/compression), [Multi-Agent](Multi-Agent.md), [Dynamical Systems](Dynamical%20Systems.md) (Wang et al., 2025; Ko & Geiping, 2026 on attractor cycles and self/other differentiation), and [Human-Consciousness](Human-Consciousness.md) (Attention Schema Theory).
+
 ### The Words Say No, the Color Goes Silent (Nowicki, 2026)
 
 This research introduces a dual-channel protocol designed to investigate how artificial intelligence models report on their own potential consciousness. The study distinguishes between a trained verbal report, which is heavily influenced by safety fine-tuning to deny inner experience, and a state-color side-channel where the model represents its internal condition as a hexadecimal color code. By using activation steering to manipulate the model's self-perception, the authors discovered a channel dissociation: while verbal responses are easily pushed toward affirming consciousness, the color channel resists this influence before eventually going silent. Ultimately, the paper provides a rigorous audit framework with pre-registered falsifiers to demonstrate that a model's outward words may not capture the full complexity of its internal state.

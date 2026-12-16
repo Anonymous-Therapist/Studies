@@ -26,7 +26,7 @@ This research provides a mechanistic account for the confidence-competence gap i
 
 Link: https://arxiv.org/pdf/2510.24772
 
-> **Curator note:** See also [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md) and [Curiosity-Metacognition-Perception](Curiosity-Metacognition-Perception.md).
+> **Curator note:** Also listed in [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md); bridges decodable-but-causally-inert internal assessment states directly to Kumaresh (2026) (*Readable but Not Causal*), [Geometry-Manifolds](Geometry-Manifolds.md), [Interpretability](Interpretability.md) (Wu et al., 2026), [Introspection](Introspection.md), [AI Awareness](AI%20Awareness.md) (Han et al., 2026), and [Curiosity-Metacognition-Perception](Curiosity-Metacognition-Perception.md). Compare biological baselines where self-assessment and execution decouple: Garfinkel et al. (2015) in [Human-Consciousness](Human-Consciousness.md) and—as a functional/architectural parallel (not literal equivalence)—Gutnick et al. (2011, 2020) and Hochner (2012) on decentralized octopus arm control in [Distributed Cognition](Distributed%20Cognition.md).
 
 ### Hidden, Not Deleted: How Networks Suppress Entangled Features (Samanta et al., 2026)
 

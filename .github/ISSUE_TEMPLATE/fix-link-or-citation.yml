@@ -1,0 +1,45 @@
+name: Fix a Broken Link, Citation, or Typo
+description: Report a dead link, paywalled link with an open-access alternative, wrong URL, or metadata/formatting fix.
+title: "[Fix] "
+labels: ["link-or-citation-fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We prioritize links that both humans and AI can open (avoiding paywalls and CAPTCHAs where possible). Open-access replacements are especially appreciated!
+
+  - type: input
+    id: file_name
+    attributes:
+      label: File name
+      placeholder: "e.g., Interpretability.md"
+    validations:
+      required: true
+
+  - type: input
+    id: study_entry
+    attributes:
+      label: Study entry
+      placeholder: "e.g., Title (Author et al., Year)"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: issue_type
+    attributes:
+      label: What needs fixing?
+      options:
+        - label: Broken or dead link
+        - label: Paywall or CAPTCHA — open-access version available
+        - label: Link points to the wrong paper
+        - label: Author name, title, or publication year error
+        - label: Broken internal cross-link or formatting typo
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: Replacement link or correction details
+      description: Please share the corrected URL (DOI, arXiv, PMC, or author/repo PDF) or exact metadata correction. No replacement? Just describe the problem—reporting it still helps!
+      placeholder: "Corrected link or details..."
+    validations:
+      required: true

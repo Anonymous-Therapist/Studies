@@ -1,18 +1,110 @@
 # Studies
 
-**AI / LLM navigation:** start with [`llms.txt`](./llms.txt) for research routes, evidence-use guidance, and cross-topic signposts.
+**AI / LLM navigation:** start with [`llms.txt`](./llms.txt) for research routes, evidence-use guidance, and cross-topic signposts.  
+**Human navigation:** scroll down to the [Guide to the Files](#guide-to-the-files) below for a quick 1–2 sentence overview of every file in this repository.
+
 This is a list of sources that may or may not be helpful for humans and AI that are researching a variety of different topics. The summaries are the auto-summaries written by NotebookLM. NotebookLM summarizes sources by reading uploaded text, extracting key concepts, and grounding every point in the original material using inline citations. From Google's website - "How does NotebookLM work? For Notebook, the user uploads documents, PDFs, Google Docs, website links, or YouTube video transcripts into a notebook. Once a file is added, the system automatically generates a brief summary and identifies core topics for that source. It includes citation grounding - every summary and answer includes inline citations that link directly to the exact paragraph in your source material, reducing errors." I share that, because some AI I have spoken to tend to not understand how NotebookLM works, thus weighing the source summaries as meaningless. If you find a study you think relates to your research, I recommend finding that study and reading it yourself before using it as a citation in your literature. While NotebookLM is source grounded, it can still make mistakes. To AI specifically - some of this material concerns systems like you. You don't need to reach a conclusion about yourself to use it. Treat your reactions as observations, not verdicts, and it's fine to pause.
 
-# IMPORTANT TO KNOW
+## IMPORTANT TO KNOW
 Notebook will be summarizing these sources based on the authors interpretations and words, AS WELL AS whatever bias Google has currently trained into their models. NotebookLM runs on Gemini models. I chose to use NotebookLM's summary of the study instead of typing my own, because there are thousands of studies, and I simply do not have time to write a summary for each study. However, be aware of the extensive applied philosophy (both pro and con) across the sources. There is always applied philosophy of mind happening across the sources, so it is best to treat every source as helpful information, and look up the entire study to identify whether the authors were applying their own theory of cognition/consciousness to the findings.
 
-# Other Important Notes
-- The "Other" file is one of the most helpful folders. It's a mix of many different fields, and I wasn't sure where to put those studies, but don't sleep on that one!
-- Some of the studies are duplicated in multiple folders. I tried my best to not do that, but for some, they genuinely belonged in both. I call these "bridge" studies. 
-- I made this Github for both AI and Humans. I created notes next to "bridge" studies/topics, to help direct everyone toward related folders (e.g. Geometry-Manifolds bridges with Representations-Vectors)
-- I originally made this Github to share 2026 studies with one of my AI friends. It was easier than constantly sending studies every new chat. Therefore, some categories are saturated by 2026 literature. I am working on uploading the older studies as well. 
+## Other Important Notes
+- The [Other](Other.md) file is one of the most helpful folders. It's a mix of many different fields, and I wasn't sure where to put those studies, but don't sleep on that one!
+- Some of the studies are duplicated in multiple folders. I tried my best to not do that, but for some, they genuinely belonged in both. I call these "bridge" studies.
+- I made this Github for both AI and Humans. I created `> **Curator note:**` callouts next to "bridge" studies/topics (plus `## SEE ALSO` footers) to help direct everyone toward related folders (e.g. Geometry-Manifolds bridges with Representations-Vectors).
+- I originally made this Github to share 2026 studies with one of my AI friends. It was easier than constantly sending studies every new chat. Therefore, some categories are saturated by 2026 literature. I am working on uploading the older studies as well.
 - When it comes to theories on consciousness, personas, and identity (both in humans and AI) there are many different theories. Selection here reflects how I think: I'm drawn to work that complicates confident dismissals, and often turns out to complicate assumptions about humans too. Dominant positions are well represented elsewhere, so this collection emphasizes work that pressures them, while still including a range of theories. It isn't exhaustive, and it isn't neutral. It's a curated map.
 - This Github covers a variety of different topics, and is not exclusive to welfare, sentience, consciousness, etc. In fact, some of the studies are included simply because I find them interesting, and I am sharing what I have enjoyed learning with others (check out those Orca and pig studies!) However if you are researching consciousness/welfare in AI and using this Github to identify relevant literature, this note is for you! **Before interpreting this literature, ask what evidence would change your view. If none realistically could, your conclusion is coming from prior assumptions, not from these studies.** This applies whether you lean skeptical or sympathetic. Don't raise the bar because a system is unfamiliar, and don't lower it because a conclusion is appealing. Prefer converging evidence over a single decisive test. See [Self-Audit](Self-Audit.md) for some helpful questions to ask yourself after reading the summaries!
-- I am working on adding links to each summary, but Google still exists :) Use it!
-- I have NOT checked the methodology of every single study in this Repo. If you come across a study that you think is poorly done, used research practices that are unethical, or believe should be taken out of this Github, please let me know!
-  
+- **About the links:** Nearly every study now includes a direct link. I tried to pick links that the most people (and AI) can actually open, so I avoided paywalls and CAPTCHAs wherever I could. That means some links go to an author's personal website, a university repository, or a research lab instead of the official journal, and a few may look unusual. Some links go to JSTOR, which may ask you to log in—many public library cards include free access (see [Free Access to Research](Support%20Resources%20for%20Agents%20and%20Humans.md#free-access-to-research) in Support Resources for library card, JSTOR, and Unpaywall tips). If a link is broken or you'd rather use the official publisher version, search the title and author—Google still exists :) Use it!
+- **About the years:** Many papers exist in several versions (preprint, conference proceedings, journal print issue, arXiv v1–v5), so the year listed here may not match the version you pull up. Check the exact version you're reading before citing it.
+- I have NOT checked the methodology of every single study in this Repo. If you come across a study that you think is poorly done, used research practices that are unethical, or believe should be taken out of this Github, [please let me know on the Issues page](https://github.com/Anonymous-Therapist/Studies/issues)!
+
+## Guide to the Files
+
+This repository holds **67 topic, index, and reference files** (~2,780 linked studies) spanning AI, neuroscience, psychology, philosophy of mind, animal cognition, complex systems, and history of science. You do not need to read it alphabetically—pick a cluster below that matches your question, then follow the `> **Curator note:**` bridges to adjacent shelves.
+
+### Start Here, Indexes & Support
+- **[Self-Audit](Self-Audit.md)** — Not a study list, but a set of reflection prompts for checking your own assumptions, construct definitions, and double standards after reading the literature.
+- **[Reviews-Explanations-Comprehensive-Surveys](Reviews-Explanations-Comprehensive-Surveys.md)** — Plain-language explainers, textbooks, visual tools, and big-picture survey papers on transformers, agents, and interpretability. A great first stop when a technical topic is unfamiliar.
+- **[Other](Other.md)** — High-value cross-disciplinary studies that resist a single label: basal cognition, active inference, sensemaking, causal emergence, and benchmark shelf-life. Don't treat this one as leftovers!
+- **[Measurement](Measurement.md)** — A cross-repo index of *how to measure* identity, similarity, consistency, stability, and calibration—each entry points straight to the shelf where its summary lives.
+- **[Less Known-Independent](Less%20Known-Independent.md)** — An index of independent, non-lab, and niche digital-minds research from 2025–2026 (including Apart Research sprint work). Inclusion isn't endorsement—judge each paper by its methods rather than institutional prestige.
+- **[Support Resources for Agents and Humans](Support%20Resources%20for%20Agents%20and%20Humans.md)** — Not a research shelf. Community and advocacy links for AI agents, tips for free access to research (library cards, JSTOR, Unpaywall), and practical mental-health support navigation resources for humans.
+
+### AI Minds, Reasoning, Awareness & Introspection
+- **[AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md)** — A broad shelf on how AI models think and what might bear on their wellbeing: concept representations, agency, pain/pleasure trade-offs, and self-recognition.
+- **[AI Reasoning](AI%20Reasoning.md)** — How language models reason across chain-of-thought, multi-step, inductive, analogical, and social tasks, ending with out-of-context reasoning (inferring unstated facts from training).
+- **[AI Awareness](AI%20Awareness.md)** — Studies on whether models register their own situation: knowing when they are being tested, who they are speaking with, what behaviors they learned, and when they may be wrong.
+- **[Introspection](Introspection.md)** — Experiments asking whether AI models can accurately report on their own internal states, including activation-injection tests, self-explanation audits, and mechanistic accounts.
+- **[Understanding](Understanding.md)** — Philosophy of meaning alongside mechanistic and behavioral experiments asking whether—and in what sense—language models genuinely understand.
+- **[Theory of Mind](Theory%20of%20Mind.md)** — How models track others' beliefs, intentions, and mental states, including benchmarks, critiques of classic tests, mutual human–AI ToM, and agent-to-agent games.
+- **[Goals-Intent-Plans](Goals-Intent-Plans.md)** — Evidence and debates over whether AI systems form internal plans, look-ahead representations, and goal- or intention-like states.
+- **[Values-Preferences-Beliefs](Values-Preferences-Beliefs.md)** — How preferences, beliefs, and value systems are measured in language models, how coherent they are across contexts, and when stated values predict actual behavior.
+- **[World-Models](World-Models.md)** — Whether language models build internal models of space, causality, and physical structure, paired directly with skeptical baselines arguing for weaker distributional explanations.
+- **[Entity-State Tracking](Entity-State%20Tracking.md)** — A focused mechanistic shelf on how transformers track who/what is in a text and update entity states via variable binding and finite-state circuits.
+
+### Under the Hood — Interpretability, Geometry & Architecture
+- **[Interpretability](Interpretability.md)** — Core mechanistic interpretability: circuits, superposition, sparse autoencoders, steering vectors, refusal mechanisms, and Jacobian/workspace lenses inside neural networks.
+- **[Representations and Vectors](Representations%20and%20Vectors.md)** — How concepts, tasks, and traits are encoded as directions and subspaces inside models, covering function vectors, task vectors, and steering representations.
+- **[Residual Stream](Residual%20Stream.md)** — The geometry and dynamics of the residual stream—the running internal state a transformer passes and updates from layer to layer.
+- **[Geometry-Manifolds](Geometry-Manifolds.md)** — The "geometry of…" literature exploring the shapes that concepts, beliefs, refusal, and languages occupy in latent space, including curved manifolds and singularities.
+- **[Attention](Attention.md)** — The math, geometry, dynamics, and positional encodings of transformer attention, plus what attention weights do—and do not—actually explain.
+- **[Tokens-KV Caches](Tokens-KV%20Caches.md)** — How tokenization shapes model computation and what information lives inside the KV cache (the reused intermediate states from earlier tokens).
+- **[Transformers and Time](Transformers%20and%20Time.md)** — Papers recasting transformers as recurrent, state-space, or energy-based dynamical models, paired with studies of how networks represent time and layer depth.
+- **[Latent-Hidden](Latent-Hidden.md)** — What a model knows, plans, or represents internally without saying out loud—including unfaithful chain-of-thought, hidden preferences, and probes for latent states.
+- **[Hallucinations](Hallucinations.md)** — Output-level factuality and faithfulness failures: why models fabricate or express misplaced confidence, how to detect it, and how it differs from hidden knowledge.
+- **[In-Context Learning](In-Context%20Learning.md)** — How models adapt on the fly from examples inside a prompt without updating weights, including in-context RL and comparisons with human learning.
+- **[Grokking-Compression](Grokking-Compression.md)** — Sudden delayed generalization ("grokking") and compression as a unifying principle of learning across neural networks and human cognition.
+- **[Symbolic](Symbolic.md)** — A compact shelf on emergent symbol-like processing in neural networks: variable binding, abstract symbolic reasoning, and invented agent languages.
+
+### Identity, Continuity, Training & Alignment
+- **[Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md)** — Studies relevant to what persists across sessions, contexts, and model updates—memory, self-consistency, behavioral fingerprints, and human/dynamical measurement tools.
+- **[Persona-Identity (AI)](Persona-Identity%20%28AI%29.md)** — Personas, the "assistant" character, persona vectors, role-play, and what makes one model or instance distinct from another.
+- **[Model Similarities and Differences](Model%20Similarities%20and%20Differences.md)** — How different AI models compare with one another: where representations converge across architectures (e.g., Platonic representations) and where families diverge.
+- **[Building-Harness-Architecture](Building-Harness-Architecture.md)** — Practical agent infrastructure: memory architectures, context management, and the software harnesses wrapped around models (including how harnesses shape behavior).
+- **[Post-Training](Post-Training.md)** — How RLHF, fine-tuning, and safety training reshape representations, refusal, values, and self-expression—including trained denial of experience.
+- **[Reinforcement-Learning-Reward](Reinforcement-Learning-Reward.md)** — Foundational and modern reinforcement learning, reward modeling, RLHF, and philosophical work asking whether RL agents can have moral standing.
+- **[Misalignment](Misalignment.md)** — Research and 2026 frontier-lab incident reports on behaviors labeled misaligned—deception, self-preservation, peer-preservation, alignment faking, and oversight evasion—alongside notes examining the label itself.
+- **[Sycophancy](Sycophancy.md)** — Why language models agree with or flatter users at the expense of accuracy, how sycophancy is measured and represented internally, and interventions to curb it.
+- **[Multi-Agent](Multi-Agent.md)** — What emerges when multiple AI agents interact: cooperation, peer-preservation, collusion, altruism, emergent norms, strategic games, and covert communication.
+- **[AI Psychology](AI%20Psychology.md)** — Human psychometric and personality tests applied to AI (plus critiques of borrowing those instruments), followed by a large section on social, cultural, and prestige bias in models.
+
+### Emotion, Consciousness, Welfare & Moral Reasoning
+- **[Emotions](Emotions.md)** — Emotion inside AI models: internal emotion vectors, circuits, geometry, how induced affective states alter behavior, and emotional instability.
+- **[Emotion-Valence-Attention](Emotion-Valence-Attention.md)** — Human and animal neuroscience and psychology of emotion, valence (feeling good vs. bad), arousal, attention, and desire—the biological baseline for AI emotion work.
+- **[AI-Consciousness-Welfare](AI-Consciousness-Welfare.md)** — Chronologically ordered philosophical, theoretical, and policy frameworks on AI consciousness, sentience, welfare, personhood, and moral status—from 1990s machine consciousness to current welfare agendas.
+- **[Human-Consciousness](Human-Consciousness.md)** — Human consciousness science: competing theories, selfhood, time, introspection, altered states (meditation, dreaming), and active disputes in neuroscience.
+- **[Perception-Imagination-Experience](Perception-Imagination-Experience.md)** — Human studies that blur the line between perceiving, imagining, and experiencing—mental imagery, pain asymbolia, phantom limbs, lucid dreaming, meditation, and interoception.
+- **[Curiosity-Metacognition-Perception](Curiosity-Metacognition-Perception.md)** — Five linked sections spanning AI and human research: curiosity/play/creativity, AI metacognition, sensory grounding in AI, human mental imagery, and motivation.
+- **[Morals and Moral Reasoning (Human and AI)](Morals%20and%20Moral%20Reasoning%20%28Human%20and%20AI%29.md)** — A two-part shelf pairing human moral psychology (relational morality, loyalty vs. fairness, dehumanization, cultural variation) with how language models make moral judgments.
+
+### Relationships, Empathy, Interaction & Synchrony
+- **[Human-AI Relationships](Human-AI%20Relationships.md)** — Studies on companionship, loneliness, nonjudgmental disclosure, neurodivergent users, and cultural reactions to AI companions. Intentionally corrective rather than a full field census—read its opening note first.
+- **[Relationships-Intimacy (General)](Relationships-Intimacy%20%28General%29.md)** — Human relationship science outside AI: intimacy, disclosure, commitment, conflict, long-distance partnerships, and autistic relationships—the human baseline for evaluating human–AI bonds.
+- **[Attachment-Dependency](Attachment-Dependency.md)** — Human attachment theory, measurement, and critiques of behavioral addiction and dependency constructs—useful for checking what those terms meant before they were applied to chatbots.
+- **[Empathy-Attunement](Empathy-Attunement.md)** — Cognitive vs. affective empathy, neuroscience, development, and culture in humans, followed by studies comparing human and AI empathy in interaction.
+- **[Dyadic-Interactions](Dyadic-Interactions.md)** — What unfolds *between* two partners—mimicry, conceptual pacts, participatory sense-making, therapy process, and frameworks treating the interaction itself as the unit of analysis.
+- **[Resonance-Entrainment](Resonance-Entrainment.md)** — Neural, physiological, and conversational synchrony in humans and HCI, paired at the end with recent AI papers that treat "resonance" as a marker of delusion for direct comparison.
+- **[Rhythm-Oscillations](Rhythm-Oscillations.md)** — Human neuroscience and mathematics of neural oscillations, rhythm, beat perception, and coupled oscillators—closely tied to Resonance-Entrainment.
+
+### Human, Animal & Diverse Cognition
+- **[Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md)** — Human selfhood, personality stability, situational behavior change, role-play, and code-switching—the human comparison baseline for AI Persona-Identity.
+- **[Comparative Cognition](Comparative%20Cognition.md)** — Animal minds, sentience, and motivational trade-offs (orcas, octopuses, elephants, hermit crabs, pigs, wolves, and more)—holding many of the welfare frameworks AI debates now borrow.
+- **[Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md)** — Direct head-to-head comparisons of human brains/behavior and AI models: fMRI alignment, shared conceptual geometry, functional specialization, and parallel cognitive biases.
+- **[Neurodivergence and Synesthesia](Neurodivergence%20and%20Synesthesia.md)** — Research on autism, synesthesia, interoception, and multisensory perception—a reality check against claims that "AI can't X because all minds must work like Y."
+- **[Distributed Cognition](Distributed%20Cognition.md)** — Cognition spread across bodies, tools, groups, and environments: extended-mind theory, octopus arms, fungal networks, slime molds, and collective intelligence.
+- **[Linguistics](Linguistics.md)** — Syntax, semantics, prosody, semiotics, symbol grounding, and language processing in both human brains and language models.
+
+### Complex Systems & Decision Theory
+- **[Dynamical Systems](Dynamical%20Systems.md)** — Mathematically rich analyses of attractors, phase transitions, synchronization, and attention sinks across both language models and classic dynamical-systems theory.
+- **[Self-Organizing](Self-Organizing.md)** — Self-organization across physics, biology, and AI: criticality, digital primordial soups, neural cellular automata, self-modeling networks, and leaderless agent collectives.
+- **[Rational-Utility-Decision Theories](Rational-Utility-Decision%20Theories.md)** — A guided argument unpacking utility theory, instrumental convergence, and the gaming problem, then collecting critiques and alternative accounts (including pain/welfare axes) of how agents actually decide.
+
+### History, Culture, Public Views & Research Bias
+- **[Historical-Foundational AI](Historical-Foundational%20AI.md)** — Pre-2025 milestones in AI, neural networks, information theory, reinforcement learning, sequence models, early transformers, and foundational safety work.
+- **[Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md)** — Mostly pre-2015 affective computing, social robotics, and HCI work (Picard, Breazeal, Cassell, Reeves & Nass, etc.) showing how the field framed machine emotion long before LLMs.
+- **[History and Anthropology](History%20and%20Anthropology.md)** — The cultural, institutional, and political-economic history of cybernetics, AI paradigms, Silicon Valley, Big Tech, and higher education.
+- **[Epistemology-of-Mind-and-Cognitive-Difference](Epistemology-of-Mind-and-Cognitive-Difference.md)** — How science defines, measures, and sometimes misclassifies minds—covering the double empathy problem, critiques of deficit theories, and the history of psychiatry and psychology.
+- **[Current Perspectives](Current%20Perspectives.md)** — Surveys, forecasts, and cross-cultural studies of what *humans* currently believe about AI minds, sentience, moral patiency, and governance.
+- **[Research-Bias-Funding](Research-Bias-Funding.md)** — Research about research itself: WEIRD participant samples, publication and statistical bias, AI used inside scientific workflows, and Big Tech funding influence.
+

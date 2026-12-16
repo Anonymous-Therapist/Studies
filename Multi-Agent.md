@@ -33,7 +33,7 @@ This research addresses the challenge of Multi-Agent Inverse Reinforcement Learn
 
 Link: https://arxiv.org/pdf/2509.07650
 
-> **Curator note:** Also listed in [Rational-Utility-Decision Theories](Rational-Utility-Decision%20Theories.md); pairs with Li et al. (2025) and Cassel et al. (2026) below.
+> **Curator note:** Also listed in [Rational-Utility-Decision Theories](Rational-Utility-Decision%20Theories.md); pairs with Li et al. (2025) and Cassel et al. (2026) below, and sits in productive tension with relational morality in [Morals and Moral Reasoning (Human and AI)](Morals%20and%20Moral%20Reasoning%20%28Human%20and%20AI%29.md) (Earp et al., 2021; Rai & Fiske, 2011; Nokhiz et al., 2026): what happens if an agent's willingness to help depends on the kind of relationship and its respective obligations rather than a general disposition toward altruism? Would the inferred altruism parameter stay stable across relationships, or would a model mistake differentiated obligations for inconsistent preferences?
 
 ### MultiAgentBench: Evaluating the Collaboration and Competition of LLM agents (Zhu et al., 2025)
 

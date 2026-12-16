@@ -1,0 +1,60 @@
+name: Flag a Study or Methodological Concern
+description: Report a flawed, retracted, unethical, or mischaracterized study—or suggest a methodological caveat.
+title: "[Flag] "
+labels: ["methodological-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep this library accurate and responsible! As noted in `README.md`, not every study has been audited line-by-line, and NotebookLM summaries can occasionally over-smooth or misstate a paper's results.
+
+  - type: input
+    id: file_name
+    attributes:
+      label: File name
+      description: Which topic file contains the study?
+      placeholder: "e.g., Theory of Mind.md or Human-AI Relationships.md"
+    validations:
+      required: true
+
+  - type: input
+    id: study_citation
+    attributes:
+      label: Study title, author(s), and year
+      placeholder: "e.g., Mind and Moral Status Attribution in Large Language Models (Metzgar et al., 2026)"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: concern_type
+    attributes:
+      label: Type of concern
+      description: Select all that apply.
+      options:
+        - label: Methodological or statistical flaw
+        - label: Unethical research practices or undisclosed conflict of interest
+        - label: Retracted, corrected, or formally disputed paper
+        - label: NotebookLM summary inaccurately reflects the paper
+        - label: Construct-validity, measurement, or framing concern
+        - label: Other
+
+  - type: dropdown
+    id: suggested_action
+    attributes:
+      label: Suggested action
+      options:
+        - Add a methodological caveat / curator note
+        - Revise or tighten the summary
+        - Remove the study from the repository
+        - Not sure — flagging for review
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and supporting evidence
+      description: Please share specifics (e.g., methods issue, relevant section/table, link to a retraction notice, replication, or critique).
+      placeholder: Describe what you noticed and why it matters...
+    validations:
+      required: true

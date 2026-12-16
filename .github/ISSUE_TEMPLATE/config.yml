@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Read the Repository Guide & Curation Notes
+    url: https://github.com/Anonymous-Therapist/Studies/blob/main/README.md
+    about: Start here to see how summaries, links, and shelves are organized.
+  - name: Self-Audit & Evidence Checklist
+    url: https://github.com/Anonymous-Therapist/Studies/blob/main/Self-Audit.md
+    about: Questions for evaluating study methods, constructs, and assumptions.

@@ -1,0 +1,45 @@
+name: Suggest a Paper or Bridge Connection
+description: Recommend a study to add to a shelf, or propose a cross-topic bridge between existing studies.
+title: "[Suggestion] "
+labels: ["paper-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggestions for papers, comparative/human baselines, critiques, and cross-shelf bridge connections are always welcome! If you're suggesting your own work, that's welcome too—just say so.
+
+  - type: input
+    id: citation
+    attributes:
+      label: Paper title, author(s), and year
+      description: Suggesting a bridge between studies already in the library? List both of them here.
+      placeholder: "e.g., Paper Title (Author et al., 2026)"
+    validations:
+      required: true
+
+  - type: input
+    id: link
+    attributes:
+      label: Link to the paper
+      description: Open-access links (arXiv, PMC, ACL Anthology, university repo, author PDF) are preferred when available, or a DOI. Leave blank if you are only suggesting a bridge.
+      placeholder: "https://arxiv.org/abs/... or https://doi.org/..."
+    validations:
+      required: false
+
+  - type: input
+    id: shelf
+    attributes:
+      label: Suggested topic file(s)
+      description: Which shelf (or shelves) does this fit best? Leave blank if unsure.
+      placeholder: "e.g., Misalignment.md, Morals and Moral Reasoning (Human and AI).md"
+    validations:
+      required: false
+
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why it fits (and any bridge connections)
+      description: Briefly describe what the paper shows and any existing papers or shelves in this repo it pairs with, tests, or complicates.
+      placeholder: What does this paper add to the map?
+    validations:
+      required: true

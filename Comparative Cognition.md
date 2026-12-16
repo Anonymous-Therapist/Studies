@@ -137,7 +137,7 @@ To determine whether invertebrates can consciously suffer rather than merely rea
 
 Link: https://doi.org/10.1016/j.applanim.2009.03.013
 
-> **Curator note:** See also [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md)—specifically "Can LLMs make trade-offs involving stipulated pain and pleasure states?" (Keeling et al., 2024) and "Beyond Behavioural Trade-Offs: Mechanistic Tracing of Pain-Pleasure Decisions in an LLM" (Bianco et al., 2025)—and [Emotions](Emotions.md) ("The Pain Axis", Berg et al., 2026).
+> **Curator note:** See also [Perception-Imagination-Experience](Perception-Imagination-Experience.md)—specifically *Pain Asymbolia* (Gerrans, 2020) and *A plank across the explanatory gap* (Pauen, 2025), which split sensory detection from affective aversiveness ("does it register pain vs. does it *mind*?")—alongside the AI pain trade-off and relief-seeking studies in [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md) (*Can LLMs make trade-offs involving stipulated pain and pleasure states?*, Keeling et al., 2024; *Beyond Behavioural Trade-Offs*, Bianco et al., 2025), [Rational-Utility-Decision Theories](Rational-Utility-Decision%20Theories.md) (*The Pain Axis*, Tagliabue et al., 2026; Ren et al., 2025; Han, Chalmers, & Izmailov, 2026), and [Emotions](Emotions.md).
 
 ### Cognitive adaptations of social bonding in birds (Emery et al., 2007)
 

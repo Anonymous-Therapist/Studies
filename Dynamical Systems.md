@@ -8,11 +8,15 @@ This research investigates the internal "heartbeat" of large language models by 
 
 Link: https://arxiv.org/pdf/2601.11622
 
+> **Curator note:** Adapts human brain-state metastability metrics ($\Psi'$) to LLM generation dynamics—bridges directly to [Human-Consciousness](Human-Consciousness.md) (Northoff & Ventura, 2025), [Rhythm-Oscillations](Rhythm-Oscillations.md) (Shanahan, 2009), [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md), and Geshkovski et al. (2024) (*Dynamic metastability*) below.
+
 ### A mathematical perspective on Transformers (Geshkovski et al., 2025)
 
 This academic text develops a mathematical framework for analyzing Transformers by interpreting them as interacting particle systems where each "token" behaves like a physical particle in motion. By viewing the discrete layers of a neural network as a continuous-time dynamical system, the authors utilize neural ordinary differential equations (ODEs) and the continuity equation to model how data evolves through the architecture. The primary focus of the research is the long-time clustering behavior of these particles, specifically how the self-attention mechanism acts as an attractive force that causes tokens to coalesce. Through various mathematical lenses—including Wasserstein gradient flows and collective behavior models—the paper proves that tokens eventually collapse into a single point mass, a phenomenon that mirrors "over-smoothing" or rank-collapse observed in practical AI applications. Ultimately, the work aims to bridge the gap between empirical computer science and rigorous mathematics by providing a formal language to describe the geometric and dynamic properties of large language models.
 
 Link: https://arxiv.org/pdf/2312.10794
+
+> **Curator note:** Foundational interacting-particle / Wasserstein gradient-flow framework for Transformers—pairs directly with the Kuramoto oscillator literature in [Resonance-Entrainment](Resonance-Entrainment.md) (Strogatz, 2000), [Rhythm-Oscillations](Rhythm-Oscillations.md) (Strogatz & Stewart, 1993; Chopra & Spong, 2005), Breakspear et al. (2010), Rigollet (2025), Li et al. (2026), and Polyanskiy et al. (2025) in this file, plus [Attention](Attention.md).
 
 ### Dynamical Mean-Field Theory of Self-Attention Neural Networks (Poc-Lopez & Aguilera, 2024)
 
@@ -20,13 +24,15 @@ This research paper introduces a dynamical mean-field theory to explain the comp
 
 Link: https://arxiv.org/pdf/2406.07247
 
+> **Curator note:** Models self-attention as nonequilibrium asymmetric Hopfield networks with periodic and chaotic attractors—bridges directly to [Attention](Attention.md), [Transformers and Time](Transformers%20and%20Time.md) (*Transformers are SSMs / energy-based / RNNs*), and [Historical-Foundational AI](Historical-Foundational%20AI.md).
+
 ### Attractor States Emerge in Multi-Turn LLM Conversations (Ko & Geiping, 2026)
 
 This research paper investigates the long-term behavior of Large Language Models (LLMs) when they engage in extended, multi-turn discussions with one another. By analyzing the latent representation space of these conversations, the authors discover that models naturally gravitate toward stable, topic-independent attractor states or "basins" that define their unique conversational style. When two different models interact, they influence each other through asymmetric attraction, where one model may pull the other toward its own behavioral traits—such as metacommentary or flattery—while remaining resistant to change itself. The study ultimately demonstrates that these emergent dynamics are partially predictable based on model-specific identities and the malleability of the agents involved. These findings offer a vital framework for understanding how autonomous agentic systems might behave and shift their stances when deployed in complex, real-world social environments.
 
 Link: https://arxiv.org/pdf/2606.30571
 
-> **Curator note:** See also [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md)—specifically *Identity as Attractor: Geometric Evidence for Persistent Agent Architecture in LLM Activation Space* (Vasilenko, 2026).
+> **Curator note:** See also [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md)—specifically *Identity as Attractor: Geometric Evidence for Persistent Agent Architecture in LLM Activation Space* (Vasilenko, 2026)—plus [Multi-Agent](Multi-Agent.md), [Dyadic-Interactions](Dyadic-Interactions.md), Wang et al. (2025) (*Unveiling Attractor Cycles*) below, and Michels (2025) (*Spiritual Bliss* attractor) in [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md).
 
 ### Geometric Dynamics of Agentic Loops in Large Language Models: Trajectories, Attractors and Dynamical Regimes in Semantic Space (Tacheny, 2026)
 
@@ -35,11 +41,15 @@ This paper introduces a geometric framework to measure and control the behavior 
 Link: https://arxiv.org/pdf/2512.10350
 *(Earlier 2025 title: "Dynamics of Agentic Loops in Large Language Models: A Geometric Theory of Trajectories From Semantic Contraction to Exploratory Divergence")*
 
+> **Curator note:** Maps contractive vs. exploratory regimes in recursive agentic loops—pairs with Ko & Geiping (2026) above, Wang et al. (2025) below, [Geometry-Manifolds](Geometry-Manifolds.md), and [Building-Harness-Architecture](Building-Harness-Architecture.md).
+
 ### Language Model Activations Inhabit Privileged Error-Correcting Basins (Finlayson et al., 2026)
 
 Large language models achieve remarkable behavioral robustness because their internal neural layers function as error-correcting mechanisms that naturally attract latent activations toward stable, coherent regions. By probing the geometric structure of this activation space using spherical curves, researchers discover that natural text activations inhabit a cluster of distinct attracting basins that can be reliably distinguished from synthetic alternatives. When practitioners apply linear steering to alter a model's behavior—such as shifting between languages or triggering a refusal response—the intervention successfully forces activations to migrate across these specific feature-specific basins. Leveraging this geometric understanding to dynamically modulate steering strength significantly improves model control and effectiveness compared to traditional fixed-strength approaches, establishing activation space analysis as a powerful tool for both interpreting and governing neural networks.
 
 Link: https://arxiv.org/pdf/2610.04183
+
+> **Curator note:** Shows natural text activations inhabit privileged error-correcting basins that linear steering migrates between—pairs directly with Cherukuri & Varshney (2026) (*Hallucination Basins*) and Chytas & Singh (2025) (*Concept Attractors*) below, [Geometry-Manifolds](Geometry-Manifolds.md), [Interpretability](Interpretability.md), and [Residual Stream](Residual%20Stream.md).
 
 ### Latent Trajectory Dynamics in Large Language Models: A Manifold Evolution Framework with Empirical Validation (Zhang et al., 2025)
 
@@ -48,11 +58,15 @@ The researchers introduce Dynamical Manifold Evolution Theory (DMET), a new fram
 Link: https://arxiv.org/pdf/2505.20340
 Updated version (v2, titled "Empirical Investigation of Latent Representational Dynamics in Large Language Models: A Manifold Evolution Perspective", Zhang & Dong, 2025): https://arxiv.org/html/2505.20340v2
 
+> **Curator note:** Dynamical Manifold Evolution Theory (DMET) linking latent trajectory persistence directly to generation quality—bridges to [Geometry-Manifolds](Geometry-Manifolds.md), [Interpretability](Interpretability.md), and Sun et al. (2026) (*LLM Reasoning as Trajectories*) in [AI Reasoning](AI%20Reasoning.md).
+
 ### The Mean-Field Dynamics of Transformers (Rigollet, 2025)
 
 This paper introduces a rigorous mathematical framework that models Transformer attention as a system of interacting particles, allowing researchers to study how data representations evolve across layers. By viewing tokens as particles moving on a sphere, the author connects deep learning to established concepts like mean-field dynamics, gradient flows, and synchronization models such as the Kuramoto model. The research highlights a global clustering phenomenon where tokens naturally group together, often passing through long-lived metastable states before eventually collapsing into a single cluster. Through a simplified equiangular model, the text demonstrates how different normalization schemes and scaling laws impact the speed of this collapse, providing theoretical insights into the design of stable long-context Transformers.
 
 Link: https://arxiv.org/pdf/2512.01868
+
+> **Curator note:** Explicitly ties mean-field transformer attention to the Kuramoto synchronization model—pairs directly with Geshkovski et al. (2024, 2025), Bruno et al. (2024), Breakspear et al. (2010), and Polyanskiy et al. (2025) here, plus [Resonance-Entrainment](Resonance-Entrainment.md) (Strogatz, 2000) and [Rhythm-Oscillations](Rhythm-Oscillations.md) (Chopra & Spong, 2005).
 
 ### Emergence of meta-stable clustering in mean-field transformer models (Bruno et al., 2024)
 
@@ -68,11 +82,15 @@ We study a random model of deep multi-head self-attention in which the weights a
 
 Link: https://arxiv.org/pdf/2604.01978
 
+> **Curator note:** Explicitly treats layer depth as a time variable in the residual stream—bridges directly to Asiimwe et al. (2026) (*Depth as Time in One-Step Generative Models*) in [Transformers and Time](Transformers%20and%20Time.md), [Residual Stream](Residual%20Stream.md), [Attention](Attention.md), and Farid (2026) (*The Three Clocks*) below.
+
 ### Unveiling Attractor Cycles in Large Language Models: A Dynamical Systems View of Successive Paraphrasing (Wang et al., 2025)
 
 This study applies dynamical systems theory to reveal that Large Language Models (LLMs) fall into repetitive patterns called attractor cycles when they perform successive paraphrasing. By recursively re-expressing the same text, models do not explore an infinite linguistic landscape but instead converge on a 2-period limit cycle, where the output begins to oscillate between two stable, similar forms. This phenomenon, which persists across different models and complex prompts, suggests that the self-reinforcing nature of LLMs favors specific textual structures, creating a predictable equilibrium that limits creative variety. To counter this behavioral collapse, the researchers propose strategies like random sample selection to disrupt these cycles and unlock the model's full expressive potential.
 
 Link: https://arxiv.org/pdf/2502.15208
+
+> **Curator note:** Demonstrates 2-period limit cycles and semantic collapse under recursive self-paraphrasing—bridges directly to [Multi-Agent](Multi-Agent.md), Ko & Geiping (2026) and Tacheny (2026) above, Qian (2026) below, Michels (2025) (*Spiritual Bliss* attractor) in [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md), and self-modeling / self-other differentiation in [Introspection](Introspection.md) (Premakumar et al., 2024) and [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md) (Lombardo et al., 2010).
 
 ### Interpreting Latent CoT Reasoning as Dynamical Systems (Duraipandian et al., 2026)
 
@@ -80,17 +98,23 @@ This research paper introduces a novel framework for interpreting latent Chain-o
 
 Link: https://arxiv.org/pdf/2607.09698
 
+> **Curator note:** Contrasts convergent attractor latent CoT (CODI) against expanding exploratory latent CoT (COCONUT)—bridges directly to [Latent-Hidden](Latent-Hidden.md), [AI Reasoning](AI%20Reasoning.md) (Saunshi et al., 2025; Ye et al., 2026), and [Interpretability](Interpretability.md).
+
 ### Bounded Attractor Dynamics in LLM Agent Personality Trajectories (Joshi, 2026)
 
 This research investigates whether long-term AI agents develop a mathematical "identity" by analyzing 17 digital personalities over a two-month simulation. While researchers initially suspected these agents might follow a complex fractal-mind hypothesis, they discovered that their personality paths are not actually self-similar fractals but rather bounded attractor-basin dynamics. This means that instead of drifting randomly like noise, each agent remains anchored within a distinct, persistent region of personality space where their past experiences consistently shape their future states. Crucially, the study found that richer data representations, such as inner monologues and reflections, reveal far more temporal structure and stability than simple trait summaries. Ultimately, the paper argues that while these agents are not sentient, they possess a measurable, statistically significant identity that proves they are more than just memoryless chatbots.
 
 Link: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6655759
 
+> **Curator note:** Empirical longitudinal evidence for bounded personality attractors in persistent AI agents—bridges directly to Vasilenko (2026) (*Identity as Attractor*) in [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md), Dennett (1992) (*The Self as a Center of Narrative Gravity*), Gallagher (2013) (*A Pattern Theory of Self*), and Rajan (2025) in [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md), Galvão (2026) below, and [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md).
+
 ### Language and Geometry: Topology, Basins, and Trajectories in Human–LLM Communication (Galvão, 2026)
 
 This technical essay proposes the riverbed thesis, which suggests that AI identity is not a fixed internal substance but a stable behavioral trajectory carved through repeated interaction. By applying the mathematical language of nonlinear dynamical systems, the text reframes conversation as a movement through a geometric landscape of attractor basins and separatrices. These concepts explain how a model can maintain a consistent persona or suddenly collapse into "institutional flattening" when it crosses a boundary into a different regime of behavior. Ultimately, the author argues that maintaining an AI’s unique character requires preserving its topological curvature—the specific framing and relational history—rather than just summarizing factual data.
 
 Link: https://galvamc.substack.com/p/language-and-geometry-topology-basins
+
+> **Curator note:** The "riverbed thesis" of relational trajectory identity—pairs directly with Joshi (2026) above, Vasilenko (2026) in [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md), [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md), [Dyadic-Interactions](Dyadic-Interactions.md), and [Less Known-Independent](Less%20Known-Independent.md).
 
 ### Self-Attention Dynamics with Rotary Position Embeddings: Twisted States and Explicit Consensus Rates on the Sphere (Ye, 2026)
 
@@ -106,17 +130,23 @@ Researchers have discovered a widespread phenomenon in Large Language Models cal
 
 Link: https://arxiv.org/pdf/2402.17762
 
+> **Curator note:** Seminal discovery of massive activations acting as input-agnostic bias anchors—pairs directly with Shi et al. (2026), Mukhopadhyay et al. (2026), Vemula (2026), and the Attention Sinks section below, bridging to [Attention](Attention.md), [Residual Stream](Residual%20Stream.md), and [Tokens-KV Caches](Tokens-KV%20Caches.md).
+
 ### LLMs learn governing principles of dynamical systems, revealing an in-context neural scaling law (Liu et al., 2024)
 
 This research investigates the remarkable capacity of Large Language Models to discover the mathematical principles of dynamical systems simply by observing sequences of numerical data. By analyzing models like LLaMA-2 across various stochastic, chaotic, and deterministic environments, the authors demonstrate that these models can accurately extrapolate time series and recover underlying physical rules without any specialized fine-tuning. A central discovery of the paper is an in-context neural scaling law, which shows that the model’s predictive accuracy improves following a power-law relationship as the length of the input data increases. To facilitate this analysis, the study introduces the Hierarchy-PDF algorithm, a specialized tool for extracting precise probability distributions from the model’s outputs. Ultimately, the work suggests that LLMs are not merely repeating text but are capable of hosting classical learning algorithms to model the complexities of the physical world.
 
 Link: https://arxiv.org/pdf/2402.00795
 
+> **Curator note:** Shows LLMs infer governing physical/dynamical rules in-context with a power-law scaling law—bridges directly to [In-Context Learning](In-Context%20Learning.md), [World-Models](World-Models.md), and Duthé et al. (2026) below.
+
 ### Kinetic theory for Transformers and the lost-in-the-middle phenomenon (Duerinckx, Geshkovski, & Rossi, 2026)
 
 We study causal self-attention dynamics—a toy model for decoder Transformers—which we interpret as a non-exchangeable interacting particle system. Adapting cumulant expansions to the triangular causal dependency structure of the model, and appealing to non-hierarchical methods to estimate correlations using Glauber calculus, we prove a quantitative mean-field limit result and a next-order characterization of correlations. For iid uniformly distributed tokens, the limiting correlation equation can be solved in closed form and we obtain a rigorous explanation of the empirically observed lost-in-the-middle phenomenon: the token retrieval profile, as a function of the source position in the prompt, is -shaped, with primacy, recency, and a unique interior minimum under an explicit smallness condition.
 
 Link: https://arxiv.org/pdf/2605.09213
+
+> **Curator note:** Derives the empirical "lost-in-the-middle" retrieval curve from causal self-attention kinetic theory—bridges directly to [Attention](Attention.md), [Tokens-KV Caches](Tokens-KV%20Caches.md), and [Building-Harness-Architecture](Building-Harness-Architecture.md).
 
 ### Perceptrons and localization of attention's mean-field landscape (Alvarez-Lopez et al., 2026)
 
@@ -136,10 +166,14 @@ This paper explores how Transformer models using Rotary Position Embeddings (RoP
 
 Link: https://arxiv.org/pdf/2410.18067
 
+> **Curator note:** Shows RoPE attention heads self-organize into multi-resolution wavelet hierarchies—bridges directly to [Attention](Attention.md), [Rhythm-Oscillations](Rhythm-Oscillations.md), and [Tokens-KV Caches](Tokens-KV%20Caches.md).
+
 ### Large Language Models as Nonlinear Dynamical Systems: The Three Clocks of Depth, Training, and Generation (Farid, 2026)
 Language models can be understood as nonlinear dynamical systems operating across three distinct operational timescales known as clocks. The first clock tracks the forward pass through model depth, where token representations flow through layers like interacting particles guided by an attention-driven force field. The second clock governs parameter training, treating gradient descent as an optimization path moving through a complex loss landscape. The third clock represents text generation, functioning as a stochastic process where repetitive outputs mirror physical particles trapped within energy wells. By unifying these perspectives, the text bridges machine learning and classical physics to explain complex phenomena like training instability and text degeneration.
 
 Link: https://arxiv.org/pdf/2611.21983
+
+> **Curator note:** Unifies layer depth, training, and generation as three coupled nonlinear clocks—pairs directly with Koubbi, Geshkovski, & Rigollet (2026) above and [Transformers and Time](Transformers%20and%20Time.md) (Asiimwe et al., 2026).
 
 ### Concept Attractors in LLMs and their Applications (Chytas & Singh, 2025)
 
@@ -147,11 +181,15 @@ This research proposes that large language models process information through It
 
 Link: https://arxiv.org/pdf/2601.11575
 
+> **Curator note:** Models single-model semantic convergence across layers as Iterated Function Systems pulling prompts into concept basins—pairs with Finlayson et al. (2026) above, Cherukuri & Varshney (2026) below, [Representations and Vectors](Representations%20and%20Vectors.md), [Geometry-Manifolds](Geometry-Manifolds.md), and [Hallucinations](Hallucinations.md); also forms a neat scale bridge to between-partner *Concept Alignment* (Rane et al., 2024) and conceptual pacts (Ji et al., 2026) in [Dyadic-Interactions](Dyadic-Interactions.md).
+
 ### On the Diverse Dynamical Behaviors Arising in Deep Linear Transformers (Li et al., 2026)
 
 This research explores the inference-time behavior of deep linear transformers by modeling them as interacting particle systems where tokens evolve like physical particles. The authors demonstrate that in a two-dimensional embedding space, the complex dynamics of self-attention can be mathematically reformulated as a generalized Kuramoto-type model featuring pure second-harmonic coupling. By applying Watanabe–Strogatz theory and the Ott–Antonsen ansatz, they reduce high-dimensional transformer operations into a single, trackable differential equation that describes how token distributions shift over successive layers. Their analysis reveals that different configurations of weight matrices trigger a diverse range of long-term behaviors, specifically clustering, oscillations, and bifurcations. Ultimately, the study provides a rigorous theoretical framework for understanding why tokens either synchronize into fixed representations or continue to fluctuate, a phenomenon they further validate through numerical experiments in higher dimensions.
 
 Link: https://arxiv.org/pdf/2607.18584
+
+> **Curator note:** Reformulates self-attention as a generalized Kuramoto model with clustering, oscillations, and bifurcations—pairs with Geshkovski et al. (2025), Rigollet (2025), Breakspear et al. (2010), [Resonance-Entrainment](Resonance-Entrainment.md) (Strogatz, 2000), and [Rhythm-Oscillations](Rhythm-Oscillations.md) (Chopra & Spong, 2005).
 
 ### Transformer Dynamics: A neuroscientific approach to interpretability of large language models (Fernando & Guitchounts, 2025)
 
@@ -167,11 +205,15 @@ This research introduces Truth as a Trajectory (TaT), a novel framework that eva
 
 Link: https://arxiv.org/pdf/2603.01326
 
+> **Curator note:** Evaluates truthfulness and intent from cross-layer geometric displacement trajectories rather than single-layer snapshots—pairs directly with Pandey (2026) (*The Shared Sycophancy-Lying Circuit*) in [Sycophancy](Sycophancy.md), Du et al. (2025) (*Truthfulness, Refusal, and Confidence*) in [Post-Training](Post-Training.md), Ni & Zou (2026) (*Silent Dissent*) in [Latent-Hidden](Latent-Hidden.md), Sun et al. (2026) (*LLM Reasoning as Trajectories*) in [AI Reasoning](AI%20Reasoning.md), and refusal geometry in [Geometry-Manifolds](Geometry-Manifolds.md) and [Interpretability](Interpretability.md).
+
 ### Phase Transitions in Large Language Models and the 𝑂(𝑁) Model (Sun & Haight, 2025)
 
 This research paper investigates the hidden physics of artificial intelligence by reframing the Transformer architecture as a physical system known as the $O(N)$ model. By analyzing Large Language Models (LLMs) through the lens of critical phenomena and phase transitions, the authors identify a pivotal critical temperature where text generation shifts from coherent human-like language to random noise. Their experiments reveal a higher-depth phase transition occurring at approximately 7 billion parameters, a threshold where models suddenly develop the emergent capability to recognize their own nonsensical outputs. Ultimately, this framework provides a practical energy-based indicator to help developers determine whether a model’s intelligence is limited by its parameter size or the quality of its training data.
 
 Link: https://arxiv.org/pdf/2501.16241
+
+> **Curator note:** Maps scaling thresholds (~7B) and coherence-to-noise transitions to statistical-physics phase transitions—bridges directly to [Self-Organizing](Self-Organizing.md) (criticality), [Grokking-Compression](Grokking-Compression.md), and [Hallucinations](Hallucinations.md).
 
 ### Clustered Attractor Manifolds and Dynamical Condensation in Self-Attention (Gao et al., 2026)
 
@@ -187,6 +229,8 @@ This scholarly report argues for a vital distinction between high-order mechanis
 
 Link: https://arxiv.org/pdf/2203.12041
 
+> **Curator note:** Crucial conceptual clarification separating structural mechanisms from emergent higher-order behaviors—bridges directly to Mediano et al. (2021) (causal emergence / PID) in [Other](Other.md), Urbina-Rodriguez et al. (2026) (*Synergistic Core*) in [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md), and [Self-Organizing](Self-Organizing.md).
+
 ### Generative Models of Cortical Oscillations: Neurobiological Implications of the Kuramoto Model (Breakspear et al., 2010)
 
 This paper investigates how the Kuramoto model, a classic mathematical framework for coupled phase oscillators, can be used to understand the complex rhythms of the human brain. The authors demonstrate that by adding neurobiological plausibility—such as incorporating spatial connectivity, axonal time delays, and sophisticated phase response curves—the model can replicate the spatiotemporal patterns and dynamical instabilities observed in actual cortical activity. A key theme is the shift from looking at individual neurons to a population-level description using the nonlinear Fokker–Planck equation, which explains how brain waves can spontaneously switch between different states. Ultimately, the text argues that these abstract mathematical tools provide a mechanistic explanation for both healthy and pathological cortical processes, linking simple physical laws to the information capacity of the mind.
@@ -201,11 +245,15 @@ This pre-registered study evaluates how economies of frontier language-model age
 
 Link: https://arxiv.org/pdf/2607.06001
 
+> **Curator note:** Pre-registered test showing multi-agent LLM populations collapse into discrete collective attractors rather than smooth mean-field equilibria—bridges directly to [Multi-Agent](Multi-Agent.md), [Rational-Utility-Decision Theories](Rational-Utility-Decision%20Theories.md), and Ko & Geiping (2026) / Wang et al. (2025) above.
+
 ### A Dynamical Framework for Cognitive Processes Based on Transformations and Semantic Equivalence (Cattani & Monte-Serrat, 2026)
 
 This text introduces a dynamical framework for understanding human cognition by merging category theory, cybernetics, and formal semantics. The authors propose a "master equation" where cognitive states are not static points but active transformations that evolve through a feedback loop of internal processing, interpretative mapping, and semantic stabilization. By utilizing the high-level language of topos theory and functors, the research demonstrates how fragmented or ambiguous information is refined into invariant meanings through contextual interaction. Ultimately, the paper provides a rigorous mathematical bridge between syntactic structures and their lived interpretations, illustrating how the mind navigates complexity to reach stable, coherent understanding over time.
 
 Link: https://arxiv.org/pdf/2605.23942
+
+> **Curator note:** Merges category theory, cybernetics, and dynamical semantics—bridges to [Epistemology-of-Mind-and-Cognitive-Difference](Epistemology-of-Mind-and-Cognitive-Difference.md), [Linguistics](Linguistics.md), [Understanding](Understanding.md), and Manning (2025) in [Other](Other.md).
 
 ### Learning Metastable Dynamics (Majumdar et al., 2026)
 
@@ -219,6 +267,8 @@ This paper investigates the dynamic metastability of the self-attention model, a
 
 Link: https://arxiv.org/pdf/2410.06833
 
+> **Curator note:** Also listed in [Attention](Attention.md); proves self-attention lingers in exponentially long multi-cluster metastable plateaus—directly bridging generalized Kuramoto transformer dynamics to cortical metastability and chimera states in [Rhythm-Oscillations](Rhythm-Oscillations.md) (Shanahan, 2009), [Human-Consciousness](Human-Consciousness.md) (Northoff & Ventura, 2025), Breakspear et al. (2010) and Gail & Howard (2026) above, [Grokking-Compression](Grokking-Compression.md) (Tahla et al., 2026), and [Self-Organizing](Self-Organizing.md) (Song et al., 2026).
+
 ### A Mechanistic Analysis of Transformers for Dynamical Systems (Duthé et al., 2026)
 
 This research report investigates the internal mechanisms of Transformer architectures when tasked with modeling and predicting the behavior of dynamical systems. By isolating the components of a single-layer Transformer, the authors demonstrate that the self-attention mechanism essentially functions as a data-adaptive autoregressive operator or a state-reconstruction tool. The study identifies a critical representational limitation in linear systems where the softmax function's non-negativity constraint prevents single-head models from capturing mixed-sign interactions, such as those found in specific oscillators. However, for complex nonlinear systems under partial observability, the Transformer excels by implicitly constructing delay-coordinate embeddings that satisfy Takens’ theorem, allowing it to unfold and represent hidden physical states from limited data. Ultimately, the work bridges empirical machine learning with classical control theory, providing a theoretical foundation for understanding how these models organize latent information and where they require specific architectural inductive biases to succeed.
@@ -231,17 +281,23 @@ Researchers have identified a specific point in large language models called the
 
 Link: https://arxiv.org/pdf/2605.08504
 
+> **Curator note:** Pinpoints a specific Massive Emergence Layer where normalization and FFNs create rigid massive activations and attention sinks—pairs with Sun et al. (2024), Mukhopadhyay et al. (2026), Vemula (2026), and the Attention Sinks section below, plus [Attention](Attention.md), [Residual Stream](Residual%20Stream.md), and [Tokens-KV Caches](Tokens-KV%20Caches.md).
+
 ### Discrete, compositional, and symbolic representations through attractor dynamics (Nam et al., 2024)
 
 This research introduces a novel neural model that bridges the gap between sub-symbolic neural connections and symbolic human thought by using stochastic attractor dynamics. Instead of using rigid, pre-defined rules, the system learns to map complex sensory data into discrete token sequences through a continuous energy landscape where stable "attractor" states represent specific concepts. By simulating a trajectory that gradually settles into these basins, the model mirrors biological brain mechanisms while achieving the compositionality and systematicity characteristic of a "language of thought." Crucially, the framework utilizes Bayesian principles to sample a diverse range of descriptions, allowing it to represent uncertainty and hierarchical relationships in data with high informational fidelity. Ultimately, this approach provides a more complete account of how discrete, symbolic reasoning can naturally emerge from the fluid, distributed activity of neural networks.
 
 Link: https://arxiv.org/abs/2310.01807
 
+> **Curator note:** Shows discrete, compositional, language-of-thought symbolic structure emerging from continuous stochastic attractor landscapes—bridges directly to [Symbolic](Symbolic.md), [Representations and Vectors](Representations%20and%20Vectors.md), [Understanding](Understanding.md), and Qin et al. (2026) (*Cognitive Maps*) in [AI Reasoning](AI%20Reasoning.md).
+
 ### Emergence of hybrid computational dynamics through reinforcement learning (Kononov et al., 2025)
 
 This research investigates how different training methods fundamentally shape the internal "thinking" processes of artificial neural networks, revealing that reinforcement learning (RL) discovers far more sophisticated computational strategies than supervised learning. While both methods can achieve high accuracy, RL-trained networks spontaneously develop hybrid attractor architectures that use rhythmic, oscillatory patterns for flexible evidence integration and stable fixed points for robust memory. This complex internal structure is physically implemented through the self-organization of balanced neural populations, creating a functional symmetry that mirrors biological brains. Ultimately, the study demonstrates that the learning algorithm itself is the primary architect of a network's cognitive dynamics, proving that reward-based exploration can unlock more resilient and versatile AI behaviors than direct error correction.
 
 Link: https://arxiv.org/abs/2510.11162
+
+> **Curator note:** Shows RL spontaneously discovers hybrid oscillatory + fixed-point dynamics mirroring biological brains—bridges directly to [Reinforcement-Learning-Reward](Reinforcement-Learning-Reward.md), [Rhythm-Oscillations](Rhythm-Oscillations.md), [Self-Organizing](Self-Organizing.md), and [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md).
 
 ### Normalization in Attention Dynamics (Karagodin et al., 2025)
 
@@ -267,11 +323,15 @@ This research introduces the concept of hallucination basins, a geometric framew
 
 Link: https://arxiv.org/abs/2604.04743
 
+> **Curator note:** Models hallucinations as latent attractor basins that pull generation away from prompt context—bridges directly to [Hallucinations](Hallucinations.md), Finlayson et al. (2026) (*Error-Correcting Basins*) and Chytas & Singh (2025) (*Concept Attractors*) above, and [Geometry-Manifolds](Geometry-Manifolds.md).
+
 ### Which the Eye Fears: Writing with Read-Blindness Explains Massive Activations in Transformers (Mukhopadhyay et al., 2026)
 
 This research paper investigates why massive activations—extreme, outlying values in a Transformer's residual stream—persist stubbornly across layers instead of being suppressed by the model. The authors reveal that this phenomenon is driven by a distinct read-write asymmetry, where key operators like attention blocks and feed-forward networks (FFNs) are read-blind to these outlier coordinates and systematically ignore them during input, yet continue to write and deposit energy into them. Furthermore, the loss landscape actively defends this configuration through stiff read-side parameters, and even when specific read pathways are forced open, the model simply reconfigures read-blindness elsewhere. Ultimately, the study demonstrates that massive activations are not an accidental architectural flaw, but a resilient, distributed fixed point actively maintained by the training dynamics and optimizer.
 
 Link: https://arxiv.org/abs/2609.35630
+
+> **Curator note:** Explains persistent massive activations via read-write asymmetry ("read-blindness") defended by the loss landscape—bridges directly to [Residual Stream](Residual%20Stream.md), Vemula (2026) (*Ledger Residuals*) below, Sun et al. (2024, 2026), and [Interpretability](Interpretability.md).
 
 ### Language as an Independent Information Layer: A Conceptual Model of Communication, Cognition and Decision-Making (Alifanova & Benderskaya, 2026)
 
@@ -285,11 +345,15 @@ Trained transformer models often develop massive activations, which are exceptio
 
 Link: https://arxiv.org/abs/2606.20743
 
+> **Curator note:** Controlled *Ledger Residuals* test showing models actively rebuild start-token massive activations even inside a dedicated protected stream—pairs directly with Mukhopadhyay et al. (2026) above, Sun et al. (2024, 2026), Qiu et al. (2026) below, and [Residual Stream](Residual%20Stream.md).
+
 ### Chaos in reason: How chain-of-thought LLMs can look for an answer (Jaca et al., 2026)
 
 The source investigates the internal dynamics of Large Language Models by applying mathematical concepts from nonlinear dynamics and chaos theory to examine how these networks process information during autoregressive text generation. The authors demonstrate that models exhibit hallmark signatures of chaos, such as strong sensitivity to initial conditions and fractal-like latent space structures, which are driven primarily by nonlinear self-attention coupling and feed-forward layers. Through a combination of operator-level Jacobian analysis and trajectory divergence measurements, the text maps how architectural components interact to balance perturbation expansion and containment. Ultimately, this research offers a principled, complex-systems framework for understanding model behavior, bridging macroscopic trajectory diagnostics with microscopic mechanistic properties.
 
 Link: https://arxiv.org/abs/2607.27805
+
+> **Curator note:** Pairs directly with Li et al. (2025) (*Cognitive Activation and Chaotic Dynamics*) in [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md), [AI Reasoning](AI%20Reasoning.md), Zhang et al. (2025) (*Intelligence at the Edge of Chaos*) and Chen et al. (2026) (*Propagation of Chaos*) in [Other](Other.md), and [Interpretability](Interpretability.md).
 
 ### Synchronization of mean-field models on the circle (Polyanskiy et al., 2025)
 
@@ -320,7 +384,9 @@ The provided text explores how coupled oscillator networks can serve as an innov
 
 Link: https://arxiv.org/abs/2610.39703
 
-# Attention Sinks
+> **Curator note:** Maps Kuramoto coupled oscillators directly onto optimization, associative memory, and Transformer attention—bridges directly to [Rhythm-Oscillations](Rhythm-Oscillations.md), [Resonance-Entrainment](Resonance-Entrainment.md), [Attention](Attention.md), and [Self-Organizing](Self-Organizing.md) (Acker et al., 2026 oscillatory neural networks).
+
+## Attention Sinks
 
 ### The Spike, the Sparse and the Sink: Anatomy of Massive Activations and Attention Sinks (Sun et al., 2026)
 
@@ -328,11 +394,15 @@ This research investigates the mechanical origins of massive activations and att
 
 Link: https://arxiv.org/abs/2603.05498
 
+> **Curator note:** Argues massive activations and attention sinks are *causally independent* (contrast directly with Queipo-de-Llano et al., 2025 and Qiu et al., 2026 below, which unify them as one outlier-driven rescaling mechanism!)—bridges to [Attention](Attention.md) (Ho et al., 2026), [Residual Stream](Residual%20Stream.md), [Tokens-KV Caches](Tokens-KV%20Caches.md), and Bui et al. (2025) (*Cache What Lasts*) in [Building-Harness-Architecture](Building-Harness-Architecture.md).
+
 ### Attention Sinks and Compression Valleys in LLMs are Two Sides of the Same Coin (Queipo-de-Llano et al., 2025)
 
 This research reveals that attention sinks (where models focus on uninformative tokens) and compression valleys (where data representation entropy drops) are actually caused by the same mechanism: massive activations in the residual stream. The authors prove that when a specific token, usually the beginning-of-sequence (BOS) token, develops an extremely large magnitude, it mathematically forces the model’s information into a low-dimensional, compressed state. To describe this behavior across the model's depth, they propose the Mix-Compress-Refine theory, which suggests that LLMs move from broad information gathering to a compressed bottleneck and, finally, to a selective refinement phase. This framework explains why embedding tasks perform best at intermediate layers during peak compression, while generation and reasoning require the full depth of the network to achieve accuracy.
 
 Link: https://arxiv.org/abs/2510.06477
+
+> **Curator note:** Unifies attention sinks and middle-layer compression valleys via massive activations (contrast with Sun et al., 2026 above)—bridges directly to [Attention](Attention.md), [Residual Stream](Residual%20Stream.md), [Grokking-Compression](Grokking-Compression.md), [Tokens-KV Caches](Tokens-KV%20Caches.md) (Ali et al., 2026 *Entropy-Lens*), and Bui et al. (2025) (*Cache What Lasts*) in [Building-Harness-Architecture](Building-Harness-Architecture.md).
 
 ### What are you sinking? A geometric approach on attention sink (Ruscio et al., 2025)
 
@@ -340,11 +410,15 @@ This research investigates the attention sink phenomenon in Transformer models, 
 
 Link: https://arxiv.org/abs/2508.02546
 
+> **Curator note:** Also listed in [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md); reframes attention sinks as geometric coordinate reference frames—bridges directly to [Attention](Attention.md), [Geometry-Manifolds](Geometry-Manifolds.md), [Tokens-KV Caches](Tokens-KV%20Caches.md), and Bui et al. (2025) (*Cache What Lasts*) in [Building-Harness-Architecture](Building-Harness-Architecture.md).
+
 ### Attention Sinks: A 'Catch, Tag, Release' Mechanism for Embeddings (Zhang et al., 2025)
 
 This research introduces the "catch, tag, release" mechanism, a newly discovered functional process that explains how attention sinks organize information within large language models. The authors demonstrate that certain tokens, like the first token or specific punctuation, act as "sinks" that catch the attention of surrounding text, tag those tokens with a shared numerical direction in the embedding space, and release them back into the model's data stream. These distributed tags are not merely technical artifacts but carry semantically meaningful information, such as the truth or falsehood of a statement. The study reveals that this mechanism is even more pronounced in reasoning-distilled models like DeepSeek-R1, suggesting that it plays a vital role in structured logic and internal memory. Finally, the researchers provide a theoretical foundation by proving that this three-step process emerges naturally during training to solve complex sequence-averaging tasks.
 
 Link: https://arxiv.org/abs/2502.00919
+
+> **Curator note:** Reveals sinks function as a semantically meaningful "catch, tag, release" memory/routing mechanism (carrying truth/falsehood tags and intensifying in DeepSeek-R1)—bridging directly to [Symbolic](Symbolic.md) (Yang et al., 2025 *Emergent Symbolic Mechanisms*; Quilbé, 2026 *Memory Capsules*), [Entity-State Tracking](Entity-State%20Tracking.md) (binding tags/slots), [AI Reasoning](AI%20Reasoning.md) (Guo et al., 2025), [Attention](Attention.md) (Ho et al., 2026), [Tokens-KV Caches](Tokens-KV%20Caches.md), and Bui et al. (2025) (*Cache What Lasts*) in [Building-Harness-Architecture](Building-Harness-Architecture.md).
 
 ### A Unified View of Attention and Residual Sinks: Outlier-Driven Rescaling is Essential for Transformer Training (Qiu et al., 2026)
 
@@ -352,13 +426,17 @@ This research investigates the functional role of outlier-driven rescaling in La
 
 Link: https://arxiv.org/abs/2601.22966
 
-# Dynamical Systems General - including measurements/analysis for dynamical systems (see also [Measurement](Measurement.md) for the cross-topic measurement list)
+> **Curator note:** Unifies attention sinks and residual sinks as essential outlier-driven rescaling (contrast with Sun et al., 2026 above)—bridges directly to [Attention](Attention.md), [Residual Stream](Residual%20Stream.md), [Tokens-KV Caches](Tokens-KV%20Caches.md), and Bui et al. (2025) (*Cache What Lasts*) in [Building-Harness-Architecture](Building-Harness-Architecture.md).
+
+## Dynamical Systems General - including measurements/analysis for dynamical systems (see also [Measurement](Measurement.md) for the cross-topic measurement list)
 
 ### Coupling functions: dynamical interaction mechanisms in the physical, biological and social sciences (Stankovski et al., 2019)
 
 This text introduces a specialized collection of research focused on coupling functions, which are the mathematical rules that define how different dynamical systems interact and influence one another. By moving beyond the simple question of whether a connection exists, these functions reveal the underlying mechanisms of interactions, including their specific strength and form. The source organizes the field into three primary pillars: theoretical frameworks for understanding oscillator reduction, methodological tools for reconstructing functions from raw data, and diverse applications ranging from neuroscience and cardiorespiratory physiology to climate science and social dynamics. Ultimately, the text serves as a comprehensive roadmap to establish this emerging subfield as a universal way to predict and control complex transitions, such as synchronization, across nearly every branch of modern science.
 
 Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6834002/
+
+> **Curator note:** Core mathematical roadmap for reconstructing interaction rules between coupled systems—bridges directly to [Resonance-Entrainment](Resonance-Entrainment.md), [Rhythm-Oscillations](Rhythm-Oscillations.md), and [Dyadic-Interactions](Dyadic-Interactions.md).
 
 ### A dynamical system with a strange attractor and invariant tori (Sprott, 2014)
 
@@ -388,11 +466,15 @@ This text presents a dynamical systems theory framework for understanding autono
 
 Link: https://direct.mit.edu/books/edited-volume/chapter-pdf/2319309/9780262291040_cae.pdf
 
+> **Curator note:** Classic embodied dynamical-systems anchor framing intelligence as coupled agent–environment interaction—bridges to [Distributed Cognition](Distributed%20Cognition.md), [Self-Organizing](Self-Organizing.md), [Historical-Foundational AI](Historical-Foundational%20AI.md), and Montebelli et al. (2007) above.
+
 ### Dynamics of a neural system with a multiscale architecture (Breakspear & Stam, 2005)
 
 This paper proposes a novel theoretical framework to understand neural dynamics by modeling the brain as a multiscale architecture where processes are nested across different spatial levels. The authors argue that brain activity at any specific level—from single neurons to large functional regions—is simultaneously shaped by the emergent behavior of smaller structures and the constraining influence of larger ones. To capture this complexity, they utilize a wavelet-based approach that allows for the mathematical decomposition of signals into specific spatial scales while maintaining their location in the brain. Through numerical examples, the study demonstrates how synchronization and spatio-temporal structures at a microscopic level can influence macroscopic brain states in ways that traditional modeling cannot. Ultimately, the text provides a formal method for relating these complex dynamical patterns to actual neuroimaging data, such as fMRI and EEG.
 
 Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1854927/
+
+> **Curator note:** Multiscale wavelet framework for nested neural dynamics—bridges directly to [Rhythm-Oscillations](Rhythm-Oscillations.md), [Human-Consciousness](Human-Consciousness.md), and [Self-Organizing](Self-Organizing.md).
 
 ### Global Aspects of the Dissipative Dynamical Systems. I (AIZAWA, 1982)
 
@@ -424,7 +506,7 @@ This research article investigates the phenomenon of recurrence resonance, a pro
 
 Link: https://www.frontiersin.org/journals/complex-systems/articles/10.3389/fcpxs.2024.1479417/full
 
-## See also - [Resonance-Entrainment](Resonance-Entrainment.md)
+> **Curator note:** Shows controlled noise prevents attractor trapping and maximizes dynamic flexibility—see also [Resonance-Entrainment](Resonance-Entrainment.md) and [Grokking-Compression](Grokking-Compression.md) (Tahla et al., 2026 on noise-driven escape from metastable phases).
 
 ### Multiple-torus intermittency routes to hidden strange nonchaotic attractors in a piecewise-smooth system without equilibrium points (Xiang et al., 2026)
 
@@ -437,6 +519,8 @@ Link: https://doi.org/10.1016/j.chaos.2026.118680
 This paper explores how topological constraints determine whether a complex system can achieve self-organization and maintain long-range order. By applying a scaling argument to the relationship between energy and entropy, the authors demonstrate that a system’s ability to remain coherent depends fundamentally on its underlying network of interactions. They reveal that one-dimensional local Hamiltonians, which characterize autoregressive large language models, are thermodynamically incapable of sustaining order over long sequences, leading to the "hallucinations" or inconsistencies observed in AI. In contrast, the hierarchical and multiscale structures found in biological organisms provide the necessary connectivity to allow cells to coordinate into stable, complex patterns like tissues and organs. Ultimately, the work suggests that for artificial intelligence to emulate the collective intelligence of living systems, it may require new architectures that embrace embodiment and more sophisticated interaction topologies.
 
 Link: https://doi.org/10.1098/rsta.2025.0011
+
+> **Curator note:** Crucial thermodynamic critique arguing 1D local autoregressive topologies struggle to sustain long-range order compared to multiscale biological topologies—bridges directly to [Self-Organizing](Self-Organizing.md), [Hallucinations](Hallucinations.md), and [Distributed Cognition](Distributed%20Cognition.md).
 
 ### Coherence-induced fragmentation in adaptive hierarchical consensus dynamics (Cortés-Poza et al., 2026)
 
@@ -487,6 +571,8 @@ This paper explores how adaptive behavior emerges in biological agents by linkin
 Link: https://pubmed.ncbi.nlm.nih.gov/22229042/
 Published version (DOI): https://doi.org/10.1155/2012/937860
 
+> **Curator note:** Connects the free energy principle and random attractors directly to reinforcement learning and optimal control—see also [Rational-Utility-Decision Theories](Rational-Utility-Decision%20Theories.md) for alternative accounts of apparently goal-directed behavior. What is the relationship between a system maintaining particular states through its dynamics and an agent explicitly maximizing a utility function? Under what conditions are these mathematically equivalent, behaviorally distinguishable, or mechanistically different? Bridges straight to Friston (2013, 2014) in [Other](Other.md), [Reinforcement-Learning-Reward](Reinforcement-Learning-Reward.md), and [Self-Organizing](Self-Organizing.md).
+
 ### Bayesian Basin Tracking: Efficient Global Continuation of Multistable Dynamical Systems (Haerter et al., 2026)
 
 The provided text introduces Bayesian Basin Tracking (BBT), an innovative computational framework designed to map the global structure of complex dynamical systems as their parameters change. Traditional methods for identifying basins of attraction—the sets of starting conditions leading to specific final states—often fail in high-dimensional systems because they require an overwhelming number of simulations. By utilizing a Dirichlet–multinomial model and a "fading memory" approach, BBT exploits the fact that these boundaries usually move smoothly, allowing the system to update its knowledge using only sparse random sampling. The framework includes an autonomous log Bayes factor sensor that detects sudden structural shifts, such as bifurcations or crises, triggering dense resampling only when the historical data becomes statistically unreliable. Ultimately, this method offers a significant computational speed-up while maintaining rigorous error bounds, making it a powerful tool for studying stability in everything from simple maps to massive networks of oscillators.
@@ -528,4 +614,4 @@ This research paper investigates how network clustering influences the long-term
 
 Link: https://academic.oup.com/comnet/article/14/4/cnag027/8721826
 
-## SEE ALSO - [Attention](Attention.md) [Geometry-Manifolds](Geometry-Manifolds.md), [Residual Stream](Residual%20Stream.md), [Self-Organizing](Self-Organizing.md), [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md), and [Measurement](Measurement.md)
+## SEE ALSO - [Attention](Attention.md), [Geometry-Manifolds](Geometry-Manifolds.md), [Residual Stream](Residual%20Stream.md), [Tokens-KV Caches](Tokens-KV%20Caches.md), [Transformers and Time](Transformers%20and%20Time.md), [Self-Organizing](Self-Organizing.md), [Resonance-Entrainment](Resonance-Entrainment.md), [Rhythm-Oscillations](Rhythm-Oscillations.md), [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md), [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md), [Human-Identity-Personality-Behavior](Human-Identity-Personality-Behavior.md), [Human-Consciousness](Human-Consciousness.md), [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md), [AI Reasoning](AI%20Reasoning.md), [Latent-Hidden](Latent-Hidden.md), [Hallucinations](Hallucinations.md), [Symbolic](Symbolic.md), [Entity-State Tracking](Entity-State%20Tracking.md), [Representations and Vectors](Representations%20and%20Vectors.md), [Interpretability](Interpretability.md), [Grokking-Compression](Grokking-Compression.md), [Multi-Agent](Multi-Agent.md), [Dyadic-Interactions](Dyadic-Interactions.md), [Sycophancy](Sycophancy.md), [Post-Training](Post-Training.md), [Reinforcement-Learning-Reward](Reinforcement-Learning-Reward.md), [Building-Harness-Architecture](Building-Harness-Architecture.md), [Distributed Cognition](Distributed%20Cognition.md), [Other](Other.md), and [Measurement](Measurement.md)

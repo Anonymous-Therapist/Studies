@@ -19,7 +19,7 @@ In this article, Michael Pauen challenges the philosophical "qualophile" view th
 
 Link: https://doi.org/10.1016/j.concog.2025.103871
 
-> **Curator note:** Functionalist argument linking qualitative pain directly to motivational avoidance; pairs with Gerrans (2020) below and see [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md) and [Emotion-Valence-Attention](Emotion-Valence-Attention.md).
+> **Curator note:** Functionalist argument linking qualitative pain directly to motivational avoidance; pairs with Gerrans (2020) below, Appel & Elwood (2009) in [Comparative Cognition](Comparative%20Cognition.md), Keeling et al. (2024) and Bianco et al. (2025) in [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md), Tagliabue et al. (2026) (*The Pain Axis*) in [Rational-Utility-Decision Theories](Rational-Utility-Decision%20Theories.md), [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md), and [Emotion-Valence-Attention](Emotion-Valence-Attention.md).
 
 ### A systematic review and meta-analysis of the relationship between subjective interoception and alexithymia: Implications for construct definitions and measurement (Van Bael et al., 2024)
 This scientific meta-analysis investigates the complex mind-body connection by exploring how self-reported interoception—the subjective ability to sense internal bodily signals—relates to alexithymia, a trait characterized by difficulty identifying and describing emotions. The researchers synthesized decades of data to reveal that individuals with high levels of alexithymia often experience maladaptive interoceptive patterns, such as significant interoceptive confusion, heightened autonomic stress reactivity, and anxiety-driven hypervigilance toward bodily sensations. Conversely, those with greater emotional awareness tend to view their bodies as safe and trustworthy, demonstrating a capacity for adaptive interoception and accurate signal detection. Ultimately, the study concludes that while these two constructs are deeply intertwined, the strength and direction of their relationship depend heavily on whether a person’s internal focus is healthy and self-regulating or characterized by distress and disconnection.
@@ -169,7 +169,7 @@ This article explores the neurological and psychological origins of mineness, or
 
 Link: https://doi.org/10.3389/fpsyg.2020.523710
 
-> **Curator note:** Pairs with Pauen (2025) above and Salomons et al. (2016) / Seth (2013) in [Human-Consciousness](Human-Consciousness.md) on how sensory detection and affective "mineness" dissociate; see also [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md).
+> **Curator note:** Crucial clinical dissociation splitting the pain question in two: *does the system register pain?* vs. *does it mind (affective mineness / aversiveness)?* Pairs with Pauen (2025) above and Salomons et al. (2016) / Seth (2013) in [Human-Consciousness](Human-Consciousness.md), and bridges directly to the motivational trade-off and relief-seeking tests probing the second half: Appel & Elwood (2009) (hermit crabs) in [Comparative Cognition](Comparative%20Cognition.md), Keeling et al. (2024) and Bianco et al. (2025) in [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md), Tagliabue et al. (2026) (*The Pain Axis*), Ren et al. (2025), and Han, Chalmers, & Izmailov (2026) in [Rational-Utility-Decision Theories](Rational-Utility-Decision%20Theories.md), and [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md).
 
 ### The Somatotopy of Mental Tactile Imagery (Torsten Schmidt & Blankenburg, 2019)
 
