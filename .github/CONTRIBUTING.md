@@ -4,7 +4,7 @@ Thank you for helping improve this curated research library! Whether you spotted
 
 ## Ways to Help
 
-The easiest way to contribute is by opening an issue using one of our templates:
+The easiest way to contribute is to [open the issue chooser](https://github.com/Anonymous-Therapist/Studies/issues/new/choose) and pick one of these templates.
 
 - **Flag a Study or Methodological Concern** — Report flawed methods, unethical practices, retracted papers, or NotebookLM summaries that overstate or mischaracterize a paper's actual findings.
 - **Suggest a Paper or Bridge Connection** — Recommend a study (including human, animal, neurodivergent, or historical baselines) or point out a conceptual connection between existing shelves.
