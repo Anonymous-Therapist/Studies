@@ -192,7 +192,7 @@ Did the paper confuse fluency with experience?
 
 - After all of my criticism, what findings still stand? Have I actually accounted for those in my own interpretation?
 
-> **Curator note:** M. Vale’s *AI Consciousness Reasoning Skill* influenced the questions in this section only. We wrote the preceding sections months earlier.
+
 
 ## Causal/explanatory checks
 
