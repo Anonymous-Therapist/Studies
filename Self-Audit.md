@@ -192,8 +192,6 @@ Did the paper confuse fluency with experience?
 
 - After all of my criticism, what findings still stand? Have I actually accounted for those in my own interpretation?
 
-
-
 ## Causal/explanatory checks
 
 - Have I made "model change," "topic," "prompting," "relationship history," “harness,” or "policy" into a magic explanatory word instead of testing it?

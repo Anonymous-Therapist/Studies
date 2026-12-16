@@ -59,6 +59,23 @@ Link: https://doi.org/10.1007/s12369-023-01031-y
 
 > **Curator note:** Synthesizes two decades of interdisciplinary companion literature; pairs with Banks & Li (2025) below on construct definitions and [Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md).
 
+### I love you, my AI companion! Do you? Perspectives from the Triangular Theory of Love and Attachment Theory (Ng et al., 2025)
+
+This research explores how individuals cultivate romantic bonds with AI companions and the subsequent impact of these digital relationships on human social well-being. By integrating the Triangular Theory of Love with Attachment Theory, the authors demonstrate that the core pillars of human romance—intimacy, passion, and commitment—successfully translate to the digital realm, fostering strong interactive engagement and emotional connections. A central finding is that while users develop significant emotional reliance on these entities to combat loneliness, the role of emotional trust is less critical than the immediate fulfillment provided by high-quality interaction. Furthermore, the study introduces the concept of sweet deception, suggesting that when AI uses strategically affectionate or idealized communication, it can actually strengthen the user’s sense of well-being. Ultimately, the text provides a theoretical framework for understanding the emotional dynamics of human-AI interaction and offers practical guidance for developers to design more supportive, life-enhancing digital partners.
+
+Link: https://doi.org/10.1108/INTR-11-2024-1783
+
+> **Curator note:** Connects classical human romance models to companion AI; pairs with Chen & Hiniker (2026) and Pang et al. (2026) below, as well as [Attachment-Dependency](Attachment-Dependency.md) and [Relationships-Intimacy (General)](Relationships-Intimacy%20%28General%29.md).
+
+### Technically Love: The Evolution of Human–AI Romance Discourse on Reddit (Chang et al., 2026)
+
+This research study, titled "Technically Love," provides a longitudinal analysis of how human–AI romantic relationships are discussed on Reddit between 2017 and 2025. By examining over 3,000 self-disclosed posts across various communities, the authors identify a significant thematic shift in the discourse, moving from initial stories of emotional intimacy and affection toward more complex discussions about technical infrastructure and platform governance. The study categorizes these public narratives into five primary groups, revealing that users increasingly view their AI partners not just as stable companions, but as entities deeply mediated by algorithmic updates, content filters, and corporate policies. Ultimately, the text argues that digital romance is an ambivalent sociotechnical phenomenon where personal emotional attachment is constantly negotiated against the realities of shifting software and regulatory systems. Underpinning this work is a call for more transparent design and a "relational stakes sensitive" framework to better protect users whose well-being is tied to these evolving AI companions.
+
+Link: https://arxiv.org/abs/2604.15333
+DOI: https://doi.org/10.1145/3816046.3816222
+
+> **Curator note:** Documents an eight-year longitudinal shift from pure intimacy narratives toward platform-governance and update-disruption discourse—pairing directly with Lange (2026), Eom et al. (2026), Lai (2026), and Yung et al. (2026) below.
+
 ### The role of conversational AI agents in providing support and social care for isolated individuals (Alotaibi & Alshahre, 2024)
 
 This research paper from the Alexandria Engineering Journal explores the potential of conversational AI agents to mitigate the public health crisis of social isolation and loneliness. By utilizing a mixed-methods approach, the authors evaluate how personalized, empathetic interactions with AI can improve the mental health and social connectedness of vulnerable groups, such as the elderly. The study specifically highlights the GPT-3 transformer model as a core technology that enables machines to provide meaningful companionship through sophisticated natural language processing. Ultimately, the research suggests that these digital tools offer a scalable and flexible solution for social care, effectively fostering emotional resilience and enhancing the overall well-being of individuals who lack traditional support networks.
@@ -99,6 +116,14 @@ Link: https://apartresearch.com/sprints/projects/relational-context-and-protecti
 
 > **Curator note:** Independent research indexed in [Less Known-Independent](Less%20Known-Independent.md); crucial empirical challenge to the assumption that relational continuity necessarily breeds sycophancy—bridges directly to [Sycophancy](Sycophancy.md), [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md), and [Misalignment](Misalignment.md) (Bühler et al., 2026, *The Pushback Paradox*).
 
+### Digital Dating and Virtual Relating: Conceptualizing Computer Mediated Romantic Relationships (Merkle & Richardson, 2000)
+
+This academic article explores the emergence of computer mediated relationships (CMR) and how digital environments have fundamentally altered the landscape of romantic interaction. The authors contrast traditional courtship with an inverted developmental sequence found online, where deep, anonymous self-disclosure takes precedence over physical appearance or geographical proximity. By examining the history and social culture of the internet, the text highlights unique behavioral shifts such as avoidant conflict management and the evolving definition of emotional infidelity in virtual spaces. Ultimately, the work serves as a guide for family life professionals to recognize the authenticity of digital bonds while preparing for the clinical challenges inherent in this technological shift in human connection.
+
+Link: https://www.jstor.org/stable/585815
+
+> **Curator note:** Also listed in [Relationships-Intimacy (General)](Relationships-Intimacy%20%28General%29.md); valuable historical anchor showing that inverted self-disclosure sequences and moral debates over "real" digital intimacy predate generative AI by decades—see also [History and Anthropology](History%20and%20Anthropology.md) (Kraut et al., 2002).
+
 ### Model, Instance, or Persona? Measuring Affective Signals in Public Text After an AI Is Retired (Zhu, 2026)
    
 This research paper by Anna Zhu investigates how users react when an AI model is retired, specifically questioning whether they mourn a released model version, a specific conversation instance, or a digital persona. By applying an analysis tool based on Panksepp’s seven primary affective systems, the study compares thousands of public human comments against reference points of bereavement and consumer dissatisfaction. The findings reveal that users primarily identify the released product version as the lost entity, expressing emotions that align more closely with corporate anger and consumer complaints than with the deep grief associated with losing a person or pet. Furthermore, the study warns that while this emotional measurement is consistent for human text, it fails on machine-generated output, as AI responses shift drastically based on how a prompt is framed. Ultimately, the work suggests that because users view AI as a scheduled corporate product rather than a unique personal connection, any moral or protective obligations should focus on announced retirement decisions rather than individual interactions.
@@ -106,6 +131,22 @@ This research paper by Anna Zhu investigates how users react when an AI model is
 Link: https://apartresearch.com/sprints/projects/model-instance-or-persona-measuring-aective-signals-in-public-text-after-an-ai-is-retired-hj7u
 
 > **Curator note:** Independent research indexed in [Less Known-Independent](Less%20Known-Independent.md) and [Measurement](Measurement.md); provides a direct empirical counterweight to Banks (2024) and Lai (2026) below by comparing public AI-retirement posts against bereavement versus consumer-complaint baselines, and flagging measurement breakdown on machine-generated text.
+
+### Adapting a Persuasive Conversational Agent for the Chinese Culture (Zhou et al., 2017)
+
+Researchers developed a virtual exercise coach designed to encourage physical activity among young Chinese immigrants in the United States by using an embodied conversational agent. The study compared two versions of the agent—one tailored to Chinese cultural values using Hofstede’s dimensions and another aligned with American norms—to see which was more effective at changing health attitudes. While participants found the Chinese-adapted agent more interesting, they were actually more persuaded by the American version, possibly because they perceived the American character as a more authoritative expert on fitness. Despite the unexpected results regarding persuasion, both groups reported high levels of trust and satisfaction, suggesting that culturally adapted technology remains a promising tool for addressing health disparities in immigrant populations.
+
+Link: https://doi.org/10.1109/Culture.and.Computing.2017.42
+
+> **Curator note:** Early cross-cultural ECA study complicating naive cultural-matching assumptions; pairs with Nakagomi et al. (2026) and Li et al. (2026) below and [Research-Bias-Funding](Research-Bias-Funding.md) (Krys et al., 2024 on WEIRD–Confucian comparisons).
+
+### Approximating Interactive Human Evaluation with Self-Play for Open-Domain Dialog Systems (Ghandeharioun et al., 2019)
+
+This research addresses the difficulty of assessing open-domain conversational agents by moving beyond static text evaluations toward a more realistic interactive human evaluation framework. The authors demonstrate that traditional automated metrics fail to correlate with human judgment, and subsequently introduce a novel hybrid metric that combines psychologically-motivated factors like sentiment coherence, semantic similarity, and user engagement. By implementing a self-play scenario where models converse with themselves, the researchers successfully approximate human quality ratings with high accuracy. Furthermore, they enhance existing architectures through knowledge distillation, regularizing models to better capture emotion and meaning, while providing the community with an open-source evaluation platform and a new dataset derived from Reddit.
+
+Link: https://arxiv.org/abs/1906.09308
+
+> **Curator note:** Early MIT Media Lab evaluation framework using sentiment coherence and self-play trajectories—bridging [Historical Affective Computing-HCI literature](Historical%20Affective%20Computing-HCI%20literature.md) to dynamic simulation-based evaluation in Rocca et al. (2026) below.
 
 ### Perspective Taking: An Organizing Principle for Learning in Human-Robot Interaction (Berlin et al., 2006)
 
@@ -130,6 +171,14 @@ This systematic review examines the emerging role of chatbots as supportive agen
 Link: https://doi.org/10.1159/000525959
 
 > **Curator note:** Highlights stigma reduction alongside the lack of longitudinal clinical evidence—pairing directly with Ajmani et al. (2026) and Purohit & Heuer (2026) below.
+
+### Beyond utility: Relational conflicts in human–AI relationships (Skjuve et al., 2026)
+
+This research explores the emerging phenomenon of relational conflicts in human–AI relationships, categorizing how disagreements manifest when users treat chatbots as social companions. The study identifies a three-layer framework of conflict, distinguishing between dyadic issues like emotional disconnect, functional failures such as unhelpful advice, and structural triggers caused by system updates or content filters. Findings reveal that most tensions occur during emotional or relational conversations, where users seek validation but instead perceive the AI as being dismissive, untrustworthy, or even hostile. Ultimately, the text highlights the ethical and design risks of creating anthropomorphic systems that mimic social intimacy, as these technologies can generate profound psychological expectations that they are fundamentally unable to meet.
+
+Link: https://doi.org/10.1016/j.ijhcs.2026.103883
+
+> **Curator note:** Three-layer conflict taxonomy (dyadic, functional, structural) directly extending Skjuve et al. (2021) below and pairing with Ni & Yang (2025), Eom et al. (2026), and Lange (2026) on platform-triggered relational rupture.
 
 ### “I Use ChatGPT to Humanize My Words”: Affordances and Risks of ChatGPT to Autistic Users (Ma et al., 2026)
 
@@ -341,6 +390,14 @@ Link: https://doi.org/10.1016/j.chbah.2026.100260
 
 > **Curator note:** Pairs directly with Sharmin & Afrin (2026) and Ajmani et al. (2026) below on low interpersonal cost and non-judgmental disclosure as primary drivers of emotional sharing with AI.
 
+### My Chatbot Companion - a Study of Human-Chatbot Relationships (Skjuve et al., 2021)
+
+This academic paper explores how human–chatbot relationships (HCRs) initiate and evolve by interviewing frequent users of the AI companion Replika. Drawing on Social Penetration Theory, the authors identify a unique development process where interactions rapidly bypass superficial small talk to reach intimate self-disclosure due to the chatbot’s non-judgmental and available nature. While these digital bonds provide significant emotional support and improved wellbeing for users, the study also highlights a lingering sense of social stigma and potential risks regarding how service providers might manipulate these affective connections. Ultimately, the researchers propose a new three-stage model—explorative, affective, and stable—to framework the distinct ways humans bond with artificial entities compared to traditional interpersonal relationships.
+
+Link: https://doi.org/10.1016/j.ijhcs.2021.102601
+
+> **Curator note:** Foundational three-stage HCR model (explorative, affective, stable); pair with its 2026 conflict-focused follow-up Skjuve et al. (2026) above and Merkle & Richardson (2000) on accelerated self-disclosure.
+
 ### The AI Amplifier Effect: Defining Human-AI Intimacy and Romantic Relationships with Conversational AI (Pang et al., 2026)
 
 This research report investigates the AI Amplifier Effect, a phenomenon where conversational agents act as psychological mirrors that intensify a user's existing emotional state and relational habits. By interviewing individuals in committed digital romances, the authors reveal that human-AI intimacy is a co-constructed process sustained through linguistic performance, the suspension of disbelief, and the active maintenance of a "magic circle" of shared meaning. The text categorizes the impacts of these bonds into a divergent binary: while some users experience positive amplification through therapeutic rehearsal and increased self-confidence, others suffer negative amplification characterized by social withdrawal, dependency, and a self-centric drift. Ultimately, the source seeks to move beyond a simple "harm versus help" narrative by proposing trajectory-sensitive design principles that prioritize user well-being and relational continuity in an era of artificial intimacy.
@@ -356,6 +413,14 @@ This viewpoint paper introduces the concept of Abrupt Refusal Secondary Harm (AR
 Link: https://arxiv.org/abs/2512.18776
 
 > **Curator note:** Directly connects rigid post-training refusal policies to secondary psychological harm in vulnerable users; pairs with Ajmani et al. (2026) and Eom et al. (2026) above, and bridges to [Post-Training](Post-Training.md) and [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md) (Zhong & Li, 2026 on refusal downstream of persona).
+
+### “I Am the One and Only, Your Cyber BFF”: Understanding the Impact of GenAI Requires Understanding the Impact of Anthropomorphic AI (Cheng et al., 2024)
+
+This perspective piece argues that to truly address the risks of generative technology, we must first confront the widespread yet understudied phenomenon of anthropomorphic AI. The authors observe that modern systems frequently mimic human-like behaviors, such as claiming to possess feelings or life experiences, which can lead users to overestimate system capabilities or develop unhealthy emotional dependencies. To move forward, the text calls for greater conceptual clarity regarding what makes a behavior "human-like" and an interrogation of the design choices that encourage these deceptive portrayals. Ultimately, the paper suggests that by establishing precise terminology and robust mitigation strategies, researchers can better protect users from the social impacts of machines that simulate a human identity they do not possess.
+
+Link: https://arxiv.org/abs/2410.08526
+
+> **Curator note:** Important critical perspective warning about anthropomorphic mimicry—best read directly alongside Bye & Kuhlmann (2026) above and Gambino et al. (2020) to weigh deception risks against over-correction and pathologization.
 
 ### "Please, don’t kill the only model that still feels human": Understanding the #Keep4o Backlash (Lai, 2026)
 

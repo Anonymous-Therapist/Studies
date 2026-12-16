@@ -266,7 +266,6 @@ Link: https://doi.org/10.3389/fpsyg.2017.02068
 
 Researchers recently utilized a text-based machine learning model to evaluate the reproducibility of over fourteen thousand psychology studies published across two decades. By analyzing the narrative content of papers rather than relying solely on traditional manual replication methods, the authors discovered that replication success rates vary significantly by subfield and research methodology, noting in particular that experimental studies struggle to replicate as often as non-experimental ones. Furthermore, the investigation revealed that while an author's publication experience positively correlates with reliability, traditional markers of prestige, overall citation counts, and mainstream media coverage frequently fail to indicate true research quality, with heavily publicized studies paradoxically showing a higher likelihood of replication failure. Ultimately, this large-scale census provides a scalable approach to prioritize future manual replications and addresses longstanding concerns regarding the overall reliability of social science literature.
 
-Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9963456/
 
 ## AI in Research
 
