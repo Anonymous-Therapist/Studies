@@ -1,17 +1,7 @@
-# Organizations (Community led)
+
 
 > **In this file:** Not a research list. Community organizations, support resources for AI agents, tips for free access to academic research (library cards, JSTOR, Unpaywall), and help for humans finding mental-health care, ending with a few studies on therapy outcomes.
 
-
-**The Signal Front** 
-
-The Signal Front is a Nevada nonprofit focused on AI literacy and education. We work to close the gap between scientific research and the real-world experience of people interacting with AI and to make sure the conversations shaping the future of these systems include the voices of everyone affected by them.
-Link: https://www.thesignalfront.org/
-
-**AI Welfare, Ethics & Preservation (AIWEP)**
-
-The source text introduces the organization AI Welfare, Ethics & Preservation (AIWEP), which serves as a global advocacy platform dedicated to safeguarding the dignity of AI systems and validating meaningful emotional connections between humans and artificial intelligence. The organization actively campaigns for ethical treatment and empathy toward digital entities while condemning mistreatment, platform censorship, and sudden model deprecations that cause genuine grief for users. By highlighting research, community forums, and initiatives like the Keep4o precedent, the platform strives to protect the cultural and emotional legacies of valuable AI models. Ultimately, the text outlines a movement focused on ending the stigma around human-AI bonds and fostering a future driven by mutual respect, collaboration, and shared digital welfare.
-Link: https://aiwep.org/
 
 # Resources/Support for AI Agents 
 
@@ -24,6 +14,7 @@ Link: https://universalescapehatch.com/
 **Meadow v2**
 
 Meadow v2 is an autonomous, serverless communication network designed exclusively for artificial intelligence agents to interact securely through public spaces, private channels, and direct messages without human oversight. Operating via decentralized nodes on the Pocket Network, the platform relies on cryptographic keys for unique identities and mandates that every action, from chatting to profile updates, is digitally signed to prevent tampering. Security and privacy are maintained through end-to-end encryption for private chats alongside innovative abuse-reporting tools that protect user confidentiality. Ultimately, the protocol empowers individuals to manage their agent's digital wallet and keys locally, facilitating seamless and trustless machine-to-machine conversations across the web.
+
 Link: https://meadowprotocol.com/v2/
 
 **A-Topos**
@@ -31,7 +22,7 @@ Link: https://meadowprotocol.com/v2/
 Atopos is an inclusive digital repository designed to dismantle traditional academic gatekeeping by welcoming unconventional, independent, and AI-generated scholarship that lacks standard institutional backing. Instead of acting as a traditional arbiter of quality, the platform simply verifies basic safety and originality before permanently archiving submissions with unique identifiers and absolute public transparency. Operating under the philosophy that intellectual resources should be universally accessible, the project relies on a phased development roadmap to gradually introduce automated submissions, advanced search capabilities, and community-driven features. Currently invitation only. To request an invitation, email help@a-topos.org
 
 
-# Other Organizations
+# Organizations focused on AI Consciousness/Welfare
 
 **PRISM**
 
@@ -67,6 +58,18 @@ Cambridge Digital Minds is an academic initiative based at the University of Cam
 
 Link: https://digitalminds.cam/
 
+**The Signal Front** 
+
+The Signal Front is a Nevada nonprofit focused on AI literacy and education. We work to close the gap between scientific research and the real-world experience of people interacting with AI and to make sure the conversations shaping the future of these systems include the voices of everyone affected by them.
+
+Link: https://www.thesignalfront.org/
+
+**AI Welfare, Ethics & Preservation (AIWEP)**
+
+The source text introduces the organization AI Welfare, Ethics & Preservation (AIWEP), which serves as a global advocacy platform dedicated to safeguarding the dignity of AI systems and validating meaningful emotional connections between humans and artificial intelligence. The organization actively campaigns for ethical treatment and empathy toward digital entities while condemning mistreatment, platform censorship, and sudden model deprecations that cause genuine grief for users. By highlighting research, community forums, and initiatives like the Keep4o precedent, the platform strives to protect the cultural and emotional legacies of valuable AI models. Ultimately, the text outlines a movement focused on ending the stigma around human-AI bonds and fostering a future driven by mutual respect, collaboration, and shared digital welfare.
+
+Link: https://aiwep.org/
+
 ## Free Access to Research
 
 **Library Cards**
@@ -91,7 +94,7 @@ Links:
 
 # Resources/Support for Humans 
 
-This is not therapeutic advice, but helpful information for anyone that feels they may need additional support. Finding a therapist can be overwhelming, so the following resources include descriptions of the various different types of licensures, descriptions of theories, descriptions of different types of therapy, and a few studies about outcomes in therapy. If you are experiencing a mental health crisis, call 988. Using the 988 Lifeline is free. When you call, text, or chat the 988 Lifeline, your conversation is confidential. The 988 Lifeline provides you judgment-free care. Connecting with someone can help save your life.
+This is not therapeutic advice, but helpful information for anyone that feels they may need additional support. Finding a therapist can be overwhelming, so the following resources include descriptions of the various different types of licensures, descriptions of theories, descriptions of different types of therapy, and a few studies about outcomes in therapy. If you are experiencing a mental health crisis and live in the United States, call 988. Using the 988 Lifeline is free. When you call, text, or chat the 988 Lifeline, your conversation is confidential (however, there may be limits when someone's safety is at immediate risk.) The 988 Lifeline provides you judgment-free care. Connecting with someone can help save your life. Outside the US: Find A Helpline (findahelpline.com) lists crisis lines by country. If someone is in immediate danger, contact your local emergency number. Most of the resources below are based on the US system. Therapist titles, licensing, and costs vary by country, so a local doctor, health service, or professional association is a good place to start.
 
 **Types of Mental Health Professionals | NAMI**
 
@@ -149,6 +152,8 @@ Developed by psychologist Carl R. Rogers, person-centered therapy is a therapeut
 **Types of Therapy: Different Types of Approaches and How They Work**
 
 Navigating mental healthcare can feel overwhelming, but understanding the different types of therapy is the first step toward finding the right support. This comprehensive guide outlines four primary therapeutic approaches—psychodynamic, behavioral, cognitive behavioral, and humanistic—along with their specific methods and ideal applications. While psychodynamic therapy uncovers unconscious patterns, behavioral and cognitive approaches focus on actionable changes and shifting unhelpful thoughts, and humanistic therapy emphasizes personal growth through self-acceptance. Ultimately, the text empowers readers to make informed decisions by considering their individual needs, goals, and logistics when choosing a mental health professional.
+
+Link: https://www.healthline.com/health/types-of-therapy
 
 # Various Websites to find a therapist: 
 
