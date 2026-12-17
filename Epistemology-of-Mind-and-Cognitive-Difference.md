@@ -236,7 +236,7 @@ Published version (DOI): https://doi.org/10.1503/cmaj.171277
 ### Blindness to institutional betrayal by the APA (Tang, 2015)
 In this commentary, psychologist Shin Shin Tang examines the ethical failures of the American Psychological Association regarding its collusion with the military and CIA to support abusive interrogation tactics. Tang argues that this scandal represents a profound institutional betrayal, where a trusted organization harms those who rely on its moral and professional leadership. Central to the text is the concept of betrayal blindness, a psychological phenomenon where individuals ignore or suppress evidence of wrongdoing to maintain their own sense of security and professional status within the group. To foster genuine reform, the author suggests that the field must embrace greater organizational transparency and a commitment to individual self-reflection to ensure such abuses are recognized and addressed in the future.
 
-Link: https://doi.org/10.2307/26522636
+Link: https://www.bmj.com/content/351/bmj.h4355
 
 > **Curator note:** Concrete case of professional-institution ethics failure—pairs with Cuerda-Galindo et al. (2013) below, [Research-Bias-Funding](Research-Bias-Funding.md), and [Self-Audit](Self-Audit.md).
 
