@@ -396,10 +396,10 @@ Link: https://arxiv.org/abs/2609.32281
 
 The provided research study investigates the worldviews and ideology of the contemporary tech elite, analyzing the top one hundred wealthiest technology magnates to determine if they constitute a distinct socioeconomic class. By examining digital communications from Twitter alongside philanthropic mission statements, the authors demonstrate that this group shares a strongly meritocratic and optimistic outlook that emphasizes personal achievement and secular missions to improve society. Furthermore, the investigation reveals a contradictory relationship with democratic systems, as these leaders publicly endorse democratic values while failing to recognize how their immense financial resources disproportionately influence political processes and undermine equality. Ultimately, the paper successfully utilizes automated text analysis and machine learning to establish that the creators of major tech enterprises possess a unique collective identity and perspective that sets them apart from both the general public and other wealthy populations.
 
+Link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244071
 
 # Anthropology on experts, higher education, and AI involvement with education
 
-Link: https://doi.org/10.1371/journal.pone.0244071
 
 > **Curator note:** Empirical baseline on tech-elite ideology—pairs with Barbrook & Cameron (1995), Wai et al. (2024), Bordelon (2023), and Clarke (2023) in this file, plus [Research-Bias-Funding](Research-Bias-Funding.md).
 
