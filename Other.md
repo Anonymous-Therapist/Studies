@@ -54,7 +54,7 @@ Link: https://transformer-circuits.pub/2021/framework/index.html
 
 > **Curator note:** Also listed in [Interpretability](Interpretability.md); foundational residual-stream and QK/OV circuit anchor pairing with Beckmann (2026) above and Garcia et al. (2026) below.
 
-### Stigmergy as a Universal Coordination Mechanism: components, varieties and applications (Heylighen)
+### Stigmergy as a Universal Coordination Mechanism: components, varieties and applications (Heylighen, 2016)
 Francis Heylighen presents stigmergy as a universal coordination mechanism where the physical or digital trace of a prior action functions as a stimulus for future work. By utilizing an indirect feedback loop mediated through an environment, complex systems can achieve self-organization and swarm intelligence without the need for centralized planning, direct communication, or mutual awareness among agents. The text explores how this principle enables distributed cognition and efficient cooperation in diverse fields, ranging from the nest-building behaviors of social insects to the collaborative development of Wikipedia and open-source software. Ultimately, the author argues that stigmergy is a fundamental, ubiquitous process that allows for robust, scalable, and flexible coordination by simply allowing agents to respond to the affordances and challenges left behind in a shared medium.
 
 Link: https://pespmc1.vub.ac.be/Papers/Stigmergy-varieties.pdf
