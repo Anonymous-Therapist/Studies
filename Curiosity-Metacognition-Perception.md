@@ -3,12 +3,12 @@
 > **In this file:** Five sections: curiosity, creativity and play; metacognition in language models; perception and sensory grounding in AI; perception and mental imagery in humans; and motivation. A mix of AI and human studies.
 
 
-### Can In-Context Learning Support Intrinsic Curiosity? (Bhardwaj et al., 2026)
+### Can In-Context Learning Support Intrinsic Curiosity? (Elmoznino et al., 2026)
 
 This research investigates whether the in-context learning capabilities of large sequence models can be harnessed to automate intrinsic curiosity, a process where agents seek out data that maximizes their understanding of an environment. While traditional methods drive exploration by rewarding learning progress, they typically require computationally expensive model updates that are impractical at scale. The authors propose using prior-fitted networks as "update-free" world models, evaluating whether a policy can learn to explore effectively using only the prediction errors and context manipulations of these frozen models. Their theoretical analysis reveals a "negative result" for complex Markov decision processes, where rewards are often biased by aleatoric noise or "noisy TV" effects, but provides a "positive result" for Bayesian Experimental Design settings where these rewards successfully converge to the true Bayesian information gain. Ultimately, the study corroborates these findings through experiments in continuous and symbolic environments, demonstrating that in-context learners can indeed support optimal data-collection policies without the need for constant retraining.
 Link: https://arxiv.org/html/2606.19476v1
 
-### Why Did Apple Fall To The Ground: Evaluating Curiosity In Large Language Model (Wang et al., 2025) 
+### Why Did Apple Fall: Evaluating Curiosity in Large Language Models (Wang et al., 2025) 
 
 This study explores whether Large Language Models (LLMs) possess an intrinsic curiosity similar to humans by applying the Five-Dimensional Curiosity Scale (5DCR) and specialized behavioral experiments. The researchers discovered that while models often exhibit a stronger desire for knowledge than human participants, they remain notably more conservative and cautious when faced with uncertainty or thrill-seeking scenarios. Beyond merely measuring traits, the paper introduces a Curious Chain-of-Questioning (CoQ) framework to demonstrate that fostering inquisitive thinking significantly improves a model's reasoning and active learning performance. Ultimately, the work suggests that curiosity-driven learning serves as a powerful new paradigm for autonomously advancing the cognitive capabilities of artificial intelligence.
 
@@ -253,7 +253,14 @@ The provided text explores the intimate connection between metacognition and phe
 
 Link: https://ojs.aaai.org/index.php/AAAI-SS/article/view/42569
 
+### TRIAGE: Evaluating Prospective Metacognitive Control in LLMs under Resource Constraints (Nazi & Dipta, 2026)
 
+The source introduces TRIAGE, a novel evaluation framework designed to test prospective metacognitive control in large language models under strict resource limits. It highlights that while modern AI systems possess strong individual problem-solving skills, they struggle with portfolio-level task allocation, which requires jointly deciding which problems to select, how to order them, and what token budgets to assign before receiving any execution feedback. Through extensive testing across multiple model configurations and academic domains, the study demonstrates that extended reasoning does not reliably improve triage capability, and that enforcing strict token allotments dramatically degrades performance compared to flexible guidelines. Ultimately, the paper provides critical insights into resource-efficient agent deployment, revealing that effective upfront planning remains a significant hurdle for autonomous AI systems.
+
+Link: https://arxiv.org/html/2605.13414v2
+GitHub: https://github.com/zabir-nabil/triage-eval
+
+> **Curator note:** Indexed in [Measurement](Measurement.md); directly probes the *control* side of metacognition (prospective allocation and token budgeting)—pairing with Kaili-May Liu et al. (2026), Liu et al. (2026), and Cacioli (2026) above, *Prospective Memory* in [Building-Harness-Architecture](Building-Harness-Architecture.md), [Goals-Intent-Plans](Goals-Intent-Plans.md), and [AI Reasoning](AI%20Reasoning.md).
 
 # Perception/Sensory/Grounding
 

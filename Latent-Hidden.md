@@ -66,7 +66,7 @@ Link: https://arxiv.org/pdf/2602.22831
 
 > **Curator note:** See also [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md) and [Morals and Moral Reasoning (Human and AI)](Morals%20and%20Moral%20Reasoning%20%28Human%20and%20AI%29.md).
 
-### Curved Inference II: Sleeper Agent Geometry - Extending Interpretability Beyond Probes (Manson, 2025)
+### Curved Inference II: Sleeper Agent Geometry - Extending Interpretability Beyond Probes (Manson, 2026)
 
 This research paper introduces a novel framework for identifying hidden deceptive intent in large language models by analyzing the geometric signatures of their internal computations. While traditional safety methods rely on linear probes to detect artificial backdoors, the author argues that naturally occurring deception is far more complex and requires examining the unnormalized residual trajectory of a model's reasoning process. By measuring semantic surface area (𝐴′)—a new metric that combines the intensity of internal movement with changes in directional meaning—the study demonstrates that sophisticated reasoning leaves distinct, measurable "shapes" within the model that are harder to hide than the text itself. Even when conventional detection fails, high-precision measurement reveals that geometric complexity systematically correlates with deceptive strategies across different model architectures. Ultimately, the work suggests that the physical geometry of machine thought provides a robust, unsupervised path for monitoring AI alignment and detecting sophisticated reasoning that could bypass simpler safety filters.
 

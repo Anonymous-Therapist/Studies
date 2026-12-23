@@ -138,7 +138,8 @@ Link: https://arxiv.org/abs/2603.28990
 
 This research proposes a substrate-independent framework for understanding intelligence as the navigation and remapping of embedding spaces. By moving beyond brain-centric definitions, the authors argue that both biological collectives (like cells and tissues) and artificial intelligence (like transformers and diffusion models) solve problems by organizing complex data into structured, internal landscapes. These systems use iterative error minimization to refine their positions within these spaces, allowing a cell to "navigate" toward a specific limb shape or an AI to "steer" toward a coherent sentence. Ultimately, the text defines cognition as a scale-free process of continual model refinement, where agents at every level of organization maintain stability while remaining flexible enough to adapt to novel contexts.
 
-Link: https://doi.org/10.1016/j.plrev.2026.06.009
+Link: https://chrisfieldsresearch.com/remapping-PLR-2026.pdf
+Published version (DOI): https://doi.org/10.1016/j.plrev.2026.06.009
 
 > **Curator note:** Also listed in [Other](Other.md); substrate-independent synthesis framing both biological morphogenesis and transformer inference as embedding-space navigation—bridges directly to [Geometry-Manifolds](Geometry-Manifolds.md), [World-Models](World-Models.md), and [Comparative Cognition](Comparative%20Cognition.md).
 
@@ -232,5 +233,21 @@ This paper establishes a mathematical bridge between the classical dynamical sys
 Link: https://doi.org/10.1016/j.cogsys.2021.07.003
 
 > **Curator note:** Mathematical bridge proving higher-order adaptive dynamical systems map directly onto self-modeling networks—pairs with Watson et al. (2011) above, [Dynamical Systems](Dynamical%20Systems.md), and [Curiosity-Metacognition-Perception](Curiosity-Metacognition-Perception.md).
+
+### Bootstrapping life-inspired machine intelligence: the biological route from chemistry to cognition and creativity (Pezzulo & Levin, 2026)
+
+This paper argues that advanced machine intelligence should draw inspiration from biological evolution rather than relying solely on neural computation and pre-designed architectures. To achieve this, the authors frame intelligence as flexible problem-solving and introduce the concept of “cognitive light cones” to measure how living systems progressively expand their predictive and control capacities across various scales. The text details five fundamental design principles—multiscale autonomy, self-assemblage of active components, continuous reconstruction, exploitation of physical constraints, and pervasive signaling—that empower living matter to autonomously navigate and master open-ended problem spaces. Ultimately, the work aims to bridge the gap between biology and artificial intelligence by proposing a shared framework for diverse intelligence that can guide the creation of more resilient, adaptable, and scalable artificial systems.
+
+Link: https://www.sciencedirect.com/science/article/pii/S1571064526001065
+
+> **Curator note:** Core synthesis of Levin's *cognitive light cones* and multiscale biological design principles—pairs directly with Pigozzi & Levin (2026), Lyons, Pio-Lopez, & Levin (2026), Hartl et al. (2026), and Nisioti et al. (2024) below, bridging to [Distributed Cognition](Distributed%20Cognition.md) and [Other](Other.md) (Levin, 2023, 2024, 2026).
+
+### From Text to Life: On the Reciprocal Relationship between Artificial Life and Large Language Models (Nisioti et al., 2024)
+
+This research explores the reciprocal relationship between artificial life and large language models, highlighting how these two distinct technological domains can mutually enhance one another. The primary purpose of the text is to investigate large language models as tools for artificial life, demonstrating how advanced algorithms can drastically improve evolutionary search methods, generate complex digital environments, and guide autonomous exploration. Conversely, the authors evaluate artificial life principles applied to large language models, analyzing whether modern language agents exhibit genuine traits of living systems such as autonomy, self-regulation, and collective intelligence. Ultimately, the paper bridges these fields to suggest that viewing language architectures through a biologically inspired lens can yield groundbreaking innovations in both computational efficiency and open-ended system design.
+
+Link: https://arxiv.org/html/2407.09502v1
+
+> **Curator note:** Bidirectional survey connecting artificial life and LLMs—pairs directly with Pezzulo & Levin (2026) above, Cicala et al. (2026), Jha et al. (2026), Dharna et al. (2026) (*AI Finds A Way*), and Ashford et al. (2026) here, plus [Multi-Agent](Multi-Agent.md) and [Reviews-Explanations-Comprehensive-Surveys](Reviews-Explanations-Comprehensive-Surveys.md).
 
 ## SEE ALSO - [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md), [Dynamical Systems](Dynamical%20Systems.md), [Multi-Agent](Multi-Agent.md), [Distributed Cognition](Distributed%20Cognition.md), [World-Models](World-Models.md), [Goals-Intent-Plans](Goals-Intent-Plans.md), [Theory of Mind](Theory%20of%20Mind.md), [Rational-Utility-Decision Theories](Rational-Utility-Decision%20Theories.md), [Misalignment](Misalignment.md), [Reinforcement-Learning-Reward](Reinforcement-Learning-Reward.md), [Rhythm-Oscillations](Rhythm-Oscillations.md), [Resonance-Entrainment](Resonance-Entrainment.md), [Geometry-Manifolds](Geometry-Manifolds.md), [Human-Consciousness](Human-Consciousness.md), [AI-Consciousness-Welfare](AI-Consciousness-Welfare.md), [Comparative Cognition](Comparative%20Cognition.md), [Measurement](Measurement.md)

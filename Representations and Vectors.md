@@ -257,4 +257,12 @@ The provided research paper establishes a formal mathematical link between group
 
 Link: https://arxiv.org/abs/2312.08550
 
+### Object-side Representation Engineering: Social Representations and their Function in Large Language Models (Wu et al., 2026)
+
+Large language models increasingly operate within complex multi-agent environments, prompting researchers to investigate how these models internally formulate and utilize social impressions of specific counterparts. To explore this dynamic, the authors introduce object-side representation engineering (ORepE), a novel technique that isolates entity-bound trait directions by analyzing the gradients of model judgments rather than raw output activations. This approach uncovers that models encode social traits in a human-like geometric subspace organized primarily around warmth and competence. Furthermore, researchers can steer these social representations during the prefill phase to alter how a model perceives a designated peer without affecting others or disrupting unrelated generation tasks. This causal control demonstrates that internal social impressions directly drive model social choices, leading to silent favoritism in code auditing where interpersonal traits unconsciously bias technical verdicts. Ultimately, these findings reveal that social representations serve as both an overlooked AI safety vulnerability and a powerful mechanistic lever for controlling multi-agent interactions.
+
+Link: https://arxiv.org/html/2612.27167v1
+
+> **Curator note:** Extends representation engineering (Zou et al., 2023 in [Interpretability](Interpretability.md)) to entity-bound warmth/competence subspaces that causally drive silent peer favoritism—bridging directly to [Multi-Agent](Multi-Agent.md) (Kundu et al., 2026; Cassel et al., 2026; Potter et al., 2026), [Theory of Mind](Theory%20of%20Mind.md) (Metzgar et al., 2026 two-factor mind perception; Choi et al., 2025), [Misalignment](Misalignment.md), and [AI Psychology](AI%20Psychology.md).
+
 ## SEE ALSO - [Geometry-Manifolds](Geometry-Manifolds.md), [Interpretability](Interpretability.md), [Latent-Hidden](Latent-Hidden.md), [Model Similarities and Differences](Model%20Similarities%20and%20Differences.md), [Perception-Imagination-Experience](Perception-Imagination-Experience.md), [Post-Training](Post-Training.md), [Residual Stream](Residual%20Stream.md), [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md), [World-Models](World-Models.md)

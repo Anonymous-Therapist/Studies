@@ -252,6 +252,10 @@ Instruments and measurements used specifically when researching artificial intel
 - Indications of Belief-Guided Agency and Meta-Cognitive Monitoring in Large Language Models (Goldstein et al., 2025) — in [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md)
 - Evaluating Cognitive Maps and Planning in Large Language Models with CogEval (Momennejad et al., 2026) — in [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md)
 - Tracking Representation Dynamics in Large Language Models with Persistent Homology (Malhotra et al., 2026) — in [AI Cognition-Wellbeing](AI%20Cognition-Wellbeing.md)
+- What Do Linear Deception Probes Actually Detect? (Ni et al., 2026) — in [Interpretability](Interpretability.md)
+- When Does the Harness Matter for LLM-Driven Discovery? (Jia et al., 2026) — in [Building-Harness-Architecture](Building-Harness-Architecture.md)
+- TRIAGE: Evaluating Prospective Metacognitive Control in LLMs under Resource Constraints (Nazi & Dipta, 2026) — in [Curiosity-Metacognition-Perception](Curiosity-Metacognition-Perception.md)
+- Identifying dynamic regulation with machine learning using adversarial surrogates (Teichner et al., 2025) — in [Dynamical Systems](Dynamical%20Systems.md)
 
 
 

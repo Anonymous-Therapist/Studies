@@ -82,4 +82,12 @@ Link: https://arxiv.org/abs/2608.18083
 
 > **Curator note:** Direct chronological bookend to Kim & Schuster (2023) at the top of this file—showing robust discourse entity tracking emerges by ~410M parameters and surpasses human accuracy as narrative complexity grows; pairs with [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md) and [World-Models](World-Models.md).
 
+### How Language Models Combine Multiple Binding Mechanisms (Wessel & Hönig, 2026)
+
+Language models manage in-context reasoning by binding entities together using positional, lexical, and reflexive mechanisms, which researchers can isolate within specific low-rank subspaces of the residual stream. By decomposing the query-key interactions of primary retrieval heads, the study demonstrates that a single attention head simultaneously reads all three redundant subspaces, with each mechanism voting for its respective target before softmax selects the winning output. Furthermore, while the positional subspace maps fact order in a Gaussian-like distribution, the lexical and reflexive mechanisms share a semantic identity channel that encodes compressed conceptual representations, explaining why retrieval errors typically involve semantic neighbors. Ultimately, this research reveals how transformer models process competing hypotheses in parallel, utilizing independent neural pathways that persist until a final arbitration determines the model's response.
+
+Link: https://arxiv.org/html/2612.33725v1
+
+> **Curator note:** Pairs directly with Feng & Steinhardt (2023), Dai et al. (2025), and Bogdan & Lindsey (2026) (*Slot Machines*) above—showing single retrieval heads arbitrate in parallel across positional, lexical, and reflexive binding subspaces; bridges directly to [Attention](Attention.md), [Residual Stream](Residual%20Stream.md), [Interpretability](Interpretability.md), and [Symbolic](Symbolic.md).
+
 ## SEE ALSO - [Symbolic](Symbolic.md), [Theory of Mind](Theory%20of%20Mind.md), [World-Models](World-Models.md), [In-Context Learning](In-Context%20Learning.md), [Residual Stream](Residual%20Stream.md), [Representations and Vectors](Representations%20and%20Vectors.md), [Interpretability](Interpretability.md), [Attention](Attention.md), [Hallucinations](Hallucinations.md), [AI Reasoning](AI%20Reasoning.md), [Transformers and Time](Transformers%20and%20Time.md), [Similar-Cognition (Human & AI)](Similar-Cognition%20%28Human%20%26%20AI%29.md), [Measurement](Measurement.md)

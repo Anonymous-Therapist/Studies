@@ -350,4 +350,12 @@ This research paper explores how Large Language Models (LLMs) internally organiz
 
 Link: https://arxiv.org/pdf/2507.09709
 
+### Deep reinforcement learning agents represent and use task-dependent belief geometry (Vardakostas et al., 2026)
+
+This research paper explores how deep reinforcement learning agents internally represent and utilize task-dependent belief geometry, specifically investigating transformer agents trained through policy gradients in partially observable environments. The authors demonstrate that while full Bayesian belief models contain comprehensive environmental data, resource-constrained agents learn and refine only the specific belief coordinates necessary to maximize their rewards. Through linear probing of internal residual streams, the study reveals that these encoded beliefs directly correspond to task demands, dynamically adapting to environmental rules and reward structures. Furthermore, the paper proves the causal relevance of these learned representations, showing that targeted interventions and belief steering can successfully redirect agent behavior without altering other learned competencies. Ultimately, this work offers a valuable framework for auditing, diagnosing, and safely controlling complex neural network policies by manipulating their internal belief geometry.
+
+Link: https://arxiv.org/html/2612.32546
+
+> **Curator note:** Direct reinforcement-learning counterpart to transformer belief-state geometry studies here (Shai et al., 2024)—showing resource-bounded RL agents carve only reward-relevant belief coordinates in the residual stream; bridges directly to [Reinforcement-Learning-Reward](Reinforcement-Learning-Reward.md), [Residual Stream](Residual%20Stream.md), [Values-Preferences-Beliefs](Values-Preferences-Beliefs.md), [Goals-Intent-Plans](Goals-Intent-Plans.md), and [Interpretability](Interpretability.md).
+
 ## SEE ALSO - [AI Reasoning](AI%20Reasoning.md), [Dynamical Systems](Dynamical%20Systems.md), [Grokking-Compression](Grokking-Compression.md), [Interpretability](Interpretability.md), [Representations and Vectors](Representations%20and%20Vectors.md), [Residual Stream](Residual%20Stream.md), [Tokens-KV Caches](Tokens-KV%20Caches.md)

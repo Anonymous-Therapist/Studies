@@ -7,7 +7,8 @@
 
 This research paper introduces a comprehensive psychometrics benchmark designed to quantify the psychological profiles of Large Language Models (LLMs) across six key dimensions: personality, values, emotion, theory of mind, motivation, and intelligence. By applying traditional human psychological assessment frameworks to AI, the authors move beyond standard task-based evaluations to explore how these models simulate stable human-like behavioral patterns. The study employs a diverse methodology—including self-reported questionnaires, open-ended vignettes, and adversarial prompts—to uncover how models like GPT-4 and Llama3 manifest traits such as extraversion or moral discernment. Crucially, the researchers identify significant discrepancies between self-reported traits and actual behaviors, revealing that LLMs often fail to acknowledge their own limitations and are highly sensitive to prompt framing. Ultimately, this work establishes a rigorous results validation framework to improve the reliability, safety, and social adaptability of AI assistants in real-world applications.
 
-Link: https://arxiv.org/abs/2406.17675
+Link: https://arxiv.org/abs/2406.17675v1
+Revised version (v2, *Evaluating Large Language Models with Psychometrics*): https://arxiv.org/abs/2406.17675v2
 
 ### Should We Respect LLMs? A Cross-Lingual Study on the Influence of Prompt Politeness on LLM Performance (Yin et al., 2024)
 

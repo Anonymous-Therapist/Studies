@@ -63,7 +63,7 @@ Link: https://arxiv.org/pdf/2610.02066
 
 > **Curator note:** See also [Latent-Hidden](Latent-Hidden.md) and [Interpretability](Interpretability.md).
 
-### Impacts of Prompt Perturbation on Reducing Bias and Hallucination of Large Language Models (Yousefi et al., 2026)
+### Evaluating the Effects of Prompt Perturbation on Bias and Hallucination in Large Language Models (Yousefi et al., 2026)
 
 This research paper investigates how minor adjustments to input inquiries influence the reliability and stability of large language models when deployed for critical decision-making tasks. By utilizing a systematic evaluation framework that subjects advanced AI models to various semantic prompt perturbations across challenging benchmark datasets, the authors analyze both predictive correctness and systematic prejudice. The findings reveal that certain models, like Claude 3, demonstrate remarkable robustness and minimal hallucination under linguistic variations, whereas others exhibit significant performance drops and elevated error rates. Ultimately, this study emphasizes the critical need for rigorous model auditing and validation to ensure that artificially intelligent assistants operate safely and effectively in real-world applications.
 

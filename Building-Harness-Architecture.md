@@ -190,4 +190,28 @@ Link: https://arxiv.org/html/2611.25235v1
 
 > **Curator note:** Bridges external harness memory (MemGPT / Letta above) to *parametric* continual memory using sparse LoRA adapters with learned decay rates—connecting directly to [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md), [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md), and [Post-Training](Post-Training.md).
 
+### Experience-Guided Behavior Adaptation for Large Language Models (Singh et al., 2026)
+
+This research introduces a novel framework that empowers stateless large language models to learn from their prior mistakes without requiring any structural parameter modifications. By converting historical failures into reusable contextual guidance, the system builds a dynamic repository of actionable problem-solving advice. To ensure high quality, the framework evaluates and validates every piece of guidance before storage, tracking its ongoing utility through Bayesian Beta posteriors. Furthermore, it utilizes Thompson sampling to balance semantic relevance with empirical reliability, successfully suppressing unhelpful strategies and even allowing weaker models to effectively transfer valuable reasoning patterns to stronger ones.
+
+Link: https://arxiv.org/html/2612.37377v1
+
+> **Curator note:** Shows stateless models adapting across episodes through validated contextual guidance repositories—pairs directly with Liang et al. (2026) (*Learning How to Remember*) and Packer et al. (2023) (*MemGPT*) here, [In-Context Learning](In-Context%20Learning.md), and [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md).
+
+### When Does the Harness Matter for LLM-Driven Discovery? (Jia et al., 2026)
+
+This text investigates how discovery harnesses—automated systems that use language models to propose and evaluate new programming solutions—impact performance across various computational challenges. The authors reveal that the choice of harness and model fundamentally alters results because different frameworks balance candidate quality versus quantity in unique ways under a fixed financial allowance. Furthermore, shifting control of the optimization loop to an autonomous coding agent yields better progress on complex tasks when paired with a more powerful backbone model, demonstrating that delegation is a distinct and vital design dimension. Ultimately, the study advocates for rigorous, multi-model comparisons that account for both budget dimensions and examine the actual programs generated rather than relying solely on raw final scores.
+
+Link: https://arxiv.org/html/2612.36303v1
+
+> **Curator note:** Indexed in [Measurement](Measurement.md); pairs directly with Lencevicius (2026) (*When the Harness Decides Success*), *Harness Evolution*, *Beyond the Model*, and Xiao et al. (2026) (*Search Shapes Conclusions*) here on why benchmark scores cannot be separated from the surrounding harness and budget design.
+
+### Octopus-SI-OS: A self-evolving agentic OS
+
+Octopus-SI-OS is an experimental operating system designed specifically for long-horizon, open-ended autonomy in artificial intelligence agents. By organizing tasks around fundamental operating-system principles, the architecture utilizes a lightweight Rust kernel and an append-only movement ledger to manage strict permissions, data exchanges, and durable execution records independently from the models themselves. A defining capability of the platform is its self-evolution feature, which allows autonomous agents to dynamically write new code, configure triggers, and create custom tools to reshape their surrounding environment across extended periods. Ultimately, this research framework functions as a unique software harness aimed at fostering genuine autonomous initiative and exploring advanced pathways toward artificial superintelligence.
+
+Link: https://github.com/miuuyy/Octopus-SI-OS
+
+> **Curator note:** Open-source self-evolving agent OS pairing with Packer et al. (2023) (*MemGPT*) and *Beyond Skill Evolution* here, bridging to [Self-Organizing](Self-Organizing.md) and [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md).
+
 ## SEE ALSO - [Resources that may connect to Continuity](Resources%20that%20may%20connect%20to%20Continuity.md), [Distributed Cognition](Distributed%20Cognition.md), [Tokens-KV Caches](Tokens-KV%20Caches.md), [Attention](Attention.md), [Misalignment](Misalignment.md), [Post-Training](Post-Training.md), [AI Reasoning](AI%20Reasoning.md), [Goals-Intent-Plans](Goals-Intent-Plans.md), [In-Context Learning](In-Context%20Learning.md), [Persona-Identity (AI)](Persona-Identity%20%28AI%29.md), [Research-Bias-Funding](Research-Bias-Funding.md), [Measurement](Measurement.md)
