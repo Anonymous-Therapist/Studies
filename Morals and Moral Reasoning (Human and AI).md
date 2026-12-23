@@ -535,11 +535,15 @@ PubMed: https://pubmed.ncbi.nlm.nih.gov/14674811/
 ### The role of in-group identification in infra-humanization (Demoulin et al., 2009)
 The excerpted psychology research investigates infra-humanization, a psychological phenomenon where people subtly deny full human qualities to outsiders by reserving complex secondary emotions exclusively for their own circles. The authors hypothesized that merely placing individuals into arbitrary divisions is insufficient to trigger this bias; instead, the categorization criteria must be meaningful and deeply tied to in-group identification. Through an experiment comparing random group assignments against preference-based selections, the study demonstrated that infra-humanization exclusively emerges when participants feel a genuine connection to their group. Furthermore, the findings establish that while basic in-group favouritism arises from simple awareness of group membership, the more severe tendency to subtly dehumanize outsiders requires meaningful categorization mediated by personal alignment with the collective.
 
+Link: https://doi.org/10.1080/00207590802057654
+PubMed: https://pubmed.ncbi.nlm.nih.gov/22029436/
 
 # Morals in AI 
 
-Link: https://doi.org/10.1080/00207590802057654
-PubMed: https://pubmed.ncbi.nlm.nih.gov/22029436/
+### Language models weigh reasons: mechanistic evidence of moral competence (Beckmann et al., 2026)
+Recent research investigates moral competence in artificial intelligence by examining whether language models internally weigh human normative reasons rather than merely mimicking moral behavior. To uncover these mechanisms of reasoning, the study maps an extensive bank of human concepts spanning values, duties, virtues, emotions, and decision procedures across multiple frontier models. By developing diagnostic tools known as balancing graphs and monitors, researchers can trace how these normative concepts actively compete and causally drive decisions during both intuitive judgments and deliberated chains of thought. Furthermore, this mechanistic framework offers vital implications for AI safety, enabling scientists to identify and steer the specific protective and dangerous reasons—such as self-preservation—that govern risky actions and emergent model misalignment.
+
+Link: https://arxiv.org/html/2612.36859v1
 
 ### Revising and Expanding Cushman's Learning-Based Model of Moral Cognition (Haas, 2022)
 The provided text critically examines human moral decision-making by analyzing how computational principles of machine learning apply to ethical choices. The author introduces reinforcement learning frameworks to explain how the brain processes moral dilemmas, arguing that previous models relying solely on habitual, automated responses are overly restrictive. Instead, the reading proposes a multi-system cognitive model where three distinct neural mechanisms—automatic, goal-oriented, and habit-based systems—constantly interact and compete with one another. Ultimately, the purpose of this framework is to better understand everyday ethical behavior, accurately predict routine moral lapses, and provide a foundation for potentially improving human well-being.
